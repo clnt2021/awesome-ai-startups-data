@@ -1,0 +1,26 @@
+name: Agentset
+description: Agentset is a platform, released as open source, for building and testing RAG and agentic apps that give reliable answers.
+source_url: https://agentset.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers get ready components for AI chat and search without needing RAG expertise. Demos and enterprise options are offered.
+
+  ## Highlights
+
+  - RAG pipelines
+  - AI chat and search
+  - Evaluation
+
+  ## Company facts
+
+  - **Website:** [agentset.ai](https://agentset.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

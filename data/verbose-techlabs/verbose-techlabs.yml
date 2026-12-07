@@ -1,0 +1,32 @@
+name: Verbose TechLabs
+description: Verbose TechLabs collects first-person video datasets for AI training, serving teams building multimodal models, computer vision, embodied AI or robots.
+source_url: https://verbosetechlabs.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+  - Asia
+  - India
+featured: false
+location:
+  city: New Delhi
+  country: India
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Offerings include egocentric and third-person video data and synchronized multi-camera recordings.
+
+  ## Highlights
+
+  - Egocentric video data
+  - Multi-camera recording
+  - AI training datasets
+
+  ## Company facts
+
+  - **Website:** [verbosetechlabs.com](https://verbosetechlabs.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** New Delhi, India
+  - **Founded:** 2017
+updated_at: 2026-12-07 17:45

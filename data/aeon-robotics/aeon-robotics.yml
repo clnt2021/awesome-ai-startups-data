@@ -1,0 +1,33 @@
+name: Aeon Robotics
+description: Aeon Robotics builds AEVO, a humanoid robot with dexterous hands, modeled on the human body.
+source_url: https://www.aeonrobotics.com
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Brunswick
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  AEVO has a five-finger gripper and robot arms. Other products include HandEffector, AeonDrive and AeonDog.
+
+  ## Highlights
+
+  - AEVO humanoid
+  - HandEffector
+  - AeonDog
+
+  ## Company facts
+
+  - **Website:** [aeonrobotics.com](https://www.aeonrobotics.com)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** Brunswick, Germany
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

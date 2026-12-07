@@ -1,0 +1,24 @@
+name: RaiderChip
+description: RaiderChip designs silicon for generative AI inference, including a GenAI NPU for running Transformer models at the edge or in the cloud.
+source_url: https://raiderchip.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its products include the Kairos GenAI IP and the Aion chip, with edge demos of models running on its hardware.
+
+  ## Highlights
+
+  - GenAI NPU
+  - Kairos IP
+  - Aion
+
+  ## Company facts
+
+  - **Website:** [raiderchip.ai](https://raiderchip.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,33 @@
+name: AI Innovisory
+description: AI Innovisory is an AI consulting and advisory firm offering strategy, automation, governance and hands-on workshops.
+source_url: https://aiinnovisory.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Oceania
+  - New Zealand
+featured: false
+location:
+  city: Auckland
+  country: New Zealand
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It builds responsible AI practices into its work and runs a Claude Code intensive and an AI maturity benchmark.
+
+  ## Highlights
+
+  - AI strategy
+  - Automation
+  - AI governance
+  - Workshops
+
+  ## Company facts
+
+  - **Website:** [aiinnovisory.com](https://aiinnovisory.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Auckland, New Zealand
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

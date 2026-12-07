@@ -1,0 +1,23 @@
+name: Jev AI
+description: Jev AI converts context, constraints and options into a recommendation with its reasoning, offered as a decision API and typed SDK.
+source_url: https://jev-api.org
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers send context and typed questions and receive probabilities and structured answers their code can act on. Credits are charged per successful call.
+
+  ## Highlights
+
+  - Decision API
+  - Typed SDK
+  - Probabilities and reasoning
+
+  ## Company facts
+
+  - **Website:** [jev-api.org](https://jev-api.org)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

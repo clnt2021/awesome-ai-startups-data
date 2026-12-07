@@ -1,0 +1,30 @@
+name: Suno
+description: Suno generates full songs from a text prompt, with pro editing tools, so anyone can make music without an instrument.
+source_url: https://suno.com
+category: AI Music
+tags:
+  - Free Plan
+  - Consumer
+  - North America
+  - United States
+featured: true
+location:
+  city: Massachusetts
+  country: United States
+markdown: |
+  ## Overview
+
+  Users create and share tracks and discover music from other people. Free use is available.
+
+  ## Highlights
+
+  - Song generation
+  - Editing tools
+  - Music sharing
+
+  ## Company facts
+
+  - **Website:** [suno.com](https://suno.com)
+  - **Sector:** AI Music
+  - **Headquarters:** Massachusetts, United States
+updated_at: 2026-12-07 17:45

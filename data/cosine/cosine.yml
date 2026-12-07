@@ -1,0 +1,24 @@
+name: Cosine
+description: Cosine trains AI models and specialized coding agents for regulated organizations that need strong capability in secure environments.
+source_url: https://cosine.sh
+category: AI Coding & Software Development
+tags:
+  - Enterprise
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  Its AI software engineer runs from a command line, desktop and cloud, with sovereign and air-gapped deployments. Its models include the Lumen family.
+
+  ## Highlights
+
+  - Coding agents
+  - Lumen models
+  - Air-gapped deployment
+
+  ## Company facts
+
+  - **Website:** [cosine.sh](https://cosine.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

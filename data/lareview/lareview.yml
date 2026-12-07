@@ -1,0 +1,27 @@
+name: LaReview
+description: LaReview is a local-first code review workbench that converts a GitHub pull request or diff into a review plan with diagrams and insights.
+source_url: https://lareview.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works with the AI agents a developer already uses and aims to give focused feedback without comment spam. It is open source.
+
+  ## Highlights
+
+  - Review plans
+  - Diagrams
+  - Local-first
+  - Works with existing AI agents
+
+  ## Company facts
+
+  - **Website:** [lareview.dev](https://lareview.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

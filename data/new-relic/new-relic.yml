@@ -1,0 +1,32 @@
+name: New Relic
+description: New Relic is an observability platform that correlates telemetry across a software stack with AI to find root causes and cut resolution time.
+source_url: https://newrelic.com
+category: AI Developer Platforms & APIs
+tags:
+  - Free Plan
+  - Enterprise
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  It includes an SRE agent, AIOps and anomaly detection. A free start and a demo are available.
+
+  ## Highlights
+
+  - Observability
+  - AIOps
+  - Anomaly detection
+  - SRE agent
+
+  ## Company facts
+
+  - **Website:** [newrelic.com](https://newrelic.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2008
+updated_at: 2026-12-07 17:45

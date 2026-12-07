@@ -1,0 +1,23 @@
+name: DocuWriter
+description: DocuWriter generates documentation for codebases and APIs by connecting repositories, and keeps it current with an Autopilot feature.
+source_url: https://www.docuwriter.ai
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams and individuals organize documentation in Spaces and create structured docs for a whole repository.
+
+  ## Highlights
+
+  - Codebase documentation
+  - Spaces
+  - Autopilot updates
+
+  ## Company facts
+
+  - **Website:** [docuwriter.ai](https://www.docuwriter.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

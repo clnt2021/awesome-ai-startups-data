@@ -1,0 +1,33 @@
+name: Katonic AI
+description: Katonic AI is an enterprise platform to build, deploy and govern AI agents on the customer's own infrastructure.
+source_url: https://katonic.ai
+category: AI Agents & Automation
+tags:
+  - Enterprise
+  - Self-Hosted
+  - B2B
+  - Oceania
+  - Australia
+featured: false
+location:
+  city: Sydney
+  country: Australia
+markdown: |
+  ## Overview
+
+  It can run on-premise, in a private cloud or fully isolated from the internet, with guardrails and in-country hosting. It also includes a work room for employees and a trust center.
+
+  ## Highlights
+
+  - Agent building and governance
+  - On-premise deployment
+  - Guardrails
+  - In-country hosting
+
+  ## Company facts
+
+  - **Website:** [katonic.ai](https://katonic.ai)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Sydney, Australia
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

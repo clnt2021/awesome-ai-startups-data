@@ -1,0 +1,24 @@
+name: Mythex
+description: Mythex builds web apps, websites and Android and iPhone apps from a chat with AI, with live preview, a real database and one-click publishing.
+source_url: https://mythex.ai
+category: No-Code & AI App Builders
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  An editable workspace shows code, a terminal and the database. A remote MCP server connects it to Claude, Cursor and Codex. No coding is needed.
+
+  ## Highlights
+
+  - Chat-to-app builder
+  - Live preview
+  - One-click publish
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [mythex.ai](https://mythex.ai)
+  - **Sector:** No-Code & AI App Builders
+updated_at: 2026-12-07 17:45

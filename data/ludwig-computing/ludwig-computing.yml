@@ -1,0 +1,24 @@
+name: Ludwig Computing
+description: Ludwig Computing is building probabilistic computing processors for AI inference that move less data and use much less memory.
+source_url: https://ludwigcomputing.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The goal is to let data centers serve more tokens per watt of power.
+
+  ## Highlights
+
+  - Inference hardware
+  - Probabilistic processors
+  - Energy efficiency
+
+  ## Company facts
+
+  - **Website:** [ludwigcomputing.com](https://ludwigcomputing.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

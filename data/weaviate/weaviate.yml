@@ -1,0 +1,27 @@
+name: Weaviate
+description: Weaviate is a vector database released as open source that stores data objects and embeddings from machine learning models.
+source_url: https://weaviate.io
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It scales to billions of objects and offers a GraphQL API. Developers use it to build AI-native applications.
+
+  ## Highlights
+
+  - Vector database
+  - GraphQL API
+  - Embeddings storage
+
+  ## Company facts
+
+  - **Website:** [weaviate.io](https://weaviate.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

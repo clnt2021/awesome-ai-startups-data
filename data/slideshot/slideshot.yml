@@ -1,0 +1,22 @@
+name: Slideshot
+description: Slideshot lets an AI agent record polished product demo videos from a description of the feature flow, so nobody has to record or edit by hand.
+source_url: https://slideshot.ai
+category: AI Video
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is in alpha. The user hands the agent a flow through the product and gets back a launch-ready demo video.
+
+  ## Highlights
+
+  - Agent-recorded demos
+  - Product flow capture
+
+  ## Company facts
+
+  - **Website:** [slideshot.ai](https://slideshot.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

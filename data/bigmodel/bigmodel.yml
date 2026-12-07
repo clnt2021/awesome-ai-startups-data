@@ -1,0 +1,24 @@
+name: BigModel
+description: BigModel is Zhipu's open platform for its large language and multimodal vision models, offered to developers and enterprises.
+source_url: https://bigmodel.cn
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It gives API access to the GLM family of models and supports building AI applications and enterprise solutions on them.
+
+  ## Highlights
+
+  - GLM model API
+  - Multimodal vision models
+  - Enterprise solutions
+
+  ## Company facts
+
+  - **Website:** [bigmodel.cn](https://bigmodel.cn)
+  - **Sector:** Foundation Models & AI Labs
+updated_at: 2026-12-07 17:45

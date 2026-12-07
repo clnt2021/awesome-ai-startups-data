@@ -1,0 +1,25 @@
+name: Void
+description: Void is an AI code editor that is open source, works with any model and leaves the user in control of their data.
+source_url: https://voideditor.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It offers the usual AI editor features, and is available as a beta download with a public GitHub repository.
+
+  ## Highlights
+
+  - AI code editor
+  - Any model
+  - Privacy-first
+
+  ## Company facts
+
+  - **Website:** [voideditor.com](https://voideditor.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

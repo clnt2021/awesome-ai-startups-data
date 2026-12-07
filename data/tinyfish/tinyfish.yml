@@ -1,0 +1,25 @@
+name: TinyFish
+description: TinyFish provides web infrastructure for AI agents, letting them run across many websites to navigate, sign in, extract data and automate workflows.
+source_url: https://www.tinyfish.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Products include web search, fetch, datasets, a multi-step web agent, a cloud browser and the Mako model, all on a serverless architecture.
+
+  ## Highlights
+
+  - Web search and fetch
+  - Web agent
+  - Cloud browser
+  - Datasets from the live web
+
+  ## Company facts
+
+  - **Website:** [tinyfish.ai](https://www.tinyfish.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Voker
+description: Voker is an analytics platform for AI agents that monitors and improves them in production so teams fix problems before users complain.
+source_url: https://voker.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It replaces digging through logs and can be installed by pasting a prompt into an AI coding tool. Docs and pricing are public.
+
+  ## Highlights
+
+  - Agent monitoring
+  - Agent analytics
+  - AI-assisted install
+
+  ## Company facts
+
+  - **Website:** [voker.ai](https://voker.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

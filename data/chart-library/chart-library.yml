@@ -1,0 +1,24 @@
+name: Chart Library
+description: Chart Library is a visual chart pattern search engine that finds the most similar historical charts and shows what happened next.
+source_url: https://chartlibrary.io
+category: AI for Finance & Insurance
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload a screenshot or enter a ticker and date. It also sends a weekday morning issue on gap stocks, and offers a REST API and MCP server.
+
+  ## Highlights
+
+  - Chart pattern search
+  - Morning issue
+  - REST API and MCP server
+
+  ## Company facts
+
+  - **Website:** [chartlibrary.io](https://chartlibrary.io)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

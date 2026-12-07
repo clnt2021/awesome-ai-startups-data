@@ -1,0 +1,27 @@
+name: JarvisCore
+description: JarvisCore is an open source Python framework for production multi-agent systems where agents run as equal peers.
+source_url: https://jarviscore.developers.prescottdata.io
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It covers orchestration between peer agents, memory that lasts across runs, zero-trust credentials and observability, with docs, guides and examples. An enterprise tier exists.
+
+  ## Highlights
+
+  - Peer-to-peer orchestration
+  - Durable memory
+  - Zero-trust credentials
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [jarviscore.developers.prescottdata.io](https://jarviscore.developers.prescottdata.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

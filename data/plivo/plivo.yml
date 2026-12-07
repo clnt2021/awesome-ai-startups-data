@@ -1,0 +1,24 @@
+name: Plivo
+description: Plivo is a cloud communications company with voice and messaging APIs, and tools to launch human-sounding voice agents.
+source_url: https://www.plivo.com
+category: AI Voice & Speech
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams use no-code builders and developer APIs, including call control and audio streaming for AI agents. Plivo has its own fast text-to-speech model, Koyal.
+
+  ## Highlights
+
+  - Voice agents
+  - Voice and messaging APIs
+  - Text-to-speech model
+
+  ## Company facts
+
+  - **Website:** [plivo.com](https://www.plivo.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

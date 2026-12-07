@@ -1,0 +1,36 @@
+name: Extend
+description: Extend provides infrastructure that lets AI agents handle documents, parsing, extracting, splitting and classifying hard files with specialized vision models.
+source_url: https://www.extend.ai
+category: AI Data & Analytics
+tags:
+  - API
+  - Open Source
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+collections:
+  - open-source-ai-companies
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Teams build document pipelines through an API and a studio, with verification and editing tools. It publishes an open-source UI kit and a CLI.
+
+  ## Highlights
+
+  - Parse
+  - Extract
+  - Split
+  - Classify
+
+  ## Company facts
+
+  - **Website:** [extend.ai](https://www.extend.ai)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

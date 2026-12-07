@@ -1,0 +1,22 @@
+name: Tom's Planner
+description: Tom's Planner is an online Gantt chart tool with an AI Assist that builds a scheduled Gantt chart from a project description.
+source_url: https://www.tomsplanner.com
+category: AI Productivity & Workplace
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Users describe a project, pick phases and activity counts, and get a chart they can edit.
+
+  ## Highlights
+
+  - Gantt chart maker
+  - AI Assist
+
+  ## Company facts
+
+  - **Website:** [tomsplanner.com](https://www.tomsplanner.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

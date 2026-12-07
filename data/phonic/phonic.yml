@@ -1,0 +1,24 @@
+name: Phonic
+description: Phonic builds speech-to-speech models and a voice AI platform for creating, monitoring and evaluating reliable voice agents.
+source_url: https://phonic.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers build agents with its Phonic-1.1 model and docs.
+
+  ## Highlights
+
+  - Speech-to-speech model
+  - Voice agent platform
+  - Agent evaluation
+
+  ## Company facts
+
+  - **Website:** [phonic.ai](https://phonic.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

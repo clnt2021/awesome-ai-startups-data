@@ -1,0 +1,23 @@
+name: AI Bot Access Analyzer
+description: AI Bot Access Analyzer tests if AI crawlers from major vendors such as OpenAI, Google and Apple can reach a website.
+source_url: https://ai-bot-analyzer.maxtermedia.com
+category: AI for Marketing & SEO
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It checks for firewall blocks, robots.txt rules and robots meta tags, which affect visibility in AI search. It is free.
+
+  ## Highlights
+
+  - Crawler access test
+  - Robots.txt check
+  - Firewall block check
+
+  ## Company facts
+
+  - **Website:** [ai-bot-analyzer.maxtermedia.com](https://ai-bot-analyzer.maxtermedia.com)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

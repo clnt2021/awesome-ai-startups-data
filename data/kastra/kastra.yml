@@ -1,0 +1,24 @@
+name: Kastra
+description: Kastra is a runtime permission layer for AI agents that checks each prompt, tool call, command and API request before it runs.
+source_url: https://kastra.ai
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It sits in the path where AI systems execute actions and decides what they may do, with checks that take under a millisecond.
+
+  ## Highlights
+
+  - Runtime authorization
+  - Tool call control
+  - Agent permissions
+
+  ## Company facts
+
+  - **Website:** [kastra.ai](https://kastra.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

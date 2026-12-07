@@ -1,0 +1,24 @@
+name: Pine Computer
+description: Pine Computer gives AI agents long-lived cloud machines with a browser, terminal and files, plus a way for a person to take over.
+source_url: https://pinecomputer.io
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers can run their own agent or use Pine's. Access is by request through a console.
+
+  ## Highlights
+
+  - Persistent cloud computers
+  - Browser and shell
+  - Human takeover
+
+  ## Company facts
+
+  - **Website:** [pinecomputer.io](https://pinecomputer.io)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

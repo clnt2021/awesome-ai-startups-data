@@ -1,0 +1,27 @@
+name: Quiver
+description: Quiver is a marketing system for developer products, run by agents, for technical founders and teams selling dev tools. It rests on a single record of truth, change history and APIs.
+source_url: https://www.quivergtm.dev
+category: AI for Marketing & SEO
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It keeps marketing context in one place with explicit states, observability and feedback loops, so agents can work on it reliably. Documentation and a GitHub repository are linked.
+
+  ## Highlights
+
+  - Shared context
+  - Version history
+  - APIs
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [quivergtm.dev](https://www.quivergtm.dev)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

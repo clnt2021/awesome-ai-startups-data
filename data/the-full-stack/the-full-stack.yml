@@ -1,0 +1,23 @@
+name: The Full Stack
+description: The Full Stack offers courses and resources for teams that ship products built on AI, including an LLM bootcamp and a deep learning course.
+source_url: https://fullstackdeeplearning.com
+category: AI for Education
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Content covers production LLM apps, working with AI agents and cloud GPUs, alongside a blog and news.
+
+  ## Highlights
+
+  - LLM bootcamp
+  - Deep learning course
+  - Blog
+
+  ## Company facts
+
+  - **Website:** [fullstackdeeplearning.com](https://fullstackdeeplearning.com)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

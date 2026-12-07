@@ -1,0 +1,23 @@
+name: Perplexity
+description: Perplexity is an AI search engine that answers questions in natural language and supports finding and sharing information.
+source_url: https://www.perplexity.ai
+category: AI Search & Research
+tags:
+  - Consumer
+featured: true
+markdown: |
+  ## Overview
+
+  Users ask a question and receive an AI-written answer instead of a list of links. It is delivered as a web service.
+
+  ## Highlights
+
+  - AI answer engine
+  - Information discovery
+  - Sharing
+
+  ## Company facts
+
+  - **Website:** [perplexity.ai](https://www.perplexity.ai)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

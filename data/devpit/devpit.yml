@@ -1,0 +1,27 @@
+name: devpit
+description: devpit is a free, open-source desktop app for controlling coding agents, with a terminal per project, a work board and cost per call.
+source_url: https://devpit.app
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  An orchestrator spans projects. It runs on Linux, macOS and Windows and is built for running Claude Code agents.
+
+  ## Highlights
+
+  - Terminal per project
+  - Work board
+  - Cost tracking
+  - Orchestrator
+
+  ## Company facts
+
+  - **Website:** [devpit.app](https://devpit.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

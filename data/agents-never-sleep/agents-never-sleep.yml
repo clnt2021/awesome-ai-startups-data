@@ -1,0 +1,22 @@
+name: Agents Never Sleep
+description: Agents Never Sleep is a menu-bar utility for macOS that stops the Mac from sleeping so long-running AI agents can finish, even with the lid closed.
+source_url: https://agentsneversleep.app
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  One slider sets three levels of wakefulness.
+
+  ## Highlights
+
+  - Sleep prevention
+  - Lid-closed mode
+
+  ## Company facts
+
+  - **Website:** [agentsneversleep.app](https://agentsneversleep.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

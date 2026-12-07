@@ -1,0 +1,29 @@
+name: Kittl
+description: Kittl is an online graphic design platform with AI tools for creating designs.
+source_url: https://www.kittl.com
+category: AI Design & 3D
+tags:
+  - Consumer
+  - Europe
+  - Germany
+featured: false
+location:
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It is delivered as a web design app for creators and businesses.
+
+  ## Highlights
+
+  - Graphic design
+  - AI design tools
+
+  ## Company facts
+
+  - **Website:** [kittl.com](https://www.kittl.com)
+  - **Sector:** AI Design & 3D
+  - **Headquarters:** Germany
+updated_at: 2026-12-07 17:45

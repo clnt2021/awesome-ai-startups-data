@@ -1,0 +1,24 @@
+name: Bluejay
+description: Bluejay is a quality assurance platform that tests, monitors and improves voice and chat AI agents before and after deployment.
+source_url: https://getbluejay.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It simulates edge cases, catches regressions, checks security and benchmarks performance of conversational agents. It also publishes CALLM, a benchmark for conversational AI models.
+
+  ## Highlights
+
+  - Voice agent simulation testing
+  - Production monitoring
+  - Regression detection
+  - LLM benchmark
+
+  ## Company facts
+
+  - **Website:** [getbluejay.ai](https://getbluejay.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

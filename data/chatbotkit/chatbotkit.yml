@@ -1,0 +1,25 @@
+name: ChatBotKit
+description: ChatBotKit lets teams build AI agents for customer support, selling and operations that run on schedules and triggers.
+source_url: https://chatbotkit.com
+category: AI Agents & Automation
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Agents connect to a company's data and tools across channels, with security and observability included. It started as a toolkit for AI chatbots.
+
+  ## Highlights
+
+  - Agent builder
+  - Scheduled triggers
+  - Tool connections
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [chatbotkit.com](https://chatbotkit.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

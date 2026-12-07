@@ -1,0 +1,28 @@
+name: MemFree
+description: MemFree is a hybrid AI search engine, free to use, that answers from the web and a user's own knowledge base with citations.
+source_url: https://www.memfree.me
+category: AI Search & Research
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It also offers an AI image generator and UI generator, and needs no sign-up. The project is open source.
+
+  ## Highlights
+
+  - Cited AI search
+  - Knowledge base search
+  - Image generator
+  - UI generator
+
+  ## Company facts
+
+  - **Website:** [memfree.me](https://www.memfree.me)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

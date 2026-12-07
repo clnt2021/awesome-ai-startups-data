@@ -1,0 +1,33 @@
+name: myBytes
+description: myBytes is a Hamburg-based data science and AI consultancy that builds models from a client's own data for mid-sized companies.
+source_url: https://mybytes.com
+category: AI Data & Analytics
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Hamburg
+  country: Germany
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Models are built so the client's team can operate them itself.
+
+  ## Highlights
+
+  - Data science consulting
+  - Custom AI models
+  - Computer vision
+
+  ## Company facts
+
+  - **Website:** [mybytes.com](https://mybytes.com)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** Hamburg, Germany
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

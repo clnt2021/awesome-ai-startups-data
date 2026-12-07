@@ -1,0 +1,23 @@
+name: boldrouter
+description: boldrouter is an OpenAI-compatible AI gateway that routes requests between models with automatic failover and one prepaid bill.
+source_url: https://boldrouter.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers point their existing OpenAI-style client at it to reach multiple models. It is hosted in Switzerland.
+
+  ## Highlights
+
+  - Automatic routing
+  - Failover
+  - Unified prepaid billing
+
+  ## Company facts
+
+  - **Website:** [boldrouter.com](https://boldrouter.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

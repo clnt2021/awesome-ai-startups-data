@@ -1,0 +1,23 @@
+name: Context7
+description: Context7 serves current, version-specific library documentation and code examples to AI coding agents such as Claude, Codex and Cursor.
+source_url: https://context7.com
+category: AI Coding & Software Development
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It works as an MCP server so editors and agents can pull up-to-date docs while writing code. Maintainer, enterprise and paid options are available.
+
+  ## Highlights
+
+  - Version-specific docs
+  - MCP server
+  - Code examples
+
+  ## Company facts
+
+  - **Website:** [context7.com](https://context7.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

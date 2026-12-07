@@ -1,0 +1,26 @@
+name: Superlog
+description: Superlog is autonomous observability software, published as open source, that scans logs for production problems alerts do not catch and reports each in Slack with its impact, cause and a proposed fix.
+source_url: https://superlog.sh
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It uses its own log anomaly detection model, Photon.
+
+  ## Highlights
+
+  - Log anomaly detection
+  - Root cause analysis
+  - Slack reports
+
+  ## Company facts
+
+  - **Website:** [superlog.sh](https://superlog.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

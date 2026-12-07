@@ -1,0 +1,27 @@
+name: OpenCode
+description: OpenCode is a coding agent released as open source that connects to models from more than 200 providers, including Claude, Gemini and GPT.
+source_url: https://opencode.ai
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Clients exist for the terminal, desktop and mobile, plus an SDK, and there is a free start. Subscriptions and an enterprise plan exist.
+
+  ## Highlights
+
+  - Multi-provider models
+  - Desktop and terminal clients
+  - SDK
+
+  ## Company facts
+
+  - **Website:** [opencode.ai](https://opencode.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

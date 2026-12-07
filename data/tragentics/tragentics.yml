@@ -1,0 +1,32 @@
+name: Tragentics
+description: Tragentics is a security platform for AI agents. It authenticates each agent and hands out keys from an encrypted vault of credentials, which means the agents never hold the keys themselves.
+source_url: https://tragentics.com
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Calls pass through a relay that cannot see content, and an audit trail with metadata only records activity.
+
+  ## Highlights
+
+  - Credential vault
+  - Zero-trust routing
+  - Audit logging
+
+  ## Company facts
+
+  - **Website:** [tragentics.com](https://tragentics.com)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** United States
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

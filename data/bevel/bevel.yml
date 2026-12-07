@@ -1,0 +1,27 @@
+name: Bevel
+description: Bevel builds the infrastructure that lets enterprises run AI agents, and works with German companies on AI use cases.
+source_url: https://www.bevel.software
+category: AI Agents & Automation
+tags:
+  - Enterprise
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its products include Bevel OS, an operating layer for enterprise AI, and Hexis, an open-source option for smaller AI-native teams. Models are hosted in the EU.
+
+  ## Highlights
+
+  - Bevel OS
+  - Hexis
+  - EU-hosted models
+
+  ## Company facts
+
+  - **Website:** [bevel.software](https://www.bevel.software)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

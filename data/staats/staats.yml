@@ -1,0 +1,23 @@
+name: Staats
+description: Staats is cookieless web analytics that a coding agent can read, showing real visits, funnels and errors that can be queried from the terminal.
+source_url: https://www.staats.ai
+category: AI Data & Analytics
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It lets an agent see what happened after it shipped a project. A free allowance of monthly events is included.
+
+  ## Highlights
+
+  - Agent-readable analytics
+  - Funnels and errors
+  - Cookieless tracking
+
+  ## Company facts
+
+  - **Website:** [staats.ai](https://www.staats.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

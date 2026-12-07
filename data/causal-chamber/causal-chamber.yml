@@ -1,0 +1,35 @@
+name: Causal Chamber
+description: Causal Chamber builds open-source miniature physical labs where researchers test algorithms against real-world data.
+source_url: https://causalchamber.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Hardware
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Volketswil
+  country: Switzerland
+collections:
+  - open-source-ai-companies
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The Chambers are testbeds for AI and causal research, built by scientists for scientists. It is a spin-off of a university research group.
+
+  ## Highlights
+
+  - Physical testbeds
+  - Open hardware
+  - Research datasets
+
+  ## Company facts
+
+  - **Website:** [causalchamber.ai](https://causalchamber.ai)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Volketswil, Switzerland
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

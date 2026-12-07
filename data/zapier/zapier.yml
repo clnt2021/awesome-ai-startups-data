@@ -1,0 +1,31 @@
+name: Zapier
+description: Zapier is an automation platform that connects web apps and builds AI workflows and agents that run tasks between them.
+source_url: https://zapier.com
+category: AI Agents & Automation
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+markdown: |
+  ## Overview
+
+  Automated workflows, called Zaps, link thousands of apps, and an MCP server lets other AI tools use them. Zapier also integrates OpenAI capabilities into workflows.
+
+  ## Highlights
+
+  - Automated workflows
+  - AI agents
+  - App integrations
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [zapier.com](https://zapier.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** United States
+  - **Founded:** 2012
+updated_at: 2026-12-07 17:45

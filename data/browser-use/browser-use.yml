@@ -1,0 +1,28 @@
+name: Browser Use
+description: Browser Use makes an open-source Python library for AI agents that control web browsers, plus hosted cloud browsers.
+source_url: https://browser-use.com
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - API
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Agents follow natural-language tasks, extract page data, fill forms and navigate across steps with any LLM. Cloud browsers are billed per browser-hour, with a free credit and on-prem and SOC 2 options.
+
+  ## Highlights
+
+  - Browser agents
+  - Cloud browsers
+  - Python library
+
+  ## Company facts
+
+  - **Website:** [browser-use.com](https://browser-use.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

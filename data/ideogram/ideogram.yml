@@ -1,0 +1,28 @@
+name: Ideogram
+description: Ideogram is a media generation platform for creating and editing AI images, with video models, in an app or through an API.
+source_url: https://ideogram.ai
+category: AI Image Generation & Editing
+tags:
+  - API
+  - Open Source
+  - Enterprise
+featured: true
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Tools include an image generator, logo generator and meme generator. Its fourth-generation model is open-weight, with layout control and multilingual text rendering.
+
+  ## Highlights
+
+  - Text-to-image
+  - Logo generator
+  - Editing apps
+  - API
+
+  ## Company facts
+
+  - **Website:** [ideogram.ai](https://ideogram.ai)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

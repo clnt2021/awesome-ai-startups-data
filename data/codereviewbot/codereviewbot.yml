@@ -1,0 +1,22 @@
+name: CodeReviewBot
+description: CodeReviewBot reviews GitHub pull requests automatically and posts feedback on the code changes.
+source_url: https://codereviewbot.ai
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  Teams connect it to their repositories and get review comments on each pull request. It has documentation, a blog and paid pricing.
+
+  ## Highlights
+
+  - Pull request review
+  - GitHub integration
+  - Automated feedback
+
+  ## Company facts
+
+  - **Website:** [codereviewbot.ai](https://codereviewbot.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

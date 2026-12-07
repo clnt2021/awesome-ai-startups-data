@@ -1,0 +1,33 @@
+name: Orcha
+description: Orcha provides AI agents that run accounts payable, accounts receivable and month-end close inside DATEV, SAP, Excel and Teams.
+source_url: https://getorcha.com
+category: AI for Finance & Insurance
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Berlin
+  country: Germany
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The agents do the routine work and the finance team handles the exceptions. The company is also building agentic inventory management with design partners.
+
+  ## Highlights
+
+  - Accounts payable agents
+  - Accounts receivable
+  - Month-end close
+
+  ## Company facts
+
+  - **Website:** [getorcha.com](https://getorcha.com)
+  - **Sector:** AI for Finance & Insurance
+  - **Headquarters:** Berlin, Germany
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

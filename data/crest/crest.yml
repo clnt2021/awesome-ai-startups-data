@@ -1,0 +1,23 @@
+name: Crest
+description: Crest is a notch app for Mac that shows permission requests and questions from Claude Code, Codex and Copilot CLI on the MacBook notch.
+source_url: https://crestnotch.app
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Developers allow or deny requests and answer questions with taps. The notch also works as a hub for files, passwords, system stats, calendar and tasks.
+
+  ## Highlights
+
+  - Agent permission prompts
+  - Tap-to-answer cards
+  - File and password hub
+
+  ## Company facts
+
+  - **Website:** [crestnotch.app](https://crestnotch.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

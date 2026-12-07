@@ -1,0 +1,24 @@
+name: pyannoteAI
+description: pyannoteAI offers a speaker intelligence service that identifies who spoke when in audio, separates overlapping voices and returns speaker metadata.
+source_url: https://www.pyannote.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers use it for speaker diarization in real time, plus voice activity detection in conversation products. A free trial is available and sales can be contacted for larger needs.
+
+  ## Highlights
+
+  - Speaker diarization
+  - Overlapping voice separation
+  - Voice activity detection
+
+  ## Company facts
+
+  - **Website:** [pyannote.ai](https://www.pyannote.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Flowdeck Studio
+description: Flowdeck Studio is a Mac workspace where coding agents can build, launch, test and check iOS and macOS apps from existing Xcode projects.
+source_url: https://flowdeck.studio
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It works with agents from Claude Code, Codex and Cursor, and gives each session a separate Git worktree and simulator. A command-line tool is also available.
+
+  ## Highlights
+
+  - Agent workspace for Apple apps
+  - Per-session worktrees
+  - Simulator testing
+  - CLI
+
+  ## Company facts
+
+  - **Website:** [flowdeck.studio](https://flowdeck.studio)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

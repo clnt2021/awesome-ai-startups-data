@@ -1,0 +1,27 @@
+name: Nomic
+description: Nomic makes GPT4All, a free local chatbot that runs open-source language models on a user's own device, with no cloud needed.
+source_url: https://nomic.ai
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Free Plan
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Formerly listed as GPT4All. It runs on consumer hardware without a GPU or internet connection, keeping data on the machine. Nomic also offers business plans and other products.
+
+  ## Highlights
+
+  - Local chatbot
+  - Open-source models
+  - Offline use
+
+  ## Company facts
+
+  - **Website:** [nomic.ai](https://nomic.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

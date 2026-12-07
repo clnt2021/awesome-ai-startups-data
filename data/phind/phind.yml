@@ -1,0 +1,22 @@
+name: Phind
+description: Phind is an AI-driven search engine for developers, answering programming questions asked in natural language.
+source_url: https://www.phind.com
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Developers type a technical query in plain English and get relevant results. It runs as a web service.
+
+  ## Highlights
+
+  - Developer search
+  - Natural language queries
+
+  ## Company facts
+
+  - **Website:** [phind.com](https://www.phind.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

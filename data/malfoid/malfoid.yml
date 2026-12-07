@@ -1,0 +1,25 @@
+name: Malfoid
+description: Malfoid (formerly Katechon Arc) is an AI short-drama and video studio that produces series starting from an idea, a script or a novel.
+source_url: https://malfoid.tv
+category: AI Video
+tags:
+  - API
+  - Consumer
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Viewers can watch one-minute episodes, with the first parts free. A remote MCP server lets agents create projects, characters, storyboards, video and voice.
+
+  ## Highlights
+
+  - AI short dramas
+  - Storyboards and voice
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [malfoid.tv](https://malfoid.tv)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

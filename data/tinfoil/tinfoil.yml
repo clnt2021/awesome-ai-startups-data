@@ -1,0 +1,24 @@
+name: Tinfoil
+description: Tinfoil is an AI cloud built for privacy, designed so the provider cannot read prompts or inspect what runs on it, and customers can verify this.
+source_url: https://tinfoil.sh
+category: AI Infrastructure & Compute
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It offers chat, an inference API and containers, plus sandboxes where AI agents can run. Tinfoil describes itself as a security research lab.
+
+  ## Highlights
+
+  - Private chat
+  - Inference API
+  - Containers
+  - Agent sandboxes
+
+  ## Company facts
+
+  - **Website:** [tinfoil.sh](https://tinfoil.sh)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: byagent
+description: byagent is a command-line tool that gives the output of Claude Code, Codex or Cursor a permanent shareable link.
+source_url: https://byagent.dev
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Plans, reports, prototypes and posts are published as Markdown or HTML. Readers add line comments that the next agent run can read back. It is free.
+
+  ## Highlights
+
+  - Shareable links
+  - Line comments
+  - Agent skill
+
+  ## Company facts
+
+  - **Website:** [byagent.dev](https://byagent.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

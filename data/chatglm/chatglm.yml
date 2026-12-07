@@ -1,0 +1,24 @@
+name: ChatGLM
+description: ChatGLM is Zhipu's consumer AI assistant, now including AgentMore, a cloud platform for building teams of AI agents.
+source_url: https://chatglm.cn
+category: AI Agents & Automation
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Agents run in the cloud around the clock and handle tasks in parallel. New users get free credits.
+
+  ## Highlights
+
+  - AgentMore multi-agent platform
+  - Cloud agents
+  - Parallel tasks
+
+  ## Company facts
+
+  - **Website:** [chatglm.cn](https://chatglm.cn)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

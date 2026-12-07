@@ -1,0 +1,23 @@
+name: Paralleliq
+description: Paralleliq optimizes GPU use in AI inference clusters, finding wasted capacity so teams can cut spend per token and plan growth.
+source_url: https://www.paralleliq.ai
+category: AI Infrastructure & Compute
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It tracks the pairing of models and GPUs and flags tier misplacement, idle capacity, out-of-memory risk and CPU to GPU imbalance. A demo can be requested.
+
+  ## Highlights
+
+  - GPU fleet efficiency
+  - Waste and risk detection
+  - Capacity forecasting
+
+  ## Company facts
+
+  - **Website:** [paralleliq.ai](https://www.paralleliq.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

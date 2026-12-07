@@ -1,0 +1,26 @@
+name: AI SDK
+description: AI SDK is an open-source TypeScript toolkit from Vercel for building AI apps and agents with streaming, tool use and multi-model support.
+source_url: https://ai-sdk.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works with frameworks such as Next.js, Svelte and Nuxt, and includes templates and provider integrations.
+
+  ## Highlights
+
+  - Streaming
+  - Tool calling
+  - Multi-provider support
+
+  ## Company facts
+
+  - **Website:** [ai-sdk.dev](https://ai-sdk.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

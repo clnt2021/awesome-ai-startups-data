@@ -1,0 +1,24 @@
+name: Botpress
+description: Botpress is a platform for building AI agents, with a visual builder, a natural language builder and a focus on customer support.
+source_url: https://botpress.com
+category: AI Agents & Automation
+tags:
+  - Self-Hosted
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Products include Botpress Studio, a voice offering and an end-to-end agent service. The platform can be self-hosted.
+
+  ## Highlights
+
+  - Visual agent builder
+  - Natural language builder
+  - Voice agents
+
+  ## Company facts
+
+  - **Website:** [botpress.com](https://botpress.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

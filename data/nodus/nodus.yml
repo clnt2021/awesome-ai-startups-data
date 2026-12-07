@@ -1,0 +1,27 @@
+name: NODUS
+description: NODUS is a free browser extension that saves AI chat history locally from assistants including ChatGPT, Claude, Gemini and Copilot, so users can export, tag and search it.
+source_url: https://nodus-ai.app
+category: AI Productivity & Workplace
+tags:
+  - Browser Extension
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  No account is needed and data stays on the user's machine. The project is MIT licensed, with a paid Pro tier and radar tools for Product Hunt, Hacker News and YouTube.
+
+  ## Highlights
+
+  - Local chat capture
+  - Export, tag and search
+  - Multi-assistant support
+
+  ## Company facts
+
+  - **Website:** [nodus-ai.app](https://nodus-ai.app)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

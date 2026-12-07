@@ -1,0 +1,25 @@
+name: AGI, Inc.
+description: AGI, Inc., formerly MultiOn, makes AGI-0, a compact action model, and a private Android agent that reads the display and acts in any app.
+source_url: https://theagi.company
+category: AI Agents & Automation
+tags:
+  - Mobile App
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  The agent works without APIs or integrations and is built to keep data private. It also offers an MCP connection and access by request.
+
+  ## Highlights
+
+  - AGI-0 action model
+  - Screen-reading agent
+  - MCP
+
+  ## Company facts
+
+  - **Website:** [theagi.company](https://theagi.company)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,35 @@
+name: Supabase
+description: Supabase is an open-source Postgres development platform with authentication, instant APIs, realtime, storage, functions and vector embeddings for AI apps.
+source_url: https://supabase.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - Free Plan
+  - Asia
+  - Singapore
+featured: false
+location:
+  country: Singapore
+collections:
+  - open-source-ai-companies
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  It includes an assistant that helps with database queries and schema work. Developers can start for free.
+
+  ## Highlights
+
+  - Postgres database
+  - Vector embeddings
+  - Authentication
+  - AI assistant
+
+  ## Company facts
+
+  - **Website:** [supabase.com](https://supabase.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Singapore
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

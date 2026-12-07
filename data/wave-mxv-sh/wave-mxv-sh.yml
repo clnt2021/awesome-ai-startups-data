@@ -1,0 +1,23 @@
+name: Wave
+description: Wave is a macOS dictation app built natively, turning speech into text with local Whisper or Groq transcription.
+source_url: https://wave.mxv.sh
+category: AI Voice & Speech
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  The local option keeps audio on the device, while Groq gives faster transcription. Users can also call up an AI model anywhere in macOS by voice.
+
+  ## Highlights
+
+  - Dictation
+  - Local Whisper
+  - Groq transcription
+
+  ## Company facts
+
+  - **Website:** [wave.mxv.sh](https://wave.mxv.sh)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

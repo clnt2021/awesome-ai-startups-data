@@ -1,0 +1,34 @@
+name: fynk
+description: fynk is AI-powered contract management software for creating, editing, negotiating and signing contracts.
+source_url: https://fynk.com
+category: AI for Legal
+tags:
+  - Free Plan
+  - B2B
+  - Europe
+  - Austria
+featured: false
+location:
+  city: Vienna
+  country: Austria
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Teams run legal workflows in one place with electronic signatures and templates. A free test is offered.
+
+  ## Highlights
+
+  - Contract management
+  - Electronic signatures
+  - Negotiation
+  - Templates
+
+  ## Company facts
+
+  - **Website:** [fynk.com](https://fynk.com)
+  - **Sector:** AI for Legal
+  - **Headquarters:** Vienna, Austria
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

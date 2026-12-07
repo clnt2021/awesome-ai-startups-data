@@ -1,0 +1,25 @@
+name: Pixelcut
+description: Pixelcut is an AI photo editor with tools for removing backgrounds, upscaling images, erasing objects and generating product photos.
+source_url: https://www.pixelcut.ai
+category: AI Image Generation & Editing
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It also offers AI image and video generation and ad creation. A background remover API and an image upscaler API are available for developers.
+
+  ## Highlights
+
+  - Background remover
+  - Image upscaler
+  - Magic eraser
+  - Generative fill
+
+  ## Company facts
+
+  - **Website:** [pixelcut.ai](https://www.pixelcut.ai)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

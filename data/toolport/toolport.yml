@@ -1,0 +1,26 @@
+name: Toolport
+description: Toolport is a free open-source toolset, with a CLI, a desktop app and a local MCP gateway, that sets up one configuration for many coding agents.
+source_url: https://toolport.app
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports dozens of agents, among them Claude Code, Codex, Cursor and OpenCode. It scans local configuration for secrets stored in plain text, MCP drift, skills and rules, and estimates the starting context size. Pro and team plans exist.
+
+  ## Highlights
+
+  - Agent config management
+  - MCP gateway
+  - Secret scanning
+
+  ## Company facts
+
+  - **Website:** [toolport.app](https://toolport.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

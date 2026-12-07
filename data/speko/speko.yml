@@ -1,0 +1,28 @@
+name: Speko
+description: Speko is a platform for AI phone agents on business calls, with tools to create, test, operate and monitor them, used for interviews, candidate screening and intake calls.
+source_url: https://speko.com
+category: AI Voice & Speech
+tags:
+  - API
+  - Free Plan
+  - B2B
+featured: false
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The Speko Router is a single API that routes across transcription, language and voice synthesis models. New users get free call minutes.
+
+  ## Highlights
+
+  - Phone voice agents
+  - Agent testing and monitoring
+  - Speech router API
+
+  ## Company facts
+
+  - **Website:** [speko.com](https://speko.com)
+  - **Sector:** AI Voice & Speech
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

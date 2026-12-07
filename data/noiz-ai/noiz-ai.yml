@@ -1,0 +1,25 @@
+name: Noiz AI
+description: Noiz AI is a text-to-speech platform with voice cloning, voice design, emotional control, multilingual dubbing and a voice library.
+source_url: https://noiz.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It offers developer APIs for the same voices, and users can shape expressive, human-sounding voices.
+
+  ## Highlights
+
+  - Text-to-speech
+  - Voice cloning
+  - Multilingual dubbing
+  - Developer API
+
+  ## Company facts
+
+  - **Website:** [noiz.ai](https://noiz.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

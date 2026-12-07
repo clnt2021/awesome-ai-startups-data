@@ -1,0 +1,27 @@
+name: Switch AI
+description: "Switch AI manages an agentic workforce: it brings agents from many vendors to work alongside people, checks each for safety and reports its cost and return."
+source_url: https://switchagents.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Enterprise
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Products include shared rooms for teams and agents, a trust scan before agents ship and an ROI view. It also has an open-source collaboration tool.
+
+  ## Highlights
+
+  - Agent rooms
+  - Agent safety scan
+  - Cost and ROI tracking
+
+  ## Company facts
+
+  - **Website:** [switchagents.ai](https://switchagents.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

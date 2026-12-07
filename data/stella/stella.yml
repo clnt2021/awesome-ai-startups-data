@@ -1,0 +1,23 @@
+name: Stella
+description: Stella is a macOS app that searches local files by meaning in natural language, so users find documents without remembering filenames.
+source_url: https://trystella.co
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is private and local-first and tuned for Apple Silicon.
+
+  ## Highlights
+
+  - Semantic file search
+  - Local-first
+  - Natural language queries
+
+  ## Company facts
+
+  - **Website:** [trystella.co](https://trystella.co)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

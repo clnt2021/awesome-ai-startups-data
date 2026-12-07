@@ -1,0 +1,22 @@
+name: Overworld
+description: Overworld develops real-time world models that generate interactive virtual worlds, with Waypoint-1.5 designed to run on ordinary consumer hardware.
+source_url: https://over.world
+category: Foundation Models & AI Labs
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  Its Waypoint models let users step into generated environments rather than only view images. A Waypoint 2 beta is open to join, and developer resources are offered.
+
+  ## Highlights
+
+  - Real-time world models
+  - Local inference
+  - Waypoint models
+
+  ## Company facts
+
+  - **Website:** [over.world](https://over.world)
+  - **Sector:** Foundation Models & AI Labs
+updated_at: 2026-12-07 17:45

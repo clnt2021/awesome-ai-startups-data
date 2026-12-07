@@ -1,0 +1,25 @@
+name: Codex Infinity
+description: Codex Infinity runs autonomous coding agents nonstop on bare-metal servers, giving them root access and no cloud time limits.
+source_url: https://codex-infinity.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Agents ship features, fix regressions and monitor projects, and can run on a customer's existing Claude Max or Codex subscriptions. It has a console, repository connections and paid pricing.
+
+  ## Highlights
+
+  - Always-on coding agents
+  - Bare-metal servers
+  - Root access
+
+  ## Company facts
+
+  - **Website:** [codex-infinity.com](https://codex-infinity.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

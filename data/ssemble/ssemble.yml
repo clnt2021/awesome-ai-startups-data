@@ -1,0 +1,25 @@
+name: Ssemble
+description: Ssemble is an AI clip maker that turns YouTube videos, podcasts and streams into short vertical clips with captions for TikTok, Reels and Shorts.
+source_url: https://www.ssemble.com
+category: AI Video
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It auto-clips, captions and posts, and works as a collaborative video editor with AI plugins. An API and MCP access are available.
+
+  ## Highlights
+
+  - Auto-clipping
+  - Captions
+  - Auto posting
+  - Video editor
+
+  ## Company facts
+
+  - **Website:** [ssemble.com](https://www.ssemble.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

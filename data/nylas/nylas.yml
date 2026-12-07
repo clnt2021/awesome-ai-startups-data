@@ -1,0 +1,32 @@
+name: Nylas
+description: Nylas is a single API that connects apps to over 250 email, calendar and meeting systems such as Gmail, Microsoft, IMAP and Zoom.
+source_url: https://www.nylas.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  It also offers agent accounts that give AI agents their own identities, and meeting intelligence. Developers can integrate in minutes.
+
+  ## Highlights
+
+  - Email and contacts API
+  - Calendar API
+  - Meeting intelligence
+  - Agent accounts
+
+  ## Company facts
+
+  - **Website:** [nylas.com](https://www.nylas.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2014
+updated_at: 2026-12-07 17:45

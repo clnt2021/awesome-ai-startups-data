@@ -1,0 +1,29 @@
+name: promp.it
+description: promp.it is an Italian AI lab that helps people and companies use AI at work, with ready-made tools and guides explained in Italian.
+source_url: https://promp.it
+category: AI for Education
+tags:
+  - Consumer
+  - Europe
+  - Italy
+featured: false
+location:
+  country: Italy
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Content covers finance and cybersecurity uses of AI. It also runs a shop and a guide.
+
+  ## Highlights
+
+  - AI guides in Italian
+  - Ready-made AI tools
+
+  ## Company facts
+
+  - **Website:** [promp.it](https://promp.it)
+  - **Sector:** AI for Education
+  - **Headquarters:** Italy
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,35 @@
+name: AKVANT Technologies
+description: AKVANT Technologies is an AI consultancy that designs and builds AI systems for medium and large companies.
+source_url: https://akvant.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Enterprise
+  - Self-Hosted
+  - Europe
+  - Czech Republic
+featured: false
+location:
+  city: Prague
+  country: Czech Republic
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Its work covers documents, accounting, contracts and analytics. Systems run in the client's own infrastructure or an EU cloud, and data stays in the EU. Customers can request a proposal.
+
+  ## Highlights
+
+  - Document AI
+  - Accounting automation
+  - Contract analysis
+  - Analytics
+
+  ## Company facts
+
+  - **Website:** [akvant.com](https://akvant.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Prague, Czech Republic
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

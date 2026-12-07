@@ -1,0 +1,24 @@
+name: Retrace
+description: Retrace is a replay engine for the executions of AI agents that records, replays, forks and shares agent runs.
+source_url: https://retraceai.tech
+category: AI Developer Platforms & APIs
+tags:
+  - Free Plan
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It captures each LLM call, each tool call and error so developers can debug quickly, and includes eval gates for CI/CD. It is free for a monthly allowance of traces.
+
+  ## Highlights
+
+  - Run recording
+  - Fork and replay
+  - Eval gates
+
+  ## Company facts
+
+  - **Website:** [retraceai.tech](https://retraceai.tech)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,33 @@
+name: Adapt
+description: Adapt is a company agent platform where teams hand work to AI agents built on their own tools and knowledge.
+source_url: https://adapt.com
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It also provides sandboxes, storage and a gateway to models that any agent can use. An open-source company agent is in developer preview.
+
+  ## Highlights
+
+  - Company agents
+  - Sandboxes
+  - Model gateway
+
+  ## Company facts
+
+  - **Website:** [adapt.com](https://adapt.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** San Francisco, United States
+updated_at: 2026-12-07 17:45

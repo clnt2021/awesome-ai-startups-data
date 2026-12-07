@@ -1,0 +1,28 @@
+name: ARBR
+description: ARBR is an open gateway and control plane for AI that routes requests across model providers and adds observability, budgets and governance.
+source_url: https://projectarbr.org
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It sends each task to a suitable model and shows where spend goes. The code is MIT licensed, and a hosted version is available.
+
+  ## Highlights
+
+  - Model routing
+  - Observability
+  - Budgets
+  - Governance
+
+  ## Company facts
+
+  - **Website:** [projectarbr.org](https://projectarbr.org)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

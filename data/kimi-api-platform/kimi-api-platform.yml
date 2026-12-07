@@ -1,0 +1,24 @@
+name: Kimi API Platform
+description: Kimi API Platform is the developer platform for Moonshot AI's Kimi models, which cover coding, agentic tasks, 3D building and financial research.
+source_url: https://kimi.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers call the Kimi K3.1 Pro model and related models through the platform.
+
+  ## Highlights
+
+  - Kimi K3.1 Pro
+  - Coding and agentic models
+  - Developer platform
+
+  ## Company facts
+
+  - **Website:** [kimi.ai](https://kimi.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

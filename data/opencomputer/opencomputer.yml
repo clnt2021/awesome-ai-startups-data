@@ -1,0 +1,27 @@
+name: OpenComputer
+description: "OpenComputer is a cloud computer for coding agents that users can host themselves, released as open source: start a thread from the browser and it ships a change using Claude Code or Codex."
+source_url: https://opencomputer.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs on the user's own cloud or the company's, and is presented as an open-source alternative to Devin. A free start is offered.
+
+  ## Highlights
+
+  - Persistent cloud computer
+  - Self-hosting
+  - Web app threads
+
+  ## Company facts
+
+  - **Website:** [opencomputer.dev](https://opencomputer.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: looot
+description: looot lets AI agents reach thousands of data APIs with a single key and shared balance, showing the price before each call.
+source_url: https://looot.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs in any MCP-compatible agent, including ChatGPT, Codex, Cursor and Claude Code. Agents pay only for calls that run, and there are free tools and docs.
+
+  ## Highlights
+
+  - Single API key
+  - Pay per call
+  - MCP support
+
+  ## Company facts
+
+  - **Website:** [looot.ai](https://looot.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

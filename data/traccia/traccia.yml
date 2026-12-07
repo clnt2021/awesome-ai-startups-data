@@ -1,0 +1,25 @@
+name: Traccia
+description: Traccia is a vendor-neutral control plane for AI agents in production, covering observability, evaluation and governance, along with policy enforcement at runtime.
+source_url: https://traccia.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It records every step an agent takes so teams keep control. A free start and demo are offered.
+
+  ## Highlights
+
+  - Agent observability
+  - Evaluation
+  - Governance
+  - Policy enforcement
+
+  ## Company facts
+
+  - **Website:** [traccia.ai](https://traccia.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

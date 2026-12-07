@@ -1,0 +1,27 @@
+name: Evidence
+description: "Evidence is business intelligence written as code: users build data products from SQL and markdown, and the tool is open source."
+source_url: https://evidence.dev
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - Enterprise
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports internal analytics, embedded analytics and an analytics agent that answers data questions in plain language. An enterprise edition adds security and identity features.
+
+  ## Highlights
+
+  - BI as code
+  - Analytics agent
+  - Embedded analytics
+
+  ## Company facts
+
+  - **Website:** [evidence.dev](https://evidence.dev)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

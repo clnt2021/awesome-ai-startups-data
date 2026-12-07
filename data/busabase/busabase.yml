@@ -1,0 +1,26 @@
+name: Busabase
+description: Busabase is an open-source context database and workspace where AI agents and people share data, docs, skills and apps.
+source_url: https://busabase.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is MIT licensed and can run on a user's machine, self-hosted inside a network, or as Busabase Cloud. Plugins connect Codex, Claude Code and others to a shared knowledge base.
+
+  ## Highlights
+
+  - Context database
+  - Agent workspace
+  - Coding agent plugins
+
+  ## Company facts
+
+  - **Website:** [busabase.com](https://busabase.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

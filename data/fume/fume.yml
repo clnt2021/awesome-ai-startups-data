@@ -1,0 +1,33 @@
+name: Fume
+description: Fume delivers and manages AI agents that take over manual fund operations work for administrators, managers and family offices.
+source_url: https://www.fume.finance
+category: AI for Finance & Insurance
+tags:
+  - B2B
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Locarno
+  country: Switzerland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Agents ingest broker reports, normalize trades, push net asset values and run reconciliations.
+
+  ## Highlights
+
+  - Fund operations agents
+  - NAV pushing
+  - Reconciliation
+
+  ## Company facts
+
+  - **Website:** [fume.finance](https://www.fume.finance)
+  - **Sector:** AI for Finance & Insurance
+  - **Headquarters:** Locarno, Switzerland
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

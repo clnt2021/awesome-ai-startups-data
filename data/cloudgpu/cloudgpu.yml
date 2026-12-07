@@ -1,0 +1,24 @@
+name: CloudGPU
+description: CloudGPU rents cloud GPUs for ComfyUI and model training, and sells access to chat, image and audio models via an OpenAI-compatible API.
+source_url: https://cloudgpu.app
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Both services share one prepaid balance. GPU access works over SSH, Jupyter and ComfyUI, and has a REST API plus an MCP server that create instances and jobs.
+
+  ## Highlights
+
+  - GPU rental
+  - OpenAI-compatible gateway
+  - REST API and MCP
+
+  ## Company facts
+
+  - **Website:** [cloudgpu.app](https://cloudgpu.app)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

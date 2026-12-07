@@ -1,0 +1,23 @@
+name: XiuAI
+description: XiuAI is a hosted multi-model API with OpenAI, Anthropic and Gemini compatible routes, scoped API keys and usage-based billing.
+source_url: https://router.xiu.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It records usage and cost per request, offers discounted rates and does not train on customer conversations.
+
+  ## Highlights
+
+  - Multi-model API
+  - Scoped keys
+  - Usage records
+
+  ## Company facts
+
+  - **Website:** [router.xiu.ai](https://router.xiu.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: HyperProbe
+description: HyperProbe is an AI on-call agent that investigates live production failures, so backend engineers find causes without redeploying or reproducing them locally.
+source_url: https://hyperprobe.co
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  When an alert fires, the agent investigates the failing service so engineers can find the cause in running systems. It is built for backend engineering teams and offers demos and a trial.
+
+  ## Highlights
+
+  - AI on-call agent
+  - Production debugging
+  - No redeploy
+
+  ## Company facts
+
+  - **Website:** [hyperprobe.co](https://hyperprobe.co)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: PMB
+description: PMB gives AI coding agents such as Claude Code, Cursor and Zed a persistent local memory of decisions, lessons and facts kept in one SQLite file.
+source_url: https://pmbai.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works offline with no API keys or cloud, connects through MCP and is open source under Apache 2.0.
+
+  ## Highlights
+
+  - Local-first memory
+  - MCP integration
+  - SQLite storage
+
+  ## Company facts
+
+  - **Website:** [pmbai.dev](https://pmbai.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

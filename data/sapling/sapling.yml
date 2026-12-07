@@ -1,0 +1,25 @@
+name: Sapling
+description: Sapling offers a language model API and writing assistant for grammar checking, autocomplete, AI detection, paraphrasing and sentiment analysis.
+source_url: https://sapling.ai
+category: AI Writing & Content
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It provides an API, SDK, MCP server and turnkey integrations for customer-facing teams.
+
+  ## Highlights
+
+  - Grammar checking
+  - AI detection
+  - API and SDK
+  - Writing assistant
+
+  ## Company facts
+
+  - **Website:** [sapling.ai](https://sapling.ai)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Constellation Gate AI
+description: Constellation Gate AI is a gateway that blocks prompt injection, redacts sensitive data, records every message and cuts token spend for teams using AI.
+source_url: https://constellationgate.ai
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Users point their desktop tools and agents at Gate, which works with the subscriptions they already have. It also includes a chat for hundreds of models.
+
+  ## Highlights
+
+  - Injection defense and redaction
+  - Audit trail
+  - Token savings
+  - Multi-model chat
+
+  ## Company facts
+
+  - **Website:** [constellationgate.ai](https://constellationgate.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

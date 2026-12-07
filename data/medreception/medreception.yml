@@ -1,0 +1,24 @@
+name: MedReception
+description: MedReception is an AI receptionist for clinics and private practices that answers every call, schedules appointments and routes urgent calls.
+source_url: https://medreception.ai
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It books straight into the practice's EMR, sends reminders and handles patient intake. It states HIPAA compliance.
+
+  ## Highlights
+
+  - 24/7 call answering
+  - EMR booking
+  - Patient intake
+  - Urgent call routing
+
+  ## Company facts
+
+  - **Website:** [medreception.ai](https://medreception.ai)
+  - **Sector:** AI for Healthcare & Life Sciences
+updated_at: 2026-12-07 17:45

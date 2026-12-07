@@ -1,0 +1,26 @@
+name: Tiledesk
+description: Tiledesk is an open-source, no-code platform for building AI chatbots and connecting them to live agents.
+source_url: https://tiledesk.com
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams design, test and launch conversation flows across channels, with use cases in customer support and lead qualification, and a copilot for human agents.
+
+  ## Highlights
+
+  - Chatbot design studio
+  - Live agent handoff
+  - Multi-channel flows
+
+  ## Company facts
+
+  - **Website:** [tiledesk.com](https://tiledesk.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

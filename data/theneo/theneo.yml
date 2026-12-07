@@ -1,0 +1,25 @@
+name: Theneo
+description: Theneo uses AI to generate and maintain API documentation, with private developer portals and real-time co-editing.
+source_url: https://theneo.io
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It adds changelogs, MCP, llms.txt and an Ask AI bot so agents can use the docs too. A free start is offered.
+
+  ## Highlights
+
+  - API reference generation
+  - Developer portal
+  - Ask AI bot
+  - Changelog
+
+  ## Company facts
+
+  - **Website:** [theneo.io](https://theneo.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

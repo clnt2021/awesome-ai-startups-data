@@ -1,0 +1,25 @@
+name: GitWarren
+description: GitWarren is a local, pull-request-style code review app for checking what AI coding agents wrote before it reaches GitHub.
+source_url: https://gitwarren.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It reads the working tree directly, including staged, unstaged and untracked files. It is open source.
+
+  ## Highlights
+
+  - Local code review
+  - Working tree reading
+  - Agent output review
+
+  ## Company facts
+
+  - **Website:** [gitwarren.com](https://gitwarren.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

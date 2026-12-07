@@ -1,0 +1,24 @@
+name: Blackbox
+description: Blackbox runs secure AI infrastructure for training and inference, with encrypted inference and security agents watching GPU machines.
+source_url: https://www.blackbox.ai
+category: AI Infrastructure & Compute
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It offers a secure AI cloud, compute and training services where prompts stay encrypted from app to GPU. It began as an AI coding assistant with completions and chat.
+
+  ## Highlights
+
+  - Secure compute
+  - Encrypted inference
+  - Training agents
+
+  ## Company facts
+
+  - **Website:** [blackbox.ai](https://www.blackbox.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

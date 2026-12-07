@@ -1,0 +1,28 @@
+name: OpenSEO
+description: OpenSEO is an open-source SEO platform for finding keywords, tracking rankings and backlinks and auditing sites, and AI agents can use it over MCP.
+source_url: https://openseo.so
+category: AI for Marketing & SEO
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is an alternative to the big paid SEO suites and bills by usage. The software can be self-hosted for free or connected to agents through MCP.
+
+  ## Highlights
+
+  - Keyword research
+  - Backlink analysis
+  - Rank tracking
+  - Site audits
+
+  ## Company facts
+
+  - **Website:** [openseo.so](https://openseo.so)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

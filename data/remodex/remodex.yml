@@ -1,0 +1,26 @@
+name: Remodex
+description: Remodex is an open-source iPhone app, with an Android beta, for remote control of Codex on a Mac.
+source_url: https://remodex.site
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Mobile App
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  A bridge installed on the Mac pairs with the phone through end-to-end encrypted pairing, so developers can steer coding agents away from their desk.
+
+  ## Highlights
+
+  - Remote Codex control
+  - Mac bridge
+  - Encrypted pairing
+
+  ## Company facts
+
+  - **Website:** [remodex.site](https://remodex.site)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

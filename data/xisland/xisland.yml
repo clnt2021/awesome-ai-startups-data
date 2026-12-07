@@ -1,0 +1,23 @@
+name: xIsland
+description: xIsland is a native macOS app that turns the screen notch into a control panel for coding agents such as Claude Code, Codex, OpenCode and Gemini.
+source_url: https://xisland.app
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Developers can monitor and approve agent actions and manage sessions from the notch. It is a free native Swift app.
+
+  ## Highlights
+
+  - Agent monitoring
+  - Approval prompts
+  - Notch interface
+
+  ## Company facts
+
+  - **Website:** [xisland.app](https://xisland.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

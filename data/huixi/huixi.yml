@@ -1,0 +1,25 @@
+name: Huixi
+description: Huixi builds a full-stack computing platform for embodied AI, covering chips, modules, a software toolchain and foundation models for robot makers.
+source_url: https://huixi.tech
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Products include R1 series chips, RCM modules, and tools such as RhinoVLA, RhinoForge and a model zoo. It also offers chips for mobility.
+
+  ## Highlights
+
+  - R1 chips
+  - RCM modules
+  - Software toolchain
+  - Foundation models
+
+  ## Company facts
+
+  - **Website:** [huixi.tech](https://huixi.tech)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

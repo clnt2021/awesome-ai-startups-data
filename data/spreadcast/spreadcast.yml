@@ -1,0 +1,23 @@
+name: Spreadcast
+description: Spreadcast creates, writes and schedules on-brand social media posts for 11 networks from a single calendar.
+source_url: https://spreadcast.app
+category: AI for Marketing & SEO
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It can draft posts from a link to a mobile app listing or a website. It also exposes a hosted MCP server that Claude and ChatGPT can use.
+
+  ## Highlights
+
+  - AI post generator
+  - Scheduling calendar
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [spreadcast.app](https://spreadcast.app)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

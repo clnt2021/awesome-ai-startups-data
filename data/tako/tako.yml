@@ -1,0 +1,32 @@
+name: Tako
+description: Tako is a search API for AI agents covering the web and data, returning cited results and structured data such as statistics, datasets and charts.
+source_url: https://tako.com
+category: AI Search & Research
+tags:
+  - API
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Search runs over a curated index of authoritative sources, with company and people search added.
+
+  ## Highlights
+
+  - Cited web search
+  - Structured data
+  - Company and people search
+
+  ## Company facts
+
+  - **Website:** [tako.com](https://tako.com)
+  - **Sector:** AI Search & Research
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

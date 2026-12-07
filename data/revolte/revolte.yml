@@ -1,0 +1,24 @@
+name: Revolte
+description: Revolte is a platform using AI for software engineering teams that automates development, testing, release and production operations.
+source_url: https://revolte.ai
+category: AI Coding & Software Development
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It turns specifications into deployable code and resolves production incidents before on-call engineers are paged. Automated quality engineering is listed as coming soon.
+
+  ## Highlights
+
+  - Specification to code
+  - Incident resolution
+  - Automated quality engineering
+
+  ## Company facts
+
+  - **Website:** [revolte.ai](https://revolte.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

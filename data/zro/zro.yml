@@ -1,0 +1,26 @@
+name: Zro
+description: Zro by MoonMath.ai serves open coding models such as GLM and DeepSeek across several regions for use with coding agents.
+source_url: https://zro.moonmath.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The inference service keeps no record of requests. It has a model catalog, documentation and pricing page.
+
+  ## Highlights
+
+  - Open-model inference
+  - Multi-region serving
+  - No request retention
+
+  ## Company facts
+
+  - **Website:** [zro.moonmath.ai](https://zro.moonmath.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Dotient
+description: Dotient is a desktop app that runs locally and searches personal files by meaning, so users find them by describing how they look.
+source_url: https://dotient.com
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Files are indexed on the user's own machine with a vision model, with no cloud and no uploads.
+
+  ## Highlights
+
+  - Semantic file search
+  - Local indexing
+  - Visual search
+
+  ## Company facts
+
+  - **Website:** [dotient.com](https://dotient.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

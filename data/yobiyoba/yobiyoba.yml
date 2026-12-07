@@ -1,0 +1,23 @@
+name: YobiYoba
+description: YobiYoba is an automatic transcription service with an editor, priced only by the length of speech transcribed.
+source_url: https://www.yobiyoba.com
+category: AI Voice & Speech
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload audio, review the transcript in the editor and correct it.
+
+  ## Highlights
+
+  - Automatic transcription
+  - Transcript editor
+  - Pay by speech time
+
+  ## Company facts
+
+  - **Website:** [yobiyoba.com](https://www.yobiyoba.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

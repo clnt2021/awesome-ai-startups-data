@@ -1,0 +1,25 @@
+name: Sourcegraph
+description: Sourcegraph gives people and AI agents context across an entire codebase through code search and agentic search.
+source_url: https://sourcegraph.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Products include Deep Search and Code Search, and the Cody codebase-aware assistant. The free tier covers AI chat and commands.
+
+  ## Highlights
+
+  - Code search
+  - Deep Search
+  - Cody assistant
+
+  ## Company facts
+
+  - **Website:** [sourcegraph.com](https://sourcegraph.com)
+  - **Sector:** AI Coding & Software Development
+  - **Founded:** 2017
+updated_at: 2026-12-07 17:45

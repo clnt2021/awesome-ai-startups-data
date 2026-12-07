@@ -1,0 +1,23 @@
+name: Colormind
+description: Colormind generates color palettes in one click using a deep neural network trained on photos, films and art.
+source_url: https://colormind.io
+category: AI Design & 3D
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Designers pick or lock colors and get matching schemes, with preview on website and template mockups and a palette-from-image option. It runs in the browser.
+
+  ## Highlights
+
+  - Palette generation
+  - Image upload palettes
+  - Website and template previews
+
+  ## Company facts
+
+  - **Website:** [colormind.io](https://colormind.io)
+  - **Sector:** AI Design & 3D
+updated_at: 2026-12-07 17:45

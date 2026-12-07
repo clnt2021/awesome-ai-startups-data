@@ -1,0 +1,23 @@
+name: Brilliant
+description: Brilliant is a visual, interactive tutoring app for math and coding, from fifth grade through college.
+source_url: https://brilliant.org
+category: AI for Education
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Its tutor Koji guides beginners, helps with homework and supports test preparation. Topics include algebra, calculus, Python and computer science.
+
+  ## Highlights
+
+  - Interactive lessons
+  - AI tutor Koji
+  - Math and coding
+
+  ## Company facts
+
+  - **Website:** [brilliant.org](https://brilliant.org)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

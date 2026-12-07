@@ -1,0 +1,23 @@
+name: Macuse
+description: Macuse is a native Mac app and MCP server linking AI clients such as Claude, Codex, Cursor and Raycast to the apps on a Mac.
+source_url: https://macuse.app
+category: AI Agents & Automation
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  AI assistants can work with Reminders, Notes, Mail, Calendar and other apps, and control stays local with permissions the user grants explicitly.
+
+  ## Highlights
+
+  - MCP server
+  - Mac app control
+  - Explicit permissions
+
+  ## Company facts
+
+  - **Website:** [macuse.app](https://macuse.app)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

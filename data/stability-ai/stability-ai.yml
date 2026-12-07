@@ -1,0 +1,35 @@
+name: Stability AI
+description: Stability AI develops generative models for image, video, audio and 3D, offered to teams and creators for content production.
+source_url: https://stability.ai
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Self-Hosted
+  - Enterprise
+  - Europe
+  - United Kingdom
+featured: true
+location:
+  city: London
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Models can be self-hosted under a license or used through an API, and the company also makes the Stable Audio models and the DreamStudio image interface.
+
+  ## Highlights
+
+  - Image models
+  - Audio models
+  - Video and 3D
+  - Self-hosting
+
+  ## Company facts
+
+  - **Website:** [stability.ai](https://stability.ai)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** London, United Kingdom
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

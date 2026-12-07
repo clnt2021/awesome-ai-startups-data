@@ -1,0 +1,24 @@
+name: RightNow AI
+description: RightNow AI tunes AI models to the level of the GPU kernel for a given GPU type and hosts optimized models through model APIs.
+source_url: https://www.rightnowai.co
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It measures the result against the stock engine so customers can serve the model on their own GPUs. It also offers research and startup discounts on open models.
+
+  ## Highlights
+
+  - GPU kernel optimization
+  - Model APIs
+  - Model hosting
+
+  ## Company facts
+
+  - **Website:** [rightnowai.co](https://www.rightnowai.co)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

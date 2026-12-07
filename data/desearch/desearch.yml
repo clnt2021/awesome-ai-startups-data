@@ -1,0 +1,24 @@
+name: Desearch
+description: Desearch is a search API for AI agents that reaches the open web, social networks, people, companies and page contents.
+source_url: https://www.desearch.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  One API returns ranked pages and cited answers, fetches clean page content and searches X, TikTok, Instagram, YouTube and Reddit.
+
+  ## Highlights
+
+  - Web search
+  - Page extraction
+  - Social APIs
+  - People and company search
+
+  ## Company facts
+
+  - **Website:** [desearch.ai](https://www.desearch.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,31 @@
+name: Trulience
+description: Trulience is a platform for interactive avatars, giving any language model a lifelike face that speaks several languages.
+source_url: https://www.trulience.com
+category: AI Video
+tags:
+  - API
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Teams build and embed AI avatars using an avatar creator, with documentation for developers.
+
+  ## Highlights
+
+  - Interactive avatars
+  - Avatar creator
+  - Multilingual
+
+  ## Company facts
+
+  - **Website:** [trulience.com](https://www.trulience.com)
+  - **Sector:** AI Video
+  - **Headquarters:** United Kingdom
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

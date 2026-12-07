@@ -1,0 +1,27 @@
+name: Typesense
+description: Typesense is a search engine, open source, for quick site and app search that tolerates typos and supports vector search.
+source_url: https://typesense.org
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It can be self-hosted or run in Typesense Cloud, and is presented as an alternative to hosted search and vector database services.
+
+  ## Highlights
+
+  - Typo-tolerant search
+  - Vector search
+  - Simple APIs
+
+  ## Company facts
+
+  - **Website:** [typesense.org](https://typesense.org)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

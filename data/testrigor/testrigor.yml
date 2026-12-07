@@ -1,0 +1,23 @@
+name: testRigor
+description: testRigor is an AI test automation tool where end-to-end tests are written in plain English and heal themselves when the app changes.
+source_url: https://testrigor.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It covers web and other app testing and works alongside coding agents such as Claude Code.
+
+  ## Highlights
+
+  - Plain English tests
+  - Self-healing
+  - Branch validation
+
+  ## Company facts
+
+  - **Website:** [testrigor.com](https://testrigor.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

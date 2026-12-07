@@ -1,0 +1,26 @@
+name: Aleph Alpha
+description: Aleph Alpha develops specialized language models and AI solutions for companies and public institutions in Europe.
+source_url: https://aleph-alpha.com
+category: Foundation Models & AI Labs
+tags:
+  - Enterprise
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its model line includes one called Bienenelfe, and it offers a platform and services around the models. Open source material is linked as well.
+
+  ## Highlights
+
+  - Language models
+  - AI platform
+  - Services for institutions
+
+  ## Company facts
+
+  - **Website:** [aleph-alpha.com](https://aleph-alpha.com)
+  - **Sector:** Foundation Models & AI Labs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: UI Verify
+description: UI Verify offers visual regression testing aimed at coding agents, so Claude Code, Cursor or Codex can see what a UI change did and fix it before it ships.
+source_url: https://uiverify.ai
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It plugs into Storybook, Playwright, Vitest and mobile apps through a CLI and an MCP server, and re-checks every pull request in CI.
+
+  ## Highlights
+
+  - Visual regression testing
+  - CLI and MCP server
+  - CI checks
+
+  ## Company facts
+
+  - **Website:** [uiverify.ai](https://uiverify.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

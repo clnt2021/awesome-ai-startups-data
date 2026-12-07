@@ -1,0 +1,32 @@
+name: TrustalAI
+description: TrustalAI is a French software company that adds measurable uncertainty estimates to the decisions of AI perception systems.
+source_url: https://www.trustalai.com
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Vélizy-Villacoublay
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The aim is to make AI reliable before costly errors, for physical AI and perception use cases. Demos are available on request.
+
+  ## Highlights
+
+  - Uncertainty estimation
+  - AI reliability
+
+  ## Company facts
+
+  - **Website:** [trustalai.com](https://www.trustalai.com)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Vélizy-Villacoublay, France
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: Klangio
+description: Klangio uses AI to turn songs, MP3 files and YouTube clips into notation, guitar tabs and MIDI.
+source_url: https://klang.io
+category: AI Music
+tags:
+  - API
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Products include a transcription studio for every instrument, a plugin for audio to MIDI in a DAW, a transcription API and instrument apps such as Piano2Notes. A free try needs no account.
+
+  ## Highlights
+
+  - Music transcription
+  - Audio to MIDI plugin
+  - Transcription API
+
+  ## Company facts
+
+  - **Website:** [klang.io](https://klang.io)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: You.com
+description: You.com offers search and inference APIs that developers use to build AI applications.
+source_url: https://you.com
+category: AI Search & Research
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  The APIs handle web search, content extraction, answers and multi-step research, and include an inference router. Billing is usage-based.
+
+  ## Highlights
+
+  - Search API
+  - Content extraction
+  - Research API
+  - Inference router
+
+  ## Company facts
+
+  - **Website:** [you.com](https://you.com)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

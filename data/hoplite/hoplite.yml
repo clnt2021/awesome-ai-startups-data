@@ -1,0 +1,24 @@
+name: Hoplite
+description: Hoplite moves a developer's local coding agent configuration to the cloud, with agents that work in Slack, start on automations and fix pull request comments.
+source_url: https://hoplite.sh
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Every thread is shared with the team, and no reconfiguration is required.
+
+  ## Highlights
+
+  - Cloud coding agents
+  - Slack agent
+  - Automations
+  - PR auto-fix
+
+  ## Company facts
+
+  - **Website:** [hoplite.sh](https://hoplite.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Agent Standup
+description: Agent Standup presents sessions from several coding agents, including Mistral Vibe, as a live team call, so developers see which agent is working or waiting.
+source_url: https://agent-standup.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs as a VS Code extension, a CLI and a macOS app, is free and open source, and tracks tokens per agent.
+
+  ## Highlights
+
+  - Live agent status
+  - Token tracking
+  - VS Code extension
+
+  ## Company facts
+
+  - **Website:** [agent-standup.com](https://agent-standup.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

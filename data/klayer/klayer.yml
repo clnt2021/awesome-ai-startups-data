@@ -1,0 +1,33 @@
+name: Klayer
+description: Klayer is a French AI consultancy that designs and deploys specialized Claude agents for each business function.
+source_url: https://klayer.ai
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It supports companies from strategy to adoption, working entirely within the Claude ecosystem.
+
+  ## Highlights
+
+  - Specialized Claude agents
+  - AI strategy
+  - Adoption support
+
+  ## Company facts
+
+  - **Website:** [klayer.ai](https://klayer.ai)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Paris, France
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

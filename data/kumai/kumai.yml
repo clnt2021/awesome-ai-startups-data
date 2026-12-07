@@ -1,0 +1,34 @@
+name: kumai
+description: kumai is a consultancy that helps small and mid-sized companies with AI, business intelligence and data strategy.
+source_url: https://www.kumai.ch
+category: AI Data & Analytics
+tags:
+  - B2B
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Küsnacht
+  country: Switzerland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Services cover data foundations, BI and AI, plus an academy, an AI and BI assessment and a product called VIA. Clients need no in-house tech hire.
+
+  ## Highlights
+
+  - Data foundations
+  - Business intelligence
+  - AI consulting
+  - Kumai Academy
+
+  ## Company facts
+
+  - **Website:** [kumai.ch](https://www.kumai.ch)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** Küsnacht, Switzerland
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

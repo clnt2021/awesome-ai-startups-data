@@ -1,0 +1,26 @@
+name: Plurai
+description: Plurai provides simulation and post-training tools that continuously improve the reliability and cost of AI agents.
+source_url: https://www.plurai.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams run agentic world simulations and train custom models from them. It offers a simulation plugin, research papers and open-source components.
+
+  ## Highlights
+
+  - Agent simulation
+  - Model post-training
+  - Simulation plugin
+
+  ## Company facts
+
+  - **Website:** [plurai.ai](https://www.plurai.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

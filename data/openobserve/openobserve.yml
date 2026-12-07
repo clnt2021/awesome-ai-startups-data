@@ -1,0 +1,27 @@
+name: OpenObserve
+description: OpenObserve is an observability platform for logs, metrics, traces and user monitoring, including AI and LLM workloads, built for engineering teams.
+source_url: https://openobserve.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  One platform stores and searches telemetry from applications and infrastructure, and it also covers monitoring of LLM-based systems. The software is open source and can be run on your own servers.
+
+  ## Highlights
+
+  - Logs, metrics and traces
+  - LLM workload monitoring
+  - Real user monitoring
+
+  ## Company facts
+
+  - **Website:** [openobserve.ai](https://openobserve.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

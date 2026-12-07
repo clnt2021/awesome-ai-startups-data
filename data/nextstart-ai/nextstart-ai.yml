@@ -1,0 +1,33 @@
+name: NextStart.AI
+description: NextStart.AI is a Paris-based firm that trains and advises large organizations on generative AI, with strategy consulting, role-specific training and AI agents.
+source_url: https://www.nextstart.ai
+category: AI for Education
+tags:
+  - B2B
+  - Enterprise
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It helps companies embed generative AI in each job. The site covers its offer, client cases and a Cowork agent.
+
+  ## Highlights
+
+  - Generative AI training
+  - Strategy consulting
+  - AI agents
+
+  ## Company facts
+
+  - **Website:** [nextstart.ai](https://www.nextstart.ai)
+  - **Sector:** AI for Education
+  - **Headquarters:** Paris, France
+  - **Founded:** 2016
+updated_at: 2026-12-07 17:45

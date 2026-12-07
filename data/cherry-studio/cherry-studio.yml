@@ -1,0 +1,28 @@
+name: Cherry Studio
+description: Cherry Studio is a free, open-source AI desktop client with chat, agents, AI drawing and a knowledge base, for Windows, macOS and Linux.
+source_url: https://cherryai.com.cn
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports all major large models and stores data locally.
+
+  ## Highlights
+
+  - Multi-model chat
+  - AI agents
+  - Knowledge base
+  - Local data storage
+
+  ## Company facts
+
+  - **Website:** [cherryai.com.cn](https://cherryai.com.cn)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

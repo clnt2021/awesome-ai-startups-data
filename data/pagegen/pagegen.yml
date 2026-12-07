@@ -1,0 +1,24 @@
+name: PageGen
+description: PageGen is a free AI generator that turns a one-sentence description into a finished, mobile-friendly HTML page using its own trained model.
+source_url: https://pagegen.ai
+category: No-Code & AI App Builders
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  No sign-up is needed. Users can keep editing, download or share the page, and can start from text, screenshots or templates. Signing in with GitHub saves pages.
+
+  ## Highlights
+
+  - Text-to-page generation
+  - Single-file HTML export
+  - Templates
+
+  ## Company facts
+
+  - **Website:** [pagegen.ai](https://pagegen.ai)
+  - **Sector:** No-Code & AI App Builders
+updated_at: 2026-12-07 17:45

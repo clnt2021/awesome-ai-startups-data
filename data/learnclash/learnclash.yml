@@ -1,0 +1,35 @@
+name: LearnClash
+description: LearnClash is a mobile quiz game where players duel a real opponent one-on-one on any topic and learn from explanations after each answer.
+source_url: https://learnclash.com
+category: AI for Education
+tags:
+  - Mobile App
+  - Free Plan
+  - Consumer
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Baar
+  country: Switzerland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  AI generates the questions. Missed questions return later through spaced repetition, and players are ranked with ELO scores. It is free on iOS and Android and shows no ads.
+
+  ## Highlights
+
+  - 1v1 quiz duels
+  - ELO rankings
+  - Spaced repetition
+
+  ## Company facts
+
+  - **Website:** [learnclash.com](https://learnclash.com)
+  - **Sector:** AI for Education
+  - **Headquarters:** Baar, Switzerland
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

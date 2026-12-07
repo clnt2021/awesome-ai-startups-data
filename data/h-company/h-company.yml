@@ -1,0 +1,33 @@
+name: H Company
+description: H Company runs an AI research lab and an agentic platform for enterprises that works across systems without rebuilding a company's stack.
+source_url: https://www.hcompany.ai
+category: Foundation Models & AI Labs
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It offers products, research and docs, with deployments on a European sovereign cloud.
+
+  ## Highlights
+
+  - Agentic platform
+  - Research lab
+
+  ## Company facts
+
+  - **Website:** [hcompany.ai](https://www.hcompany.ai)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Paris, France
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

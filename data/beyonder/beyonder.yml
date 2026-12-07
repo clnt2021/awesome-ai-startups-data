@@ -1,0 +1,32 @@
+name: BEYONDER
+description: BEYONDER is a Swiss firm that helps companies build AI skills through strategy work, workshops and training.
+source_url: https://www.beyonder.ch
+category: AI for Education
+tags:
+  - B2B
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Gebenstorf
+  country: Switzerland
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Services cover roadmaps, tool selection and data protection, plus workshops that turn a team into an internal AI unit.
+
+  ## Highlights
+
+  - AI strategy
+  - Team training
+  - Workshops
+
+  ## Company facts
+
+  - **Website:** [beyonder.ch](https://www.beyonder.ch)
+  - **Sector:** AI for Education
+  - **Headquarters:** Gebenstorf, Switzerland
+  - **Founded:** 2013
+updated_at: 2026-12-07 17:45

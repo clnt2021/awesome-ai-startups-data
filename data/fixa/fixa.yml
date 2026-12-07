@@ -1,0 +1,24 @@
+name: Fixa
+description: "Fixa works as an AI software engineer with a cloud computer of its own: give it a GitHub repository or an idea and it writes, runs and tests the code, then opens a pull request."
+source_url: https://fixa.dev
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It offers a plan mode that shows the steps before any code changes, and tests the interface itself.
+
+  ## Highlights
+
+  - Cloud dev environment
+  - UI testing
+  - Pull requests
+  - Plan mode
+
+  ## Company facts
+
+  - **Website:** [fixa.dev](https://fixa.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

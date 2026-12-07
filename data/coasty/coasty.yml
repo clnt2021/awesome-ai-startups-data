@@ -1,0 +1,23 @@
+name: Coasty
+description: Coasty builds environments where agents operate computers, plus agent trajectories and evaluation, for AI research and reinforcement learning.
+source_url: https://coasty.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It works toward multi-agent living worlds and runs agents in isolated environments so one compromised agent does not affect others.
+
+  ## Highlights
+
+  - RL environments
+  - Agent trajectories
+  - Evaluation
+
+  ## Company facts
+
+  - **Website:** [coasty.ai](https://coasty.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

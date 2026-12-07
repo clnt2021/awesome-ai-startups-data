@@ -1,0 +1,33 @@
+name: Anyscale
+description: Anyscale is a compute platform built on the Ray framework for developing, deploying and managing scalable AI and Python applications on any cloud.
+source_url: https://www.anyscale.com
+category: AI Infrastructure & Compute
+tags:
+  - Open Source
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It serves foundation model builders and teams running data-intensive workloads. KubeRay support is available with a free trial and credits.
+
+  ## Highlights
+
+  - Ray-based compute
+  - Scalable AI workloads
+  - Multi-cloud deployment
+
+  ## Company facts
+
+  - **Website:** [anyscale.com](https://www.anyscale.com)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** San Francisco, United States
+updated_at: 2026-12-07 17:45

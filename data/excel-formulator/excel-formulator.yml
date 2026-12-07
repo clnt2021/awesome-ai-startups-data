@@ -1,0 +1,22 @@
+name: Excel Formulator
+description: Excel Formulator generates Excel, Google Sheets and Airtable formulas from a plain description of what you need.
+source_url: https://excelformulator.com
+category: AI Data & Analytics
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users type what the formula should do and get working syntax back. It runs as a web app.
+
+  ## Highlights
+
+  - Formula generation
+  - Excel, Sheets and Airtable
+
+  ## Company facts
+
+  - **Website:** [excelformulator.com](https://excelformulator.com)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: Fonoster
+description: Fonoster is an open-source platform to create, test and operate voice agents on live telephone lines, on its cloud or your own servers.
+source_url: https://fonoster.com
+category: AI Voice & Speech
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Features include streaming for bringing your own bot over WebSocket, agents from a single config file and private regions that keep calls in your own cloud.
+
+  ## Highlights
+
+  - Voice agents on phone lines
+  - Bidirectional streams
+  - Private regions
+
+  ## Company facts
+
+  - **Website:** [fonoster.com](https://fonoster.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

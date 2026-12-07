@@ -1,0 +1,23 @@
+name: Runcell
+description: Runcell is an AI agent built for Jupyter notebooks that writes Python, runs cells, debugs and explains analysis results.
+source_url: https://runcell.dev
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  It reads notebook outputs and carries on from them, working inside Jupyter.
+
+  ## Highlights
+
+  - Code writing
+  - Cell execution
+  - Debugging
+  - Result explanation
+
+  ## Company facts
+
+  - **Website:** [runcell.dev](https://runcell.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

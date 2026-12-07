@@ -1,0 +1,23 @@
+name: Enola
+description: Enola scans a code repository once and offers a compact map of its architecture over the Model Context Protocol.
+source_url: https://enola.tech
+category: AI Coding & Software Development
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Any coding agent that supports MCP can then pull the context it needs about the codebase.
+
+  ## Highlights
+
+  - Repository analysis
+  - Architecture graph
+  - MCP access
+
+  ## Company facts
+
+  - **Website:** [enola.tech](https://enola.tech)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

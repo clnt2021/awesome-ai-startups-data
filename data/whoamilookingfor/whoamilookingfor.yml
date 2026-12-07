@@ -1,0 +1,23 @@
+name: WhoAmILookingFor
+description: WhoAmILookingFor turns a LinkedIn connections export into a private semantic search so users can ask who in their network can help.
+source_url: https://www.whoamilookingfor.com
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  The CSV is uploaded and searched locally, with no data leaving the device.
+
+  ## Highlights
+
+  - Semantic search
+  - LinkedIn CSV import
+  - Local processing
+
+  ## Company facts
+
+  - **Website:** [whoamilookingfor.com](https://www.whoamilookingfor.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

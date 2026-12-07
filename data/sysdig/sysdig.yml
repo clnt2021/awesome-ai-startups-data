@@ -1,0 +1,24 @@
+name: Sysdig
+description: Sysdig is a cloud security platform covering containers, Kubernetes, identities and workloads, with AI-assisted threat detection and a product for monitoring AI agents.
+source_url: https://sysdig.com
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It prioritizes risks, detects threats at runtime and supports response, from development through production. Sysdig AI Defense is aimed at seeing and controlling what AI agents do.
+
+  ## Highlights
+
+  - Runtime cloud security
+  - Threat detection
+  - AI agent defense
+
+  ## Company facts
+
+  - **Website:** [sysdig.com](https://sysdig.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

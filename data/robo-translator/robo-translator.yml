@@ -1,0 +1,22 @@
+name: Robo Translator
+description: Robo Translator is a machine translation service built on OpenAI and Azure Cognitive Services that makes content readable for a global audience.
+source_url: https://robotranslator.ai
+category: AI Writing & Content
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It acts as a personal translation assistant for text and content.
+
+  ## Highlights
+
+  - Machine translation
+  - Multilingual content
+
+  ## Company facts
+
+  - **Website:** [robotranslator.ai](https://robotranslator.ai)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: HyperFrames Studio
+description: HyperFrames Studio, made by HeyGen, is a free editor where users describe an edit in words and an AI agent trims pauses and adds subtitles, titles and animated graphics.
+source_url: https://hyperframes.studio
+category: AI Video
+tags:
+  - Free Plan
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users bring footage and describe what to change. The agent removes silences, adds animated captions word by word, titles and motion graphics, and lets people cut by editing the transcript. The underlying framework renders video from HTML and CSS and is open source.
+
+  ## Highlights
+
+  - Agent-driven editing
+  - Transcript-based cutting
+  - Animated captions
+  - Silence removal
+
+  ## Company facts
+
+  - **Website:** [hyperframes.studio](https://hyperframes.studio)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

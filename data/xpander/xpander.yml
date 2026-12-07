@@ -1,0 +1,27 @@
+name: xpander
+description: xpander runs and governs coding agents like Claude Code, Codex and OpenCode inside a company's own cloud, under a single policy and audit trail.
+source_url: https://xpander.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its Omni product acts as an AI engineer that moves agents off a developer's laptop and into production. Users can start on its hosted cloud with their own Claude or ChatGPT subscription, and later host the identical agents in a private cloud, on-premise or air-gapped.
+
+  ## Highlights
+
+  - Agent runtime in sandboxes
+  - Policy and audit trail
+  - Private cloud and on-premise deployment
+
+  ## Company facts
+
+  - **Website:** [xpander.ai](https://xpander.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

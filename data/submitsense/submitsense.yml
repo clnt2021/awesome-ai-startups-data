@@ -1,0 +1,23 @@
+name: SubmitSense
+description: SubmitSense lets students and researchers check a paper for AI-written text and similarity before they submit it.
+source_url: https://aiturnitinchecker.com
+category: AI for Education
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload a document and receive an AI and plagiarism report in roughly 5 to 15 minutes. Uploaded files are deleted within 24 hours.
+
+  ## Highlights
+
+  - AI writing check
+  - Similarity report
+  - Pre-submission checking
+
+  ## Company facts
+
+  - **Website:** [aiturnitinchecker.com](https://aiturnitinchecker.com)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

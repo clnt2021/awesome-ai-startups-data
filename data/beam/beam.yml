@@ -1,0 +1,25 @@
+name: Beam
+description: Beam provides sandboxes, virtual machines and GPUs for AI agents and models, billed only while code runs.
+source_url: https://www.beam.cloud
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Machines launch in about half a second, and persistent VMs are available. Developers use docs and an API to start workloads.
+
+  ## Highlights
+
+  - Agent sandboxes
+  - VMs
+  - GPUs
+  - Usage-based pricing
+
+  ## Company facts
+
+  - **Website:** [beam.cloud](https://www.beam.cloud)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

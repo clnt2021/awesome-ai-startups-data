@@ -1,0 +1,23 @@
+name: MAO
+description: MAO is a desktop canvas that hosts agents such as Grok, Gemini CLI, Codex and Claude Code as linked terminals that hand tasks to each other.
+source_url: https://trymao.dev
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  An orchestrator agent can coordinate them as a team. It runs on macOS, Windows and Linux and can be tried free.
+
+  ## Highlights
+
+  - Multi-agent canvas
+  - Task handoff
+  - Orchestrator agent
+
+  ## Company facts
+
+  - **Website:** [trymao.dev](https://trymao.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

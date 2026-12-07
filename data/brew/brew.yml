@@ -1,0 +1,24 @@
+name: Brew
+description: Brew is an email service provider for teams and AI agents that generates and sends on-brand emails.
+source_url: https://brew.new
+category: AI for Marketing & SEO
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Users define a brand in markdown or extract it from their website, then create emails and automations. It supports MCP and has docs for developers.
+
+  ## Highlights
+
+  - On-brand email generation
+  - Email automations
+  - MCP support
+
+  ## Company facts
+
+  - **Website:** [brew.new](https://brew.new)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

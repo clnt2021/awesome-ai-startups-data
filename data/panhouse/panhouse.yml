@@ -1,0 +1,33 @@
+name: PanHouse
+description: PanHouse is a Japanese company offering generative AI training, AI development, local LLM development and DX consulting.
+source_url: https://panhouse.jp
+category: AI for Education
+tags:
+  - B2B
+  - Asia
+  - Japan
+featured: false
+location:
+  city: Bunkyō-ku
+  country: Japan
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  It helps clients design, build and introduce AI and applications for real work, and runs webinars and practical training courses.
+
+  ## Highlights
+
+  - Generative AI training
+  - AI development
+  - Local LLM development
+  - DX consulting
+
+  ## Company facts
+
+  - **Website:** [panhouse.jp](https://panhouse.jp)
+  - **Sector:** AI for Education
+  - **Headquarters:** Bunkyō-ku, Japan
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

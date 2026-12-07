@@ -1,0 +1,26 @@
+name: Paritok
+description: Paritok sits between a coding agent and its language model and shrinks what is sent, so sessions last longer and cost less.
+source_url: https://www.paritok.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Compression is non-destructive and relies on an open-source 4B code-focused model under Apache 2.0. Developers get an API key and use it with existing coding agents.
+
+  ## Highlights
+
+  - Context compression
+  - Coding agent gateway
+  - Open-source compression model
+
+  ## Company facts
+
+  - **Website:** [paritok.com](https://www.paritok.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

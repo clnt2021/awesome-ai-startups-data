@@ -1,0 +1,24 @@
+name: Bito
+description: Bito makes a model router for coding agents such as Claude Code, Cursor and Codex, sending each request to the best-suited model to lower costs.
+source_url: https://bito.ai
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its product line also includes a context engine, autonomous agents and AI code reviews. A free start is offered.
+
+  ## Highlights
+
+  - Model router
+  - Context engine
+  - AI code reviews
+
+  ## Company facts
+
+  - **Website:** [bito.ai](https://bito.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

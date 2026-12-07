@@ -1,0 +1,24 @@
+name: GitBook
+description: GitBook is a documentation platform made for both people and AI, with a built-in MCP server that links docs to AI agents.
+source_url: https://gitbook.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams write and publish product and technical documentation. An agent keeps pages accurate, and AI suggests content.
+
+  ## Highlights
+
+  - Documentation platform
+  - MCP connection
+  - GitBook Agent
+
+  ## Company facts
+
+  - **Website:** [gitbook.com](https://gitbook.com)
+  - **Sector:** AI Coding & Software Development
+  - **Founded:** 2014
+updated_at: 2026-12-07 17:45

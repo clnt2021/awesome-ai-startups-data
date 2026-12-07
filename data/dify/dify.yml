@@ -1,0 +1,28 @@
+name: Dify
+description: Dify is an open-source platform for visually building AI agents, apps and workflows, with RAG, model orchestration and observability.
+source_url: https://dify.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams pick models and deployment, control access and watch activity. It can be self-hosted or used as a managed cloud.
+
+  ## Highlights
+
+  - Visual agent builder
+  - RAG
+  - Model orchestration
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [dify.ai](https://dify.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

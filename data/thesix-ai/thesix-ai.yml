@@ -1,0 +1,31 @@
+name: TheSix.AI
+description: TheSix.AI uses machine learning to produce sports recaps from statistical data, delivered through an API.
+source_url: https://thesix.ai
+category: AI Writing & Content
+tags:
+  - API
+  - North America
+  - United States
+featured: false
+location:
+  city: Miami
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Developers sign up to access documentation and the sports AI product.
+
+  ## Highlights
+
+  - Sports recaps
+  - Statistics-based generation
+
+  ## Company facts
+
+  - **Website:** [thesix.ai](https://thesix.ai)
+  - **Sector:** AI Writing & Content
+  - **Headquarters:** Miami, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

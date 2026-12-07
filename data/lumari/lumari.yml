@@ -1,0 +1,33 @@
+name: Lumari
+description: "Lumari is a supply chain platform where AI agents run direct procurement: requests for quotes, supplier communication and purchase orders."
+source_url: https://lumari.ai
+category: AI for Science, Industry & Climate
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It connects to ERP and PLM systems and runs the work end to end without manual steps.
+
+  ## Highlights
+
+  - RFQ automation
+  - Supplier communication
+  - Purchase order management
+
+  ## Company facts
+
+  - **Website:** [lumari.ai](https://lumari.ai)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

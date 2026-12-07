@@ -1,0 +1,25 @@
+name: Kroko
+description: Kroko makes compact speech-to-text models tuned for ordinary CPUs, handling both live and recorded audio.
+source_url: https://kroko.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Self-Hosted
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  The models run in the cloud, on your own servers or on the device and are priced well below typical cloud APIs. It offers developer docs, demos and a free trial.
+
+  ## Highlights
+
+  - CPU-first ASR
+  - Streaming transcription
+  - On-device deployment
+
+  ## Company facts
+
+  - **Website:** [kroko.ai](https://kroko.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

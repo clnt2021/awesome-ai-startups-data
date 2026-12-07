@@ -1,0 +1,31 @@
+name: Omega-Z
+description: Omega-Z is a Dutch consultancy covering AI strategy, digital change and leadership development.
+source_url: https://omegaz.nl
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Netherlands
+featured: false
+location:
+  city: Utrecht
+  country: Netherlands
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It offers masterclasses, lectures and advisory work for organizations, along with books and articles.
+
+  ## Highlights
+
+  - AI strategy
+  - Masterclasses
+  - Leadership development
+
+  ## Company facts
+
+  - **Website:** [omegaz.nl](https://omegaz.nl)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Utrecht, Netherlands
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: CodeBurn
+description: CodeBurn is a free, local tracker that itemizes token usage and spend across AI coding tools such as Claude Code, Cursor, Codex and Copilot.
+source_url: https://www.codeburn.app
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Spend is split by model, project and task, and all data stays on the user's machine. The tool installs from the command line and is open source.
+
+  ## Highlights
+
+  - Cost tracking per model and project
+  - Token usage reports
+  - Local-only data
+
+  ## Company facts
+
+  - **Website:** [codeburn.app](https://www.codeburn.app)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

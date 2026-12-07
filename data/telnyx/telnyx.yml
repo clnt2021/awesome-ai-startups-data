@@ -1,0 +1,32 @@
+name: Telnyx
+description: Telnyx is a licensed carrier offering voice, messaging and number APIs running on its own network and GPUs, for realtime AI agents.
+source_url: https://telnyx.com
+category: AI Voice & Speech
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: Austin
+  country: United States
+markdown: |
+  ## Overview
+
+  Developers get media streaming over WebSocket and tooling for AI assistants for phone-based agents, along with a web search API.
+
+  ## Highlights
+
+  - Voice API
+  - Messaging
+  - AI assistant tooling
+  - Owned network
+
+  ## Company facts
+
+  - **Website:** [telnyx.com](https://telnyx.com)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** Austin, United States
+  - **Founded:** 2009
+updated_at: 2026-12-07 17:45

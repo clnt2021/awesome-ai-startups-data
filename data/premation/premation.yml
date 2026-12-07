@@ -1,0 +1,28 @@
+name: Premation
+description: Premation is a free, AI-native motion editor for Mac and Windows with open code, an alternative to After Effects with curve editing, 2.5D cameras and rigging.
+source_url: https://premation.com
+category: AI Video
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It has a native GPU engine for animation work.
+
+  ## Highlights
+
+  - Graph editor
+  - 2.5D cameras
+  - Rigging
+  - GPU engine
+
+  ## Company facts
+
+  - **Website:** [premation.com](https://premation.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

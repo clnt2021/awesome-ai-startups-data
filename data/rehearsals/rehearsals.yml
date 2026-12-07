@@ -1,0 +1,32 @@
+name: Rehearsals
+description: Rehearsals predicts customer behavior by simulating real people, using its own foundational model and a first-party panel.
+source_url: https://runrehearsals.com
+category: AI Data & Analytics
+tags:
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Companies use it to test decisions before launch and it publishes a benchmark of its prediction accuracy.
+
+  ## Highlights
+
+  - Behavior simulation
+  - First-party panel
+  - Own foundation model
+
+  ## Company facts
+
+  - **Website:** [runrehearsals.com](https://runrehearsals.com)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

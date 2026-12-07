@@ -1,0 +1,32 @@
+name: amber
+description: amber is an enterprise AI that finds internal company information so employees do not have to ask colleagues.
+source_url: https://amber.de
+category: AI Productivity & Workplace
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Aachen
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It is sold to European businesses as a business AI assistant over their own knowledge.
+
+  ## Highlights
+
+  - Internal knowledge search
+  - Business AI assistant
+
+  ## Company facts
+
+  - **Website:** [amber.de](https://amber.de)
+  - **Sector:** AI Productivity & Workplace
+  - **Headquarters:** Aachen, Germany
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

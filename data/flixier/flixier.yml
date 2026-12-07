@@ -1,0 +1,34 @@
+name: Flixier
+description: Flixier is an online video editor with AI features such as captions in more than 130 languages and an assistant named Eva that can make a first cut.
+source_url: https://flixier.com
+category: AI Video
+tags:
+  - Free Plan
+  - Consumer
+  - Europe
+  - Romania
+featured: false
+location:
+  city: Iași
+  country: Romania
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Users cut, caption and export video rendered in the cloud in up to 4K, and can collaborate on projects. It has a free tier.
+
+  ## Highlights
+
+  - Browser video editor
+  - AI captions
+  - Cloud rendering
+  - Collaboration
+
+  ## Company facts
+
+  - **Website:** [flixier.com](https://flixier.com)
+  - **Sector:** AI Video
+  - **Headquarters:** Iași, Romania
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

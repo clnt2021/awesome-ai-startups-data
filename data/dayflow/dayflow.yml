@@ -1,0 +1,27 @@
+name: Dayflow
+description: Dayflow tracks time on a Mac automatically and builds a readable timeline of the workday. It is free and open source.
+source_url: https://dayflow.so
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Full recordings stay on the Mac, and local or optional cloud AI turns them into a work journal.
+
+  ## Highlights
+
+  - Automatic time tracking
+  - AI timeline
+  - Local recordings
+
+  ## Company facts
+
+  - **Website:** [dayflow.so](https://dayflow.so)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

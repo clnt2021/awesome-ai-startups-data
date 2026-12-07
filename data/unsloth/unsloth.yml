@@ -1,0 +1,25 @@
+name: Unsloth
+description: Unsloth is an open-source Python library for running and fine-tuning large language models.
+source_url: https://unsloth.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers use it to train and adapt LLMs on their own data. The project is open source.
+
+  ## Highlights
+
+  - LLM fine-tuning
+  - Model training
+  - Python library
+
+  ## Company facts
+
+  - **Website:** [unsloth.ai](https://unsloth.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

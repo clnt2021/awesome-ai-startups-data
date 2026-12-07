@@ -1,0 +1,24 @@
+name: Context.dev
+description: Context.dev is a web data API for AI agents that scrapes pages into Markdown, searches the live web, crawls sites and extracts structured data.
+source_url: https://context.dev
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers call one REST API instead of running their own scraping systems. It can also extract brand data such as logos.
+
+  ## Highlights
+
+  - Scrape to Markdown
+  - Web search
+  - Site crawling
+  - Structured extraction
+
+  ## Company facts
+
+  - **Website:** [context.dev](https://context.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

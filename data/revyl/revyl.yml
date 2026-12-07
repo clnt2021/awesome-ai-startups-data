@@ -1,0 +1,24 @@
+name: Revyl
+description: Revyl verifies every change to mobile and web apps across live browser, iOS and Android devices and keeps the findings in one place for teams.
+source_url: https://revyl.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It provides verification infrastructure for cloud agents, with runtimes for browsers, iOS simulators, Android emulators and macOS workspaces. Teams can start free.
+
+  ## Highlights
+
+  - Live device verification
+  - IOS and Android runtimes
+  - Browser testing
+
+  ## Company facts
+
+  - **Website:** [revyl.com](https://revyl.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

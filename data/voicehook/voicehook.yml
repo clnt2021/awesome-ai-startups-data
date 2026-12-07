@@ -1,0 +1,22 @@
+name: voicehook
+description: voicehook is a single board for all coding agents showing status, tasks and open decisions, answered by voice.
+source_url: https://voicehook.ai
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  A voice call in the browser lets opencode, Codex, Claude Code or any other agent with a shell reach the user.
+
+  ## Highlights
+
+  - Agent status board
+  - Voice replies
+  - Task tracking
+
+  ## Company facts
+
+  - **Website:** [voicehook.ai](https://voicehook.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

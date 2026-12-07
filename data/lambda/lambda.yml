@@ -1,0 +1,24 @@
+name: Lambda
+description: Lambda is a GPU cloud for training and scaling AI, with on-demand instances and reserved clusters on NVIDIA hardware.
+source_url: https://lambda.com
+category: AI Infrastructure & Compute
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Products include instances, 1-Click Clusters, superclusters and supercomputers.
+
+  ## Highlights
+
+  - GPU instances
+  - 1-Click Clusters
+  - Superclusters
+
+  ## Company facts
+
+  - **Website:** [lambda.com](https://lambda.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

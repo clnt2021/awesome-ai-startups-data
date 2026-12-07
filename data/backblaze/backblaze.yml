@@ -1,0 +1,31 @@
+name: Backblaze
+description: Backblaze sells B2 Cloud Storage, object storage compatible with the S3 interface, for data-heavy AI workloads and applications.
+source_url: https://www.backblaze.com
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Mateo
+  country: United States
+markdown: |
+  ## Overview
+
+  It serves AI cloud providers and generative AI developers, and offers free egress through Cloudflare.
+
+  ## Highlights
+
+  - B2 Cloud Storage
+  - S3 compatibility
+  - Free egress via Cloudflare
+
+  ## Company facts
+
+  - **Website:** [backblaze.com](https://www.backblaze.com)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** San Mateo, United States
+  - **Founded:** 2007
+updated_at: 2026-12-07 17:45

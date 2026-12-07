@@ -1,0 +1,23 @@
+name: Calculeaf
+description: Calculeaf is a browser-based engineering calculation tool with unit-aware worksheets and AI formula generation.
+source_url: https://calculeaf.com
+category: AI for Science, Industry & Climate
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It imports Mathcad files, includes worked examples such as pipe wall thickness and beam deflection, and needs no install. It is free.
+
+  ## Highlights
+
+  - Unit-aware worksheets
+  - AI formula generation
+  - Mathcad import
+
+  ## Company facts
+
+  - **Website:** [calculeaf.com](https://calculeaf.com)
+  - **Sector:** AI for Science, Industry & Climate
+updated_at: 2026-12-07 17:45

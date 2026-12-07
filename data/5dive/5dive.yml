@@ -1,0 +1,28 @@
+name: 5dive
+description: 5dive runs a team of AI coding agents on a server the user owns, organized like a company with a shared backlog.
+source_url: https://5dive.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+  - Mobile App
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works with agents such as Claude Code and Codex, can be controlled from a phone and offers a free trial. The software is open source and free to self-host.
+
+  ## Highlights
+
+  - Agent team
+  - Shared backlog
+  - Self-hosting
+
+  ## Company facts
+
+  - **Website:** [5dive.ai](https://5dive.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

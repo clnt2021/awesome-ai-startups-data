@@ -1,0 +1,23 @@
+name: Lucid Train
+description: Lucid Train draws architecture diagrams from a codebase, then gives each diagram to a coding agent to serve as its spec.
+source_url: https://www.lucidtrain.com
+category: AI Coding & Software Development
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It is a systems-design-first coding harness that runs locally with local models, fully offline. It comes as a desktop app and a command-line tool.
+
+  ## Highlights
+
+  - Architecture diagrams from code
+  - Specification handoff
+  - Offline local models
+
+  ## Company facts
+
+  - **Website:** [lucidtrain.com](https://www.lucidtrain.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

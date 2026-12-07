@@ -1,0 +1,24 @@
+name: L2Cache
+description: L2Cache is a local-first Mac app that gives developers memory of their work history and warns before expensive Claude Code resumes.
+source_url: https://l2cache.app
+category: AI Coding & Software Development
+tags:
+  - Consumer
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  A free calculator in the browser reads Claude Code session files and estimates how much spend went to cold cache resumes, with nothing uploaded.
+
+  ## Highlights
+
+  - Resume cost warnings
+  - Developer history memory
+  - Cache audit calculator
+
+  ## Company facts
+
+  - **Website:** [l2cache.app](https://l2cache.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

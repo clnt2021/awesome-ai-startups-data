@@ -1,0 +1,23 @@
+name: Phoenix
+description: Phoenix.vu is a coding agent built for Xcode that writes Swift, fixes build errors and reviews diffs while source code stays on the Mac.
+source_url: https://www.phoenix.vu
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It targets iOS and Apple platform developers. Accounts and paid plans are offered.
+
+  ## Highlights
+
+  - Swift code generation
+  - Build error fixes
+  - Diff review
+
+  ## Company facts
+
+  - **Website:** [phoenix.vu](https://www.phoenix.vu)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

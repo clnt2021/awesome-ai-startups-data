@@ -1,0 +1,22 @@
+name: Foldify
+description: Foldify is a protein folding prediction tool that lets users fold protein sequences in seconds.
+source_url: https://foldify.ai
+category: AI for Healthcare & Life Sciences
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It accepts protein and DNA sequences in a web app with sign-in and a Pro option.
+
+  ## Highlights
+
+  - Protein folding prediction
+  - Sequence input
+
+  ## Company facts
+
+  - **Website:** [foldify.ai](https://foldify.ai)
+  - **Sector:** AI for Healthcare & Life Sciences
+updated_at: 2026-12-07 17:45

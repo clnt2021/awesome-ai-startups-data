@@ -1,0 +1,26 @@
+name: Tabstack
+description: Tabstack is an API for web data and automation, giving AI models managed research, data extraction and browser automation.
+source_url: https://tabstack.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It returns reliable structured output and is private by default, with customer data never used for training. It is built by Mozilla and has paid pricing and documentation for developers.
+
+  ## Highlights
+
+  - Web research
+  - Data extraction
+  - Browser automation
+
+  ## Company facts
+
+  - **Website:** [tabstack.ai](https://tabstack.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

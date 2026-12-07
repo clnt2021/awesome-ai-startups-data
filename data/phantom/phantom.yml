@@ -1,0 +1,23 @@
+name: Phantom
+description: Phantom is a voice-controlled AI assistant for macOS that gathers context when needed and gets tasks done across the Mac.
+source_url: https://www.heyphantom.app
+category: AI Assistants & Chatbots
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It lives in the Mac notch, and users speak to it to get things done.
+
+  ## Highlights
+
+  - Voice commands
+  - Mac notch access
+  - On-demand context
+
+  ## Company facts
+
+  - **Website:** [heyphantom.app](https://www.heyphantom.app)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

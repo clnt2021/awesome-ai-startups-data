@@ -1,0 +1,33 @@
+name: EBAIA
+description: EBAIA is a French agency that installs AI agents for very small firms, accounting practices and hotels, with humans supervising them.
+source_url: https://ebaia.fr
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Saint-Lyé
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The agents cover round-the-clock customer reception, follow-ups, CRM tasks, online visibility and prospecting. A free two-minute diagnostic is offered.
+
+  ## Highlights
+
+  - Customer reception agents
+  - Follow-ups and CRM
+  - Prospecting
+
+  ## Company facts
+
+  - **Website:** [ebaia.fr](https://ebaia.fr)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Saint-Lyé, France
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

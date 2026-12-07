@@ -1,0 +1,35 @@
+name: OZRIC
+description: OZRIC is an agentic operating system for founders, installed on a dedicated Mac and acting as a private AI employee for one operator.
+source_url: https://ozric.ai
+category: AI Agents & Automation
+tags:
+  - Mobile App
+  - Consumer
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: Manchester
+  country: United Kingdom
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It comes with an iOS app and a Mac desktop app, two voices, and persistent dated memory. It can control the user's own tools such as Gmail.
+
+  ## Highlights
+
+  - Agentic operating system
+  - Persistent memory
+  - Voice assistants
+  - IOS and Mac apps
+
+  ## Company facts
+
+  - **Website:** [ozric.ai](https://ozric.ai)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Manchester, United Kingdom
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: SUN
+description: SUN turns a topic, a PDF or notes into a personalized audio course or podcast with one or two AI hosts, at the length the user chooses.
+source_url: https://sunapp.ai
+category: AI for Education
+tags:
+  - Free Plan
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Listeners can generate episodes to learn while doing other things, and an API is offered. The first hour is free.
+
+  ## Highlights
+
+  - Topic-to-podcast
+  - PDF and notes input
+  - One or two hosts
+  - API
+
+  ## Company facts
+
+  - **Website:** [sunapp.ai](https://sunapp.ai)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,28 @@
+name: Vaarhaft
+description: Vaarhaft is a software company focused on AI-based fraud detection.
+source_url: https://www.vaarhaft.com
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It applies deep learning to spot fraud.
+
+  ## Highlights
+
+  - AI fraud detection
+
+  ## Company facts
+
+  - **Website:** [vaarhaft.com](https://www.vaarhaft.com)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Germany
+updated_at: 2026-12-07 17:45

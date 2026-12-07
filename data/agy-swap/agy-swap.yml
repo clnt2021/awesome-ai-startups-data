@@ -1,0 +1,25 @@
+name: agy-swap
+description: agy-swap is an open-source terminal tool for switching Google Antigravity accounts across its CLI and IDE.
+source_url: https://agy-swap.aklkbqx.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It shows live quotas with reset times and can rotate sessions automatically.
+
+  ## Highlights
+
+  - Account switching
+  - Quota view
+  - Session rotation
+
+  ## Company facts
+
+  - **Website:** [agy-swap.aklkbqx.com](https://agy-swap.aklkbqx.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

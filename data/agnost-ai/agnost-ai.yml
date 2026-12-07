@@ -1,0 +1,23 @@
+name: Agnost AI
+description: Agnost AI is an agent monitoring and LLM observability platform. It catches silent failures in live conversations and proposes fixes that were tested first, as pull requests.
+source_url: https://agnost.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Connecting OpenTelemetry once lets it spot failures, behavior drift, hallucinations and user frustration in production traces.
+
+  ## Highlights
+
+  - Agent monitoring
+  - Failure detection
+  - Automated fixes
+
+  ## Company facts
+
+  - **Website:** [agnost.ai](https://agnost.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

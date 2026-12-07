@@ -1,0 +1,25 @@
+name: Sora2 Hub
+description: Sora2 Hub is an independent third-party site for generating video from text or images across many models, using one shared credit balance.
+source_url: https://sora2hub.org
+category: AI Video
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also covers image generation, effects, a prompt library and a showcase. It is not an official OpenAI product, and a free tier is offered.
+
+  ## Highlights
+
+  - Text-to-video
+  - Image-to-video
+  - Multi-model access
+  - Prompt library
+
+  ## Company facts
+
+  - **Website:** [sora2hub.org](https://sora2hub.org)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

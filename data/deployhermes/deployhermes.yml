@@ -1,0 +1,24 @@
+name: DeployHermes
+description: DeployHermes hosts always-on Hermes AI agents that each get their own role, model, memory and skills, started in one click on a private runtime.
+source_url: https://deploy-hermes.com
+category: AI Agents & Automation
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Users launch an always-on agent for Telegram without handling Docker or servers, with missions, integrations and a receipt for every run. It runs on the vendor's servers.
+
+  ## Highlights
+
+  - Managed agent hosting
+  - Memory and skills
+  - Integrations
+  - Run receipts
+
+  ## Company facts
+
+  - **Website:** [deploy-hermes.com](https://deploy-hermes.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

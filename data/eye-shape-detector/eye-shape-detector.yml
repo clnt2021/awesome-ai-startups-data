@@ -1,0 +1,23 @@
+name: Eye Shape Detector
+description: Eye Shape Detector uses AI to identify your eye shape from an uploaded photo and gives personalized recommendations.
+source_url: https://eyeshapedetector.app
+category: AI Image Generation & Editing
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload or capture a clear photo of both eyes in a web app. The site accepts donations.
+
+  ## Highlights
+
+  - Eye shape analysis
+  - Photo upload
+  - Personal recommendations
+
+  ## Company facts
+
+  - **Website:** [eyeshapedetector.app](https://eyeshapedetector.app)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

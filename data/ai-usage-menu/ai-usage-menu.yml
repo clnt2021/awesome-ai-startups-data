@@ -1,0 +1,26 @@
+name: AI Usage Menu
+description: AI Usage Menu is a free, open-source Mac app that shows Claude Code and Codex usage limits in the menu bar and Dock.
+source_url: https://aiusagemenu.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It shows session and weekly consumption, when each limit resets and what fills each window. It reads local logs, so no API key or login is needed.
+
+  ## Highlights
+
+  - Menu bar usage display
+  - Reset times
+  - Local log reading
+
+  ## Company facts
+
+  - **Website:** [aiusagemenu.com](https://aiusagemenu.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

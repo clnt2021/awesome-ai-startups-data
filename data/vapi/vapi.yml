@@ -1,0 +1,23 @@
+name: Vapi
+description: Vapi is a developer platform for building, testing and deploying voice AI agents through an API.
+source_url: https://vapi.ai
+category: AI Voice & Speech
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It is model-agnostic and focused on low latency. A feature called Agent Loop for improving agents is on a waitlist.
+
+  ## Highlights
+
+  - Voice agent API
+  - Testing
+  - Deployment
+
+  ## Company facts
+
+  - **Website:** [vapi.ai](https://vapi.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

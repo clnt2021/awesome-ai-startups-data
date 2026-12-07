@@ -1,0 +1,24 @@
+name: MentionDrop
+description: MentionDrop monitors Reddit, Google News and search for brand mentions and sends them to an AI agent through MCP.
+source_url: https://mentiondrop.com
+category: AI for Marketing & SEO
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Every plan includes an MCP server and an HTTP API, so agents can act on new mentions as they appear.
+
+  ## Highlights
+
+  - Brand mention monitoring
+  - MCP server
+  - HTTP API
+
+  ## Company facts
+
+  - **Website:** [mentiondrop.com](https://mentiondrop.com)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

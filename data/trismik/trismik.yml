@@ -1,0 +1,22 @@
+name: Trismik
+description: Trismik helps teams choose between language models by replaying their own agent's work on candidate models and comparing the evidence.
+source_url: https://trismik.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its QuickCompare tool is aimed at developers deciding which LLM to switch to.
+
+  ## Highlights
+
+  - Model comparison
+  - Agent replay
+
+  ## Company facts
+
+  - **Website:** [trismik.com](https://trismik.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

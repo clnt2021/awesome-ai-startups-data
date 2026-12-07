@@ -1,0 +1,24 @@
+name: Serply
+description: Serply is a REST API that returns Google search, news and maps results as clean JSON or Markdown for AI agents, retrieval pipelines and MCP servers.
+source_url: https://serply.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It also ships an MCP server and a beta AI Visibility API that checks whether assistants such as Claude and Codex recommend a brand. A free tier needs no credit card.
+
+  ## Highlights
+
+  - Google search API
+  - MCP server
+  - AI Visibility API
+
+  ## Company facts
+
+  - **Website:** [serply.io](https://serply.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

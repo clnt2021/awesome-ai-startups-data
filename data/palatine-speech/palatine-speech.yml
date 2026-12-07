@@ -1,0 +1,24 @@
+name: Palatine Speech
+description: Palatine Speech is a speech recognition service for meetings, audio files and voice messages, offered as the Murmur app, a web account, a Telegram bot and an API.
+source_url: https://speech.palatine.ru
+category: AI Voice & Speech
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  The cloud API transcribes audio, separates speakers, scores sentiment and writes AI summaries, with an endpoint compatible with OpenAI's transcription format.
+
+  ## Highlights
+
+  - Transcription
+  - Speaker diarization
+  - AI summaries
+  - API
+
+  ## Company facts
+
+  - **Website:** [speech.palatine.ru](https://speech.palatine.ru)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

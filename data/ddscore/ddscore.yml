@@ -1,0 +1,23 @@
+name: DDScore
+description: DDScore gives a first-pass due diligence review of private companies with AI help, producing a 0 to 100 score and a written report across 12 dimensions.
+source_url: https://www.ddscore.ai
+category: AI for Finance & Insurance
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It checks relevant claims against public sources and includes probabilistic outcome scenarios. Founders, investors, funders and journalists use it.
+
+  ## Highlights
+
+  - Structured score
+  - Written report
+  - Claim checking
+
+  ## Company facts
+
+  - **Website:** [ddscore.ai](https://www.ddscore.ai)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

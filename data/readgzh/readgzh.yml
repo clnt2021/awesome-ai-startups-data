@@ -1,0 +1,23 @@
+name: ReadGZH
+description: ReadGZH converts articles from WeChat Official Accounts into tidy pages that AI tools can read, through a web page, a REST API and MCP.
+source_url: https://readgzh.site
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Users paste an article link and AI assistants can then read and cite it. Cached articles do not use credits.
+
+  ## Highlights
+
+  - WeChat article reader
+  - REST API
+  - MCP support
+
+  ## Company facts
+
+  - **Website:** [readgzh.site](https://readgzh.site)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

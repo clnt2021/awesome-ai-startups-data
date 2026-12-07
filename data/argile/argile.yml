@@ -1,0 +1,34 @@
+name: Argile
+description: Argile is software for energy renovation companies in insulation, heating and air conditioning, using AI to size rooms and prepare quotes.
+source_url: https://www.argile.ai
+category: AI for Science, Industry & Climate
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Bry-sur-Marne
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It handles room-by-room sizing, subsidies and manufacturer catalogues so installers can produce a quote before leaving the customer's home. Demos can be requested.
+
+  ## Highlights
+
+  - Room-by-room sizing
+  - Subsidy handling
+  - Manufacturer catalogues
+  - Quote generation
+
+  ## Company facts
+
+  - **Website:** [argile.ai](https://www.argile.ai)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Bry-sur-Marne, France
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

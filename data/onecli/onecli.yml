@@ -1,0 +1,26 @@
+name: OneCLI
+description: "OneCLI is a vault for credentials and a gateway for AI agents running in sandboxes: every agent receives only the access its task requires and never sees a secret."
+source_url: https://www.onecli.sh
+category: AI Security, Safety & Governance
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Sandboxes reach services through the gateway without holding keys. It runs on macOS, Linux and Windows and has a dashboard.
+
+  ## Highlights
+
+  - Secret vault
+  - Agent gateway
+  - Scoped access
+
+  ## Company facts
+
+  - **Website:** [onecli.sh](https://www.onecli.sh)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

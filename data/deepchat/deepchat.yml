@@ -1,0 +1,25 @@
+name: DeepChat
+description: DeepChat is an AI assistant app that works with DeepSeek models for a friendly chat experience.
+source_url: https://deepchat.thinkinai.xyz
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is an open source project with a Chinese-language interface.
+
+  ## Highlights
+
+  - AI chat assistant
+  - DeepSeek support
+
+  ## Company facts
+
+  - **Website:** [deepchat.thinkinai.xyz](https://deepchat.thinkinai.xyz)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

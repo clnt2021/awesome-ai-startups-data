@@ -1,0 +1,27 @@
+name: Megaphone
+description: Megaphone is a Mac dictation app, free and open source, that types clean text into any app and takes meeting notes, all on-device.
+source_url: https://megaphone.kuber.studio
+category: AI Voice & Speech
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It uses Apple's speech and on-device models to clean up speech and understand app context, so voice is not sent to the cloud. Users hold a key and speak.
+
+  ## Highlights
+
+  - On-device dictation
+  - Meeting notes
+  - Inline AI
+
+  ## Company facts
+
+  - **Website:** [megaphone.kuber.studio](https://megaphone.kuber.studio)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

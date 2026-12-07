@@ -1,0 +1,23 @@
+name: TokenMix
+description: TokenMix is an AI API gateway routing language, image and video models from many providers via a single OpenAI-compatible endpoint with one key.
+source_url: https://tokenmix.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It passes through provider pricing, fails over automatically and uses a prepaid wallet with no monthly subscription.
+
+  ## Highlights
+
+  - Multi-model gateway
+  - Automatic failover
+  - Prepaid wallet
+
+  ## Company facts
+
+  - **Website:** [tokenmix.ai](https://tokenmix.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

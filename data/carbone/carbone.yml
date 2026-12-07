@@ -1,0 +1,26 @@
+name: Carbone
+description: Carbone is an open-source document generation API that creates PDF, DOCX, XLSX and other reports from JSON data and templates.
+source_url: https://carbone.io
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its Template Studio adds AI document generation for designing templates. Developers connect it to existing APIs.
+
+  ## Highlights
+
+  - Report generation API
+  - Universal templates
+  - AI template design
+
+  ## Company facts
+
+  - **Website:** [carbone.io](https://carbone.io)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

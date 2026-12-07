@@ -1,0 +1,32 @@
+name: Xplain Data
+description: Xplain Data builds a causal AI platform that explains why outcomes happen, using ObjectAnalytics to unify data and CausalDiscoverer to find the drivers.
+source_url: https://xplain-data.de
+category: AI Data & Analytics
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Zorneding
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It serves healthcare and life sciences and discrete manufacturing, and also offers proof-of-concept services.
+
+  ## Highlights
+
+  - ObjectAnalytics
+  - CausalDiscoverer
+  - Causal AI
+
+  ## Company facts
+
+  - **Website:** [xplain-data.de](https://xplain-data.de)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** Zorneding, Germany
+  - **Founded:** 2015
+updated_at: 2026-12-07 17:45

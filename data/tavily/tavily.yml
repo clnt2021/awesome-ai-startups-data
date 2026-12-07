@@ -1,0 +1,33 @@
+name: Tavily
+description: Tavily provides search and content extraction APIs that give AI agents real-time access to the web.
+source_url: https://www.tavily.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Endpoints cover search, extract, crawl and a research agent that digs deep into the web. It is built for developers of agents and LLM apps.
+
+  ## Highlights
+
+  - Search API
+  - Content extraction
+  - Crawl
+  - Research agent
+
+  ## Company facts
+
+  - **Website:** [tavily.com](https://www.tavily.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

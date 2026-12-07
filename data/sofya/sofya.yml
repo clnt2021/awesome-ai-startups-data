@@ -1,0 +1,25 @@
+name: Sofya
+description: Sofya is an API for AI agents that handles web search, fetching, extraction and research, returning clean Markdown.
+source_url: https://sofya.co
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It works over REST and MCP with one API key. A monthly free credit allowance is offered to eligible GitHub accounts.
+
+  ## Highlights
+
+  - Web search
+  - Page fetch and extract
+  - Research API
+  - MCP support
+
+  ## Company facts
+
+  - **Website:** [sofya.co](https://sofya.co)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

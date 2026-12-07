@@ -1,0 +1,32 @@
+name: Alpine Edge
+description: Alpine Edge is an IT consultancy covering secure cloud setups, DevOps automation, private AI and contact center technology.
+source_url: https://alpineedge.ch
+category: AI Infrastructure & Compute
+tags:
+  - B2B
+  - Albania
+featured: false
+location:
+  city: Tirana
+  country: Albania
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It works with clients across Europe and the Middle East and North Africa on infrastructure and AI deployments.
+
+  ## Highlights
+
+  - Cloud infrastructure
+  - DevOps automation
+  - Private AI
+  - Call center technology
+
+  ## Company facts
+
+  - **Website:** [alpineedge.ch](https://alpineedge.ch)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Tirana, Albania
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

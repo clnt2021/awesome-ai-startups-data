@@ -1,0 +1,32 @@
+name: Shotstack
+description: Shotstack is a cloud video editing API that renders videos from JSON templates, including data-driven and AI-generated ones, at large scale.
+source_url: https://shotstack.io
+category: AI Video
+tags:
+  - API
+  - Free Plan
+  - Oceania
+  - Australia
+featured: false
+location:
+  city: Sydney
+  country: Australia
+markdown: |
+  ## Overview
+
+  It has SDKs for Node, Python, PHP and Ruby, a studio, and a no-code workflow tool for building generative media applications. A free start is offered.
+
+  ## Highlights
+
+  - Video editing API
+  - JSON templates
+  - SDKs
+  - Workflow automation
+
+  ## Company facts
+
+  - **Website:** [shotstack.io](https://shotstack.io)
+  - **Sector:** AI Video
+  - **Headquarters:** Sydney, Australia
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

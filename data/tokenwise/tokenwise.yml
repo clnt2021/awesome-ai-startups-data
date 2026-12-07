@@ -1,0 +1,24 @@
+name: Tokenwise
+description: Tokenwise is a one-line, OpenAI-compatible proxy that tracks and optimizes the cost, speed and errors of every LLM call.
+source_url: https://tokenwisehq.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Built for makers and small teams who want production visibility and lower API bills. A free start is offered.
+
+  ## Highlights
+
+  - LLM proxy
+  - Cost tracking
+  - Latency and error monitoring
+
+  ## Company facts
+
+  - **Website:** [tokenwisehq.com](https://tokenwisehq.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

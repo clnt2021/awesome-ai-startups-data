@@ -1,0 +1,32 @@
+name: Newly
+description: Newly lets users describe an app idea and get native iOS and Android apps in React Native, with a preview before shipping.
+source_url: https://newly.app
+category: No-Code & AI App Builders
+tags:
+  - Mobile App
+  - Europe
+  - Sweden
+featured: false
+location:
+  city: Stockholm
+  country: Sweden
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  No coding is needed, and the platform handles App Store and Play Store compliance. The Swedish company also runs hackathons.
+
+  ## Highlights
+
+  - Native app generation
+  - React Native code
+  - Live preview
+  - Store compliance
+
+  ## Company facts
+
+  - **Website:** [newly.app](https://newly.app)
+  - **Sector:** No-Code & AI App Builders
+  - **Headquarters:** Stockholm, Sweden
+updated_at: 2026-12-07 17:45

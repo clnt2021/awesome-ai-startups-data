@@ -1,0 +1,23 @@
+name: W.AI
+description: W.AI, formerly Wombo, is a global AI compute network where users rent community GPUs or contribute spare hardware to earn rewards.
+source_url: https://w.ai
+category: AI Infrastructure & Compute
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Renters get SSH and Jupyter access in seconds. The goal is to keep powerful AI open and accessible.
+
+  ## Highlights
+
+  - GPU rental
+  - Community compute
+  - SSH and Jupyter
+
+  ## Company facts
+
+  - **Website:** [w.ai](https://w.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

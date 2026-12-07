@@ -1,0 +1,23 @@
+name: Particle
+description: Particle is a personalized news app that summarizes stories, and its Radar feature searches what podcasts say on any subject, firm or person.
+source_url: https://particle.news
+category: AI Search & Research
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is meant to make following the news less work. Readers sign in and can get a newsletter.
+
+  ## Highlights
+
+  - News summaries
+  - Personalized feed
+  - Podcast search
+
+  ## Company facts
+
+  - **Website:** [particle.news](https://particle.news)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

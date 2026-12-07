@@ -1,0 +1,27 @@
+name: Rerun
+description: Rerun provides AI employees covering sales, support, marketing and admin that run on a user's ChatGPT or Claude subscription, bundled credits or their own API key.
+source_url: https://rerun.build
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Free Plan
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The code is open source under the AGPL license, and white-label options exist. A free trial is available.
+
+  ## Highlights
+
+  - AI employees
+  - Bring your own plan or key
+  - White label
+
+  ## Company facts
+
+  - **Website:** [rerun.build](https://rerun.build)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

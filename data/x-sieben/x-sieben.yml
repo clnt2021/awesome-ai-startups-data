@@ -1,0 +1,32 @@
+name: X SIEBEN
+description: X SIEBEN is an adult education institute offering training in transformation, AI and project management, including company programs and recognized certifications.
+source_url: https://x-sieben.at
+category: AI for Education
+tags:
+  - B2B
+  - Europe
+  - Austria
+featured: false
+location:
+  city: Lichtenwörth
+  country: Austria
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Courses cover practical AI skills for businesses alongside agile and project management topics. Programs are available to individuals and to companies.
+
+  ## Highlights
+
+  - AI training for companies
+  - Project management certifications
+  - Company programs
+
+  ## Company facts
+
+  - **Website:** [x-sieben.at](https://x-sieben.at)
+  - **Sector:** AI for Education
+  - **Headquarters:** Lichtenwörth, Austria
+  - **Founded:** 2003
+updated_at: 2026-12-07 17:45

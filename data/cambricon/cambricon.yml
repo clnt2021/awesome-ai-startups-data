@@ -1,0 +1,32 @@
+name: Cambricon
+description: Cambricon designs AI processor chips and accelerator cards for cloud servers, edge devices and robots.
+source_url: https://www.cambricon.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+  - Asia
+  - China
+featured: false
+location:
+  country: China
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Its MLU accelerator cards come in the 370 and 270 series, with edge modules and the NeuWare and MagicMind software platforms.
+
+  ## Highlights
+
+  - MLU accelerator cards
+  - Edge computing modules
+  - NeuWare software
+
+  ## Company facts
+
+  - **Website:** [cambricon.com](https://www.cambricon.com)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** China
+  - **Founded:** 2016
+updated_at: 2026-12-07 17:45

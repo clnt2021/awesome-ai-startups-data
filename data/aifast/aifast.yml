@@ -1,0 +1,23 @@
+name: AIFast
+description: AIFast is an API gateway giving unified access to Claude, OpenAI, Gemini, Grok, DeepSeek and Chinese models through an OpenAI-compatible interface.
+source_url: https://aifast.hk
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It covers text, image, video, embedding and retrieval models and works with tools such as Cursor, Claude Code and Dify.
+
+  ## Highlights
+
+  - Unified model API
+  - OpenAI-compatible
+  - Multi-model access
+
+  ## Company facts
+
+  - **Website:** [aifast.hk](https://aifast.hk)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

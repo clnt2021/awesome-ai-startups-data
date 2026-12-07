@@ -1,0 +1,27 @@
+name: MOSTLY AI
+description: MOSTLY AI generates, analyzes and shares privacy-safe synthetic data through an enterprise platform and an open-source SDK.
+source_url: https://mostly.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams get access to realistic but anonymous data in place of production data.
+
+  ## Highlights
+
+  - Synthetic data generation
+  - Privacy-safe data
+  - Open-source SDK
+
+  ## Company facts
+
+  - **Website:** [mostly.ai](https://mostly.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: Greptile
+description: Greptile is an AI code reviewer that understands an entire codebase, reviews pull requests and catches bugs.
+source_url: https://www.greptile.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It analyzes PRs in depth to improve code quality, with a runtime validation beta. A free trial and enterprise plans are available.
+
+  ## Highlights
+
+  - Pull request review
+  - Bug detection
+  - Runtime validation
+
+  ## Company facts
+
+  - **Website:** [greptile.com](https://www.greptile.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Ogoron
+description: Ogoron uses AI to generate tests, heal broken ones and keep them current, with CI/CD integrations, for developers on fast-moving teams.
+source_url: https://ogoron.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is built for fast-moving teams that want to release often without breaking things.
+
+  ## Highlights
+
+  - Test generation
+  - Test healing
+  - CI/CD integration
+
+  ## Company facts
+
+  - **Website:** [ogoron.com](https://ogoron.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: Auphonic
+description: Auphonic is a web service that post-produces audio automatically for podcasts, broadcasters, radio shows, films and screencasts.
+source_url: https://auphonic.com
+category: AI Voice & Speech
+tags:
+  - B2B
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It reduces noise and reverb, levels loudness, cuts filler words, coughs and silence, and creates transcripts and automatic show notes.
+
+  ## Highlights
+
+  - Noise and reverb reduction
+  - Intelligent leveler
+  - Filler word removal
+  - Speech-to-text
+
+  ## Company facts
+
+  - **Website:** [auphonic.com](https://auphonic.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

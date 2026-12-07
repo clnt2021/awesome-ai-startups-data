@@ -1,0 +1,23 @@
+name: ModuleX
+description: ModuleX is a workflow platform where users explain a process in everyday English, review the graph it generates and then publish a workflow running across more than 170 integrations.
+source_url: https://www.modulex.dev
+category: AI Agents & Automation
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It works with MCP clients such as Claude Code and Cursor, and the company publishes guides and use cases for workflow automation.
+
+  ## Highlights
+
+  - Natural-language workflow builder
+  - Workflow graph
+  - Integrations
+
+  ## Company facts
+
+  - **Website:** [modulex.dev](https://www.modulex.dev)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

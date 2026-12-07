@@ -1,0 +1,23 @@
+name: Tarta.ai
+description: Tarta.ai is a job search assistant that collects roles from job boards and company career pages, and lets users describe what they want in a chat.
+source_url: https://jopilot.net
+category: AI for HR & Recruiting
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Jobs are imported hourly. The same team promotes a resume copilot and an AI form filler for PDFs.
+
+  ## Highlights
+
+  - Conversational job search
+  - Hourly job imports
+  - Resume copilot
+
+  ## Company facts
+
+  - **Website:** [jopilot.net](https://jopilot.net)
+  - **Sector:** AI for HR & Recruiting
+updated_at: 2026-12-07 17:45

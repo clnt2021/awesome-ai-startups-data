@@ -1,0 +1,25 @@
+name: vibld
+description: vibld is an open-source AI application builder whose output is ordinary React, TypeScript and Vite code with no proprietary runtime or lock-in.
+source_url: https://vibld.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Projects are portable and can be published to GitHub. It is in public beta with templates, styles and a roadmap.
+
+  ## Highlights
+
+  - Portable code output
+  - Templates
+  - GitHub publishing
+
+  ## Company facts
+
+  - **Website:** [vibld.com](https://vibld.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

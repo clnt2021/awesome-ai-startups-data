@@ -1,0 +1,23 @@
+name: VocalRemover
+description: VocalRemover separates vocals from music in a song for free using AI algorithms.
+source_url: https://vocalremover.org
+category: AI Music
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It extracts the voice track and the instrumental as separate files.
+
+  ## Highlights
+
+  - Vocal extraction
+  - Music extraction
+
+  ## Company facts
+
+  - **Website:** [vocalremover.org](https://vocalremover.org)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: LanceDB
+description: LanceDB is a multimodal lakehouse for AI that combines data curation, feature work, search and training data handling in a single system.
+source_url: https://lancedb.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Compute across machines, caching, indexing and upkeep of the data are managed for the user, and it is built on an open source format.
+
+  ## Highlights
+
+  - Vector search
+  - Feature engineering
+  - Training data management
+
+  ## Company facts
+
+  - **Website:** [lancedb.com](https://lancedb.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Cosmic
+description: Cosmic is a managed headless CMS with AI workflows, a hosted MCP server and agent signup for content teams.
+source_url: https://www.cosmicjs.com
+category: AI Writing & Content
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Agents can read and write content, create text, images, video and audio in the media library, and spin up new projects. Demos and sign-up are offered.
+
+  ## Highlights
+
+  - Headless CMS
+  - Hosted MCP server
+  - AI content generation
+
+  ## Company facts
+
+  - **Website:** [cosmicjs.com](https://www.cosmicjs.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

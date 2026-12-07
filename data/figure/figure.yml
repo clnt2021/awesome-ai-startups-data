@@ -1,0 +1,23 @@
+name: Figure
+description: Figure builds general-purpose humanoid robots, including Figure 03, which is aimed at home help and everyday work.
+source_url: https://www.figure.ai
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+  - Consumer
+featured: true
+markdown: |
+  ## Overview
+
+  The robots run on Helix, the company's AI for navigating unpredictable environments.
+
+  ## Highlights
+
+  - Figure 03 humanoid
+  - Helix AI
+
+  ## Company facts
+
+  - **Website:** [figure.ai](https://www.figure.ai)
+  - **Sector:** AI Robotics & Autonomous Systems
+updated_at: 2026-12-07 17:45

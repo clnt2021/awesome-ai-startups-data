@@ -1,0 +1,23 @@
+name: Aimi
+description: Aimi is a browser-based music studio where an AI producer builds editable sessions with tracks, stems, effects and arrangement.
+source_url: https://www.aimi.fm
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It aims to go from prompt to a full project instead of a single audio file. It has a community, a mixtape feature and pricing options.
+
+  ## Highlights
+
+  - AI producer
+  - Editable sessions
+  - Stems and effects
+
+  ## Company facts
+
+  - **Website:** [aimi.fm](https://www.aimi.fm)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

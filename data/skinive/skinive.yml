@@ -1,0 +1,25 @@
+name: Skinive
+description: Skinive is an AI skin scanner that checks visible skin concerns and moles from smartphone photos, tracks changes and advises when to see a dermatologist.
+source_url: https://skinive.com
+category: AI for Healthcare & Life Sciences
+tags:
+  - Mobile App
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  There are apps for home use and for clinicians, plus a dermatology AI API and a face analysis API for businesses.
+
+  ## Highlights
+
+  - Skin and mole scanning
+  - Change tracking
+  - Dermatology AI API
+
+  ## Company facts
+
+  - **Website:** [skinive.com](https://skinive.com)
+  - **Sector:** AI for Healthcare & Life Sciences
+updated_at: 2026-12-07 17:45

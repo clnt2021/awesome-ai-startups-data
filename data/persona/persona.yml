@@ -1,0 +1,27 @@
+name: Persona
+description: Persona is a themeable, open-source AI chat widget and UI library that developers drop into any website, with no framework dependencies.
+source_url: https://www.persona-chat.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports streaming replies, tool use, agent loops and style isolation, and fits sites built with modern frameworks or plain HTML.
+
+  ## Highlights
+
+  - Chat widget
+  - Streaming
+  - Tool use
+  - Theme editor
+
+  ## Company facts
+
+  - **Website:** [persona-chat.dev](https://www.persona-chat.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

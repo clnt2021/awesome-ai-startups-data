@@ -1,0 +1,33 @@
+name: Le Scribe Audio
+description: Le Scribe Audio is a French web service that transcribes audio and video recordings into text, with an optional human proofreading step.
+source_url: https://lescribeaudio.com
+category: AI Voice & Speech
+tags:
+  - Free Plan
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Le Rheu
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Users upload a recording and get an editable Word document or SRT subtitle file. It has solutions for meeting minutes, public bodies and consultants. A free trial of 30 minutes is offered without a card.
+
+  ## Highlights
+
+  - AI transcription
+  - Human proofreading
+  - Word and SRT export
+
+  ## Company facts
+
+  - **Website:** [lescribeaudio.com](https://lescribeaudio.com)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** Le Rheu, France
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

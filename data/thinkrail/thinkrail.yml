@@ -1,0 +1,26 @@
+name: ThinkRail
+description: ThinkRail is an open-source IDE built around the Pi coding agent, with parallel agent sessions each in an isolated git worktree.
+source_url: https://thinkrail.ai
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It includes Monaco editor tabs, terminals, diffs, several chats at once and a spec graph that the agent consults. Users bring their own model keys. It carries the Apache-2.0 license.
+
+  ## Highlights
+
+  - Worktree workspaces
+  - Spec graph
+  - Parallel agent chats
+  - Integrated terminals
+
+  ## Company facts
+
+  - **Website:** [thinkrail.ai](https://thinkrail.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

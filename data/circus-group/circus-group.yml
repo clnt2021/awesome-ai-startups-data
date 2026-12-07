@@ -1,0 +1,33 @@
+name: Circus Group
+description: Circus Group is a technology company working on AI, robotics and automation software for industry.
+source_url: https://www.circus-group.com
+category: AI Robotics & Autonomous Systems
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Munich
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It builds robotics and AI-driven solutions for industrial customers.
+
+  ## Highlights
+
+  - Robotics
+  - AI solutions
+  - Automation
+
+  ## Company facts
+
+  - **Website:** [circus-group.com](https://www.circus-group.com)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** Munich, Germany
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

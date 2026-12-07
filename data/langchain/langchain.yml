@@ -1,0 +1,26 @@
+name: LangChain
+description: LangChain makes an open agent engineering platform, including the LangChain framework, LangGraph and LangSmith, for building and running LLM applications.
+source_url: https://www.langchain.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: true
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams use it to control, govern and improve their agents in production.
+
+  ## Highlights
+
+  - LangChain framework
+  - LangGraph
+  - LangSmith
+
+  ## Company facts
+
+  - **Website:** [langchain.com](https://www.langchain.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

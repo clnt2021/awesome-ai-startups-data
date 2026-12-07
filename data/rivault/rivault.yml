@@ -1,0 +1,23 @@
+name: Rivault
+description: Rivault is a zero-knowledge vault where users store secrets, data and context that AI agents can access only with permission.
+source_url: https://www.rivault.ai
+category: AI Security, Safety & Governance
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Access is granted to agents with one step, and Rivault does not read stored content by default.
+
+  ## Highlights
+
+  - Secret storage
+  - Permissioned agent access
+  - Zero-knowledge vault
+
+  ## Company facts
+
+  - **Website:** [rivault.ai](https://www.rivault.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

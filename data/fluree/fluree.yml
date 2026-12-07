@@ -1,0 +1,24 @@
+name: Fluree
+description: Fluree is an enterprise AI context layer giving agents and models governed context, with each answer traced back to its source.
+source_url: https://flur.ee
+category: AI Developer Platforms & APIs
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It rests on a verifiable knowledge graph database that joins semantic graph features with security and immutable records.
+
+  ## Highlights
+
+  - Knowledge graph database
+  - Governed context
+  - Source traceability
+
+  ## Company facts
+
+  - **Website:** [flur.ee](https://flur.ee)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

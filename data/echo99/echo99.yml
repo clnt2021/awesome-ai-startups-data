@@ -1,0 +1,25 @@
+name: echo99
+description: echo99 records calls from Zoom, Teams and Google Meet on a Mac, then makes transcripts with speaker labels and AI summaries, all on the device.
+source_url: https://www.echo99.app
+category: AI Productivity & Workplace
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  No bot joins the meeting and nothing goes to the cloud. The app is free to use.
+
+  ## Highlights
+
+  - Call recording
+  - On-device transcription
+  - Speaker labeling
+  - AI summaries
+
+  ## Company facts
+
+  - **Website:** [echo99.app](https://www.echo99.app)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: AlphaSense
+description: AlphaSense is a market intelligence and search platform that finds company insights and research across a large collection of documents.
+source_url: https://www.alpha-sense.com
+category: AI Search & Research
+tags:
+  - Enterprise
+  - B2B
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Its SuperAnalyst agent works continuously, and an MCP connection lets other tools use it. It is used by analysts and finance professionals making research-driven decisions.
+
+  ## Highlights
+
+  - Market intelligence search
+  - SuperAnalyst agent
+  - MCP integration
+
+  ## Company facts
+
+  - **Website:** [alpha-sense.com](https://www.alpha-sense.com)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

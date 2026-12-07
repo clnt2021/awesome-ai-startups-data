@@ -1,0 +1,32 @@
+name: SaR
+description: SaR is a Japanese data and AI consulting firm that supports strategy design, requirements, system development and adoption on the shop floor.
+source_url: https://sar-inc.co.jp
+category: AI Data & Analytics
+tags:
+  - B2B
+  - Asia
+  - Japan
+featured: false
+location:
+  city: Minato
+  country: Japan
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  It builds data platforms and analytics.
+
+  ## Highlights
+
+  - AI strategy
+  - Data platforms
+  - System development
+
+  ## Company facts
+
+  - **Website:** [sar-inc.co.jp](https://sar-inc.co.jp)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** Minato, Japan
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

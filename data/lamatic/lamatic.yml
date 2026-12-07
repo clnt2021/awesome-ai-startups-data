@@ -1,0 +1,24 @@
+name: Lamatic
+description: Lamatic provides AI agents for small banks and credit unions that handle loan review, KYC and compliance with audit trails.
+source_url: https://lamatic.ai
+category: AI for Finance & Insurance
+tags:
+  - B2B
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It is also an AI middleware platform where teams design agents visually, run them on serverless infrastructure and keep tuning them. Demos are available.
+
+  ## Highlights
+
+  - Loan review
+  - KYC agents
+  - Visual agent builder
+
+  ## Company facts
+
+  - **Website:** [lamatic.ai](https://lamatic.ai)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Kubit
+description: Kubit provides agent observability and analytics, labeling what each agent step did and tying runs to what users did next.
+source_url: https://www.kubit.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It runs on data warehouses such as Databricks, Snowflake, BigQuery and ClickHouse, using its own small language model for labeling. It also offers product analytics, and a waitlist is open.
+
+  ## Highlights
+
+  - Agent observability
+  - Behavior analytics
+  - Warehouse-native
+
+  ## Company facts
+
+  - **Website:** [kubit.ai](https://www.kubit.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

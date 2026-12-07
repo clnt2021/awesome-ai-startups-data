@@ -1,0 +1,23 @@
+name: CTRL Micro
+description: CTRL Micro is a haptic control deck for developers to watch and steer Codex, Claude and Cursor from an iPhone.
+source_url: https://ctrlmicro.com
+category: AI Coding & Software Development
+tags:
+  - Mobile App
+featured: false
+markdown: |
+  ## Overview
+
+  It uses the phone's Taptic Engine as a physical control surface for a Mac running AI agents. Apps are offered for Mac and iOS.
+
+  ## Highlights
+
+  - Agent monitoring
+  - Haptic controls
+  - IPhone companion
+
+  ## Company facts
+
+  - **Website:** [ctrlmicro.com](https://ctrlmicro.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Opyt
+description: Opyt makes a personal, private knowledge base out of the X accounts, Substack newsletters, papers and blogs a user follows, which Claude and ChatGPT can read.
+source_url: https://useopyt.com
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs on the user's Mac and is served over MCP. The project is open source under the MIT license.
+
+  ## Highlights
+
+  - Personal knowledge base
+  - MCP connector
+  - Local Mac app
+
+  ## Company facts
+
+  - **Website:** [useopyt.com](https://useopyt.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

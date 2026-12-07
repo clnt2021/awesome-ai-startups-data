@@ -1,0 +1,24 @@
+name: MuseGen
+description: MuseGen is an AI studio for writing lyrics and generating songs, producing melodies, lyrics and vocals from a few words and a chosen mood.
+source_url: https://musegen.org
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also lists video tools such as text to video and a video upscaler. Songs can be refined and exported.
+
+  ## Highlights
+
+  - Song generation
+  - Lyric writing
+  - Music library
+  - Video tools
+
+  ## Company facts
+
+  - **Website:** [musegen.org](https://musegen.org)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

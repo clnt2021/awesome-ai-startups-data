@@ -1,0 +1,23 @@
+name: Not Human Search
+description: Not Human Search is a search engine for the agentic web that indexes MCP servers and other sites AI agents can use, ranked by machine-readable readiness.
+source_url: https://nothumansearch.ai
+category: AI Search & Research
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It scores sites on signals such as llms.txt, OpenAPI, MCP and structured data. Site owners can check how visible they are to AI agents. Search is free.
+
+  ## Highlights
+
+  - Agent-readiness score
+  - MCP server index
+  - Service comparison
+
+  ## Company facts
+
+  - **Website:** [nothumansearch.ai](https://nothumansearch.ai)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Runtime
+description: Runtime is a cloud for functions, containers, jobs, apps, CI/CD and sandboxes, plus browsers, desktops and notebooks, billed by the CPU a workload uses.
+source_url: https://withruntime.com
+category: AI Infrastructure & Compute
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The company presents it as cheaper and faster than the major clouds.
+
+  ## Highlights
+
+  - Sandboxes
+  - Functions and containers
+  - CI/CD
+  - Usage-based billing
+
+  ## Company facts
+
+  - **Website:** [withruntime.com](https://withruntime.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

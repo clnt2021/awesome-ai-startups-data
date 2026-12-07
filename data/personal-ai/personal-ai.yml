@@ -1,0 +1,23 @@
+name: Personal AI
+description: Personal AI builds an AI memory platform and a telecom-oriented stack that runs agents on the carrier's own network, with memory, identity and inference.
+source_url: https://www.personal.ai
+category: AI Assistants & Chatbots
+tags:
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  The service learns from a person's own data and messages rather than generic data, and needs no app to install.
+
+  ## Highlights
+
+  - AI memory
+  - Identity
+  - On-network inference
+
+  ## Company facts
+
+  - **Website:** [personal.ai](https://www.personal.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

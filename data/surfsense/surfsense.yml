@@ -1,0 +1,27 @@
+name: SurfSense
+description: SurfSense is private AI that runs on the user's own computer, free and open source, working as a notebook for files that cannot be uploaded.
+source_url: https://surfsense.com
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works offline without an account and is used for tasks such as contract redlines, security questionnaires and study guides.
+
+  ## Highlights
+
+  - Private notebook AI
+  - Offline use
+  - Document analysis
+
+  ## Company facts
+
+  - **Website:** [surfsense.com](https://surfsense.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

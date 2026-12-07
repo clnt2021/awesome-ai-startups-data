@@ -1,0 +1,23 @@
+name: VibeFix
+description: VibeFix is an AI agent that tracks down the cause of Supabase, payment, email or login errors in a live app, patches the code and tests again.
+source_url: https://vibe-fixer.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  A free check comes first: the agent tries the live web app as a first-time user would. It targets apps built with AI tools, including Shopify stores.
+
+  ## Highlights
+
+  - Error diagnosis
+  - Code fixes
+  - Live app testing
+
+  ## Company facts
+
+  - **Website:** [vibe-fixer.com](https://vibe-fixer.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

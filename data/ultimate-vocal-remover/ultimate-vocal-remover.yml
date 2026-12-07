@@ -1,0 +1,26 @@
+name: Ultimate Vocal Remover
+description: Ultimate Vocal Remover is a free, open-source application that uses AI to strip vocals and other stems out of songs.
+source_url: https://ultimatevocalremover.com
+category: AI Music
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The new version 6 is coming to Windows, then Mac and Linux, and the current version 5 can be downloaded meanwhile.
+
+  ## Highlights
+
+  - Vocal removal
+  - Stem separation
+
+  ## Company facts
+
+  - **Website:** [ultimatevocalremover.com](https://ultimatevocalremover.com)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

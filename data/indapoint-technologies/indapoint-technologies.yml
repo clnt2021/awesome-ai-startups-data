@@ -1,0 +1,33 @@
+name: IndaPoint Technologies
+description: IndaPoint Technologies is an Indian software development company focused on AI agents, language model integration, process automation and bespoke software.
+source_url: https://www.indapoint.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Asia
+  - India
+featured: false
+location:
+  city: Vadodara
+  country: India
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  It builds AI-powered solutions for clients as a development services provider.
+
+  ## Highlights
+
+  - AI agents
+  - LLM integration
+  - Automation
+  - Custom software
+
+  ## Company facts
+
+  - **Website:** [indapoint.com](https://www.indapoint.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Vadodara, India
+  - **Founded:** 2006
+updated_at: 2026-12-07 17:45

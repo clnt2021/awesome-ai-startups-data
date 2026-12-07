@@ -1,0 +1,23 @@
+name: LUCI
+description: LUCI keeps a local record of what a user did on screen and said in meetings, so agents such as Codex, Cursor and Claude Code know what just happened.
+source_url: https://luci.memories.ai
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It runs in the background on the computer and helps recall a forgotten page or a decision from a call. It is a desktop app.
+
+  ## Highlights
+
+  - Local screen history
+  - Meeting transcripts
+  - Agent memory
+
+  ## Company facts
+
+  - **Website:** [luci.memories.ai](https://luci.memories.ai)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

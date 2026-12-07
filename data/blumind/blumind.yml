@@ -1,0 +1,23 @@
+name: Blumind
+description: Blumind designs all-analog compute chips for AI that aim for very low power use, latency and cost.
+source_url: https://blumind.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The analog approach targets AI workloads running on small, power-limited devices.
+
+  ## Highlights
+
+  - Analog AI chips
+  - Low-power computing
+
+  ## Company facts
+
+  - **Website:** [blumind.ai](https://blumind.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

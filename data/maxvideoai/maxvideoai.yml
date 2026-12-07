@@ -1,0 +1,23 @@
+name: MaxVideoAI
+description: MaxVideoAI is a pay-as-you-go workspace where users create videos with several AI video models and compare the results.
+source_url: https://maxvideoai.com
+category: AI Video
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users see the price before generating, get prompt help from an assistant and can compare models like Kling, Seedance and MiniMax. It also covers image and audio, with MCP access.
+
+  ## Highlights
+
+  - Multi-model video generation
+  - Model comparison
+  - Price preview
+
+  ## Company facts
+
+  - **Website:** [maxvideoai.com](https://maxvideoai.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

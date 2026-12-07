@@ -1,0 +1,27 @@
+name: Phasr
+description: Phasr is a free desktop workspace, open source, for running parallel AI coding agents, with each task isolated in a Git worktree.
+source_url: https://phasr.sh
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers orchestrate agents such as Claude, Codex, Cursor and Copilot, watch diffs update live and review changes before they land. It is in public beta.
+
+  ## Highlights
+
+  - Parallel coding agents
+  - Git worktree isolation
+  - Real-time diffs
+  - Human review
+
+  ## Company facts
+
+  - **Website:** [phasr.sh](https://phasr.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

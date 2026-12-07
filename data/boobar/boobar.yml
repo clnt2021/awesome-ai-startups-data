@@ -1,0 +1,23 @@
+name: BooBar
+description: BooBar adds a Dynamic Island to the Mac notch that follows Claude Code and Codex tasks and lets users approve their requests.
+source_url: https://boobar.app
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also shows music, calendar, verification codes, download progress and developer panels, and runs local-first. It needs macOS 14 or later.
+
+  ## Highlights
+
+  - Agent task tracking
+  - Request approval
+  - Verification codes
+
+  ## Company facts
+
+  - **Website:** [boobar.app](https://boobar.app)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

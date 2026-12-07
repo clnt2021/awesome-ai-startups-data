@@ -1,0 +1,26 @@
+name: Repomix
+description: Repomix packs local or remote code repositories into XML, Markdown, JSON or raw text that AI tools can read.
+source_url: https://repomix.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Browser Extension
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The output suits AI assistants such as Claude, ChatGPT and Gemini, as well as MCP and code review work. It is open source and has a Chrome extension.
+
+  ## Highlights
+
+  - Repository packing
+  - Multiple output formats
+  - MCP support
+
+  ## Company facts
+
+  - **Website:** [repomix.com](https://repomix.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

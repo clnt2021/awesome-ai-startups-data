@@ -1,0 +1,33 @@
+name: Hedra
+description: Hedra does research and infrastructure for serving models in multimodal and physical AI, and offers a talking-avatar API.
+source_url: https://www.hedra.com
+category: AI Video
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its Character-3 model creates avatar video from image, text and audio in one pass, with long-form output, a realtime plugin and SDKs.
+
+  ## Highlights
+
+  - Character-3 avatar API
+  - Model serving
+  - Realtime plugin
+
+  ## Company facts
+
+  - **Website:** [hedra.com](https://www.hedra.com)
+  - **Sector:** AI Video
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

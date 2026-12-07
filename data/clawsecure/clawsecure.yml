@@ -1,0 +1,24 @@
+name: ClawSecure
+description: ClawSecure scans AI agents and MCP servers for security problems and monitors them at runtime.
+source_url: https://www.clawsecure.ai
+category: AI Security, Safety & Governance
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It acts as a trust layer for agents, with a free scan, a registry and security research articles.
+
+  ## Highlights
+
+  - Agent security scan
+  - Runtime monitoring
+  - MCP server scan
+
+  ## Company facts
+
+  - **Website:** [clawsecure.ai](https://www.clawsecure.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

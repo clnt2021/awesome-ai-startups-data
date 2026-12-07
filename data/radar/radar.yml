@@ -1,0 +1,26 @@
+name: Radar
+description: Radar is an open-source Kubernetes interface that includes a built-in MCP server so AI agents can diagnose issues and follow topology, events, GitOps and network traffic.
+source_url: https://radarhq.io
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It shows real-time resources, Helm releases and root-cause views with blast radius. An open-source edition and a cloud edition are offered.
+
+  ## Highlights
+
+  - Kubernetes topology
+  - AI investigations
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [radarhq.io](https://radarhq.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

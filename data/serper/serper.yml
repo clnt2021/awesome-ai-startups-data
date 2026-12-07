@@ -1,0 +1,22 @@
+name: Serper
+description: Serper is a Google search API that returns results in one to two seconds, priced per query.
+source_url: https://serper.dev
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers and AI agent builders use it to pull live search results into their applications through a simple API.
+
+  ## Highlights
+
+  - Google search results API
+  - Fast response times
+
+  ## Company facts
+
+  - **Website:** [serper.dev](https://serper.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

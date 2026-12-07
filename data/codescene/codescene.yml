@@ -1,0 +1,23 @@
+name: CodeScene
+description: CodeScene measures code health so teams can use AI coding tools without piling up technical debt.
+source_url: https://codescene.com
+category: AI Coding & Software Development
+tags:
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Its CodeHealth MCP Server lets agents and coding assistants check that the code they write stays maintainable and production-ready. The company links code health to business impact for engineering leaders.
+
+  ## Highlights
+
+  - Code health analysis
+  - CodeHealth MCP Server
+  - Technical debt tracking
+
+  ## Company facts
+
+  - **Website:** [codescene.com](https://codescene.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

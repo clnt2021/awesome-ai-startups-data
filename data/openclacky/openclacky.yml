@@ -1,0 +1,25 @@
+name: OpenClacky
+description: OpenClacky is a lightweight, open-source AI coding agent designed to use fewer tokens, with a bring-your-own-model approach.
+source_url: https://openclacky.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It aims for a high prompt cache hit rate through context management, and is MIT licensed.
+
+  ## Highlights
+
+  - Token-efficient agent
+  - Prompt caching
+  - Bring your own model
+
+  ## Company facts
+
+  - **Website:** [openclacky.com](https://openclacky.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

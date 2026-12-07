@@ -1,0 +1,33 @@
+name: Kokoro
+description: Kokoro is a French AI agency for small and mid-sized companies, offering team training, audits and custom AI agents.
+source_url: https://www.kokoro-ai.fr
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It works as a consultancy and training organization focused on AI agents, using each team's real cases. Training can be funded through French skills funds.
+
+  ## Highlights
+
+  - AI training
+  - AI audit
+  - Custom AI agents
+
+  ## Company facts
+
+  - **Website:** [kokoro-ai.fr](https://www.kokoro-ai.fr)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Paris, France
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

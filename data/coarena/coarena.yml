@@ -1,0 +1,23 @@
+name: Coarena
+description: Coarena is a leaderboard that ranks AI agents that operate computers, using blind votes, task completion, speed, recovery and cost.
+source_url: https://coarena.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Agents compete on genuine computer tasks, and users can submit a task and judge a head-to-head. It is made by Coasty.
+
+  ## Highlights
+
+  - Agent leaderboard
+  - Blind battles
+  - Model API
+
+  ## Company facts
+
+  - **Website:** [coarena.ai](https://coarena.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

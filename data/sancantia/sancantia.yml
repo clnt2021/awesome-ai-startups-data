@@ -1,0 +1,33 @@
+name: SANCANTIA
+description: SANCANTIA is a consultancy that implements AI and automation for small businesses and freelancers in Spain, including agents, chatbots and business intelligence.
+source_url: https://www.sancantia.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Spain
+featured: false
+location:
+  city: Santander
+  country: Spain
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It offers a free diagnosis and the site is in Spanish.
+
+  ## Highlights
+
+  - AI agents
+  - Chatbots
+  - Business intelligence
+
+  ## Company facts
+
+  - **Website:** [sancantia.com](https://www.sancantia.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Santander, Spain
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

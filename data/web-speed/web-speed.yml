@@ -1,0 +1,22 @@
+name: Web Speed
+description: Web Speed gives AI agents machine-readable understanding of web pages, a shared map layer that supports web agents.
+source_url: https://getwebspeed.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It acts as a logic layer for agents that browse, built as a shared resource that improves as more pages are covered.
+
+  ## Highlights
+
+  - Machine-readable page comprehension
+  - Web agent logic layer
+
+  ## Company facts
+
+  - **Website:** [getwebspeed.io](https://getwebspeed.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Termexo
+description: Termexo is an open-source terminal workbench that runs OpenCode, Codex and Claude Code next to each other on Windows, macOS and Linux.
+source_url: https://www.termexo.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It shows which agent is waiting for input, offers MCP control and remote relay, and keeps the workspace recoverable. It is a local-first app.
+
+  ## Highlights
+
+  - Multi-agent terminal
+  - Agent status view
+  - MCP control
+  - Remote relay
+
+  ## Company facts
+
+  - **Website:** [termexo.com](https://www.termexo.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

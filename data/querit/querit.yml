@@ -1,0 +1,23 @@
+name: Querit
+description: Querit provides a search API designed for LLM applications, returning real-time results from a multilingual index.
+source_url: https://www.querit.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers integrate it so AI apps and agents can look up current web information. Documentation, a dashboard and pricing pages are available.
+
+  ## Highlights
+
+  - Search API
+  - Multilingual index
+  - Real-time results
+
+  ## Company facts
+
+  - **Website:** [querit.ai](https://www.querit.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

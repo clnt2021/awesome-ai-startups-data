@@ -1,0 +1,23 @@
+name: Revalvo
+description: Revalvo is a workbench that runs local-first for engineering prompts and evaluating LLMs that runs prompts on many models at once, then scores and versions them.
+source_url: https://revalvo.com
+category: AI Developer Platforms & APIs
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It needs no account and runs in the browser with the user's own API keys.
+
+  ## Highlights
+
+  - Multi-model prompt runs
+  - Scoring
+  - Prompt versioning
+
+  ## Company facts
+
+  - **Website:** [revalvo.com](https://revalvo.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

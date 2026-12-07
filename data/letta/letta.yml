@@ -1,0 +1,26 @@
+name: Letta
+description: Letta is a research lab building stateful AI agents that keep a memory of everything, keep learning and improve themselves over time.
+source_url: https://www.letta.com
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The lab envisions digital people: experiential agents that persist and adapt.
+
+  ## Highlights
+
+  - Stateful agents
+  - Continual learning
+  - Agent memory
+
+  ## Company facts
+
+  - **Website:** [letta.com](https://www.letta.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

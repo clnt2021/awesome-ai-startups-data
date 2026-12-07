@@ -1,0 +1,36 @@
+name: Moonshot AI
+description: Moonshot AI is a Chinese AI lab that builds the Kimi assistant and language models.
+source_url: https://www.moonshot.ai
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Consumer
+  - Open Source
+  - Asia
+  - China
+featured: false
+location:
+  city: Beijing
+  country: China
+collections:
+  - open-source-ai-companies
+  - asian-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Kimi is available as an app and through a business API, and its researchers pursue AGI and share findings.
+
+  ## Highlights
+
+  - Kimi assistant
+  - API
+  - Research
+
+  ## Company facts
+
+  - **Website:** [moonshot.ai](https://www.moonshot.ai)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Beijing, China
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

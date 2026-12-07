@@ -1,0 +1,31 @@
+name: FuriosaAI
+description: FuriosaAI designs power-efficient AI accelerators (NPUs) for data centers, covering computer vision, generative AI and large language models.
+source_url: https://furiosa.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+  - Asia
+  - South Korea
+featured: false
+location:
+  country: South Korea
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Products include the RNGD PCIe card and a multi-card RNGD server, built on silicon designed for inference.
+
+  ## Highlights
+
+  - RNGD accelerator
+  - RNGD server
+  - NPU architecture
+
+  ## Company facts
+
+  - **Website:** [furiosa.ai](https://furiosa.ai)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** South Korea
+updated_at: 2026-12-07 17:45

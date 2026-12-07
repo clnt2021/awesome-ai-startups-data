@@ -1,0 +1,23 @@
+name: GitHits
+description: GitHits links coding agents to an index of open-source code, docs and package data that knows which version is in use.
+source_url: https://githits.com
+category: AI Coding & Software Development
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Agents can find, adopt, troubleshoot and keep up dependencies from a single interface. It serves automated software factories as well as individual developers.
+
+  ## Highlights
+
+  - Version-aware code index
+  - Package and docs data
+  - Dependency lookup for agents
+
+  ## Company facts
+
+  - **Website:** [githits.com](https://githits.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

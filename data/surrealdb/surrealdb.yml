@@ -1,0 +1,23 @@
+name: SurrealDB
+description: SurrealDB is a multi-model database and memory layer for AI agents, storing vectors, graphs, documents, time series and relations in one engine.
+source_url: https://surrealdb.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It is written in Rust, speaks PostgreSQL and MySQL, and scales to zero.
+
+  ## Highlights
+
+  - Multi-model database
+  - Agent memory
+  - Vector search
+
+  ## Company facts
+
+  - **Website:** [surrealdb.com](https://surrealdb.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,35 @@
+name: Neywa Labs
+description: Neywa Labs develops open-source AI that runs on Apple devices themselves, including the mlx-vlm and mlx-audio engine and the Nativ Mac app.
+source_url: https://www.neywalabs.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Mobile App
+  - Europe
+  - Poland
+featured: false
+location:
+  city: Kraków
+  country: Poland
+collections:
+  - open-source-ai-companies
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Nativ lets people work with AI locally, with a Pro version coming. The Polish company aims at developers building local AI apps.
+
+  ## Highlights
+
+  - Mlx-vlm and mlx-audio
+  - Nativ Mac app
+  - On-device AI
+
+  ## Company facts
+
+  - **Website:** [neywalabs.ai](https://www.neywalabs.ai)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Kraków, Poland
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

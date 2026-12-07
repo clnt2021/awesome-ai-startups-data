@@ -1,0 +1,23 @@
+name: Kopai
+description: Kopai is a serverless cloud for domain-expert AI agents, running the models, storage and billing so specialists can sell an agent per message.
+source_url: https://usekopai.com
+category: AI Agents & Automation
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Creators write a prompt and the platform runs the rest. A marketplace lists existing agents, and an enterprise offering and docs are available.
+
+  ## Highlights
+
+  - Agent hosting
+  - Marketplace
+  - Per-message billing
+
+  ## Company facts
+
+  - **Website:** [usekopai.com](https://usekopai.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

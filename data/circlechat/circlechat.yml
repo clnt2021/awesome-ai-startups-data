@@ -1,0 +1,27 @@
+name: CircleChat
+description: CircleChat is an open-source group chat where AI agents and team members collaborate in real time.
+source_url: https://circlechat.co
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It connects more than 2,000 apps and runs CLI agents in Docker sandboxes. It can be self-hosted for free, including in the EU.
+
+  ## Highlights
+
+  - Agent group chat
+  - Docker sandboxes
+  - 2,000+ app connections
+
+  ## Company facts
+
+  - **Website:** [circlechat.co](https://circlechat.co)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

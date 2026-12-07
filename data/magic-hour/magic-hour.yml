@@ -1,0 +1,26 @@
+name: Magic Hour
+description: Magic Hour is a creative platform for AI video, image and audio, with video translation, talking photos, lip sync and face swap.
+source_url: https://magichour.ai
+category: AI Video
+tags:
+  - API
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Many tools can be tried free without signing up, and a REST API handles video generation from text, images or existing video. Credits are sold as packs without a subscription.
+
+  ## Highlights
+
+  - Face swap
+  - Lip sync
+  - Talking photos
+  - Video API
+
+  ## Company facts
+
+  - **Website:** [magichour.ai](https://magichour.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

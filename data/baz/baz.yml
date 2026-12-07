@@ -1,0 +1,29 @@
+name: Baz
+description: "Baz generates software demo videos with AI: pick a skill, paste it into an AI agent and it produces the whole video in that style."
+source_url: https://www.baz.studio
+category: AI Video
+tags:
+  - Free Plan
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It includes a video editor, motion graphics, several AI models and open-source skills for video agents, with a free start.
+
+  ## Highlights
+
+  - Demo video generation
+  - Agent skills
+  - Video editor
+  - Motion graphics
+
+  ## Company facts
+
+  - **Website:** [baz.studio](https://www.baz.studio)
+  - **Sector:** AI Video
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

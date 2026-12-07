@@ -1,0 +1,24 @@
+name: Lidnight
+description: Lidnight is a menu bar utility for Mac that stops a MacBook sleeping with the lid shut while agents such as Claude Code and Codex work.
+source_url: https://lidnight.app
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It puts the Mac to sleep after the agents finish, lets users answer permission requests from the notch or a phone, and tracks usage limits and cost. It protects the battery and temperature. A free version and a one-time Pro upgrade exist.
+
+  ## Highlights
+
+  - Lid-closed operation
+  - Phone approvals
+  - Limit and cost tracking
+
+  ## Company facts
+
+  - **Website:** [lidnight.app](https://lidnight.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

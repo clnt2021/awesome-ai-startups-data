@@ -1,0 +1,26 @@
+name: Hyperbolic
+description: Hyperbolic provides on-demand GPUs, dedicated clusters and inference on one platform for global AI compute.
+source_url: https://hyperbolic.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Offerings include GPU instances, managed Kubernetes and inference. Developers can start through a console or schedule a call.
+
+  ## Highlights
+
+  - GPU instances
+  - Managed Kubernetes
+  - Inference
+
+  ## Company facts
+
+  - **Website:** [hyperbolic.ai](https://hyperbolic.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

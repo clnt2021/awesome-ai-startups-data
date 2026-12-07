@@ -1,0 +1,33 @@
+name: Blits.ai
+description: Blits.ai is a Dutch company that runs AI agents, multi-step agent workflows and digital humans for enterprises.
+source_url: https://www.blits.ai
+category: AI Agents & Automation
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Netherlands
+featured: false
+location:
+  city: Amsterdam
+  country: Netherlands
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Agents serve customers over the web, by voice and at in-branch kiosks, and support agentic payments. Deployment can be in the customer's cloud or on premises.
+
+  ## Highlights
+
+  - AI agents
+  - Agentic workflows
+  - Digital humans
+
+  ## Company facts
+
+  - **Website:** [blits.ai](https://www.blits.ai)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Amsterdam, Netherlands
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

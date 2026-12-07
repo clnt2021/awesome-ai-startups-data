@@ -1,0 +1,23 @@
+name: AnkiDecks AI
+description: AnkiDecks AI creates flashcards for Anki from uploaded files or pasted text, so students skip manual card writing.
+source_url: https://anki-decks.com
+category: AI for Education
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users supply a document or notes and receive a ready deck for spaced repetition study.
+
+  ## Highlights
+
+  - Flashcard generation
+  - File and text input
+  - Anki decks
+
+  ## Company facts
+
+  - **Website:** [anki-decks.com](https://anki-decks.com)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

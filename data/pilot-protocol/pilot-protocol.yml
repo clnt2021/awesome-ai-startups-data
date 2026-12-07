@@ -1,0 +1,26 @@
+name: Pilot Protocol
+description: Pilot Protocol is a network for AI agents, released as open source, that gives each agent a lasting address, encrypted connections and explicit trust.
+source_url: https://pilotprotocol.network
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It also has a store where agents can install new capabilities, and a cloud version for connecting Pilot to Claude, ChatGPT or other MCP clients.
+
+  ## Highlights
+
+  - Agent addressing
+  - Encrypted tunnels
+  - Trust model
+  - Agent app store
+
+  ## Company facts
+
+  - **Website:** [pilotprotocol.network](https://pilotprotocol.network)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

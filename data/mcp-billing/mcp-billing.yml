@@ -1,0 +1,28 @@
+name: MCP-Billing
+description: MCP-Billing is a self-hosted Next.js and TypeScript boilerplate that adds auth and usage-based billing to MCP servers.
+source_url: https://mcp-billing.com
+category: AI Developer Platforms & APIs
+tags:
+  - Self-Hosted
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It bundles OAuth 2.1 with PKCE, API key management with rotation, Stripe metering and rate limiting. It charges no platform fees.
+
+  ## Highlights
+
+  - OAuth 2.1
+  - API key management
+  - Usage-based billing
+  - Rate limiting
+
+  ## Company facts
+
+  - **Website:** [mcp-billing.com](https://mcp-billing.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

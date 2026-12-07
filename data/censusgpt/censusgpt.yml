@@ -1,0 +1,21 @@
+name: CensusGPT
+description: CensusGPT lets people query US Census data in natural language instead of writing database queries.
+source_url: https://censusgpt.com
+category: AI Data & Analytics
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users type a question and the tool searches the census database.
+
+  ## Highlights
+
+  - Natural-language census search
+
+  ## Company facts
+
+  - **Website:** [censusgpt.com](https://censusgpt.com)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

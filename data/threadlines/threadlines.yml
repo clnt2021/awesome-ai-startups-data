@@ -1,0 +1,26 @@
+name: Threadlines
+description: Threadlines is a free desktop app, open source, that brings coding agents such as Claude Code, Codex and OpenCode together in one place.
+source_url: https://www.threadlines.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Several agents can work in the same thread. Each thread has its own Git worktree, and it keeps Git, a browser and pull requests in view at all times.
+
+  ## Highlights
+
+  - Multi-agent threads
+  - Git worktrees
+  - Pull request view
+
+  ## Company facts
+
+  - **Website:** [threadlines.dev](https://www.threadlines.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

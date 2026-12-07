@@ -1,0 +1,23 @@
+name: oMLX
+description: oMLX turns a Mac into a full language model inference server that runs from the menu bar.
+source_url: https://omlx.ai
+category: AI Infrastructure & Compute
+tags:
+  - Self-Hosted
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It lets developers serve models locally on Apple hardware.
+
+  ## Highlights
+
+  - Local inference server
+  - Menu bar app
+
+  ## Company facts
+
+  - **Website:** [omlx.ai](https://omlx.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

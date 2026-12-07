@@ -1,0 +1,27 @@
+name: Relaticle
+description: Relaticle is an open-source CRM with AI for those selling with no sales team, usable from Claude or ChatGPT or through its built-in assistant, Rela.
+source_url: https://relaticle.com
+category: AI for Sales & Revenue
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is free to self-host.
+
+  ## Highlights
+
+  - AI CRM
+  - Claude and ChatGPT access
+  - Built-in assistant
+
+  ## Company facts
+
+  - **Website:** [relaticle.com](https://relaticle.com)
+  - **Sector:** AI for Sales & Revenue
+updated_at: 2026-12-07 17:45

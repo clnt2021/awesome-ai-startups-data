@@ -1,0 +1,34 @@
+name: Nynodata
+description: Nynodata makes translation and search tools for Norwegian Nynorsk and Bokmal, including Nyno for Chrome, Office and CMS, plus Norsok and a Nyno MCP server.
+source_url: https://nynodata.no
+category: AI Writing & Content
+tags:
+  - Browser Extension
+  - API
+  - Europe
+  - Norway
+featured: false
+location:
+  city: Telemark
+  country: Norway
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It translates from Bokmal to Nynorsk using a customer's style template and checks language. Nyno for Windows and Mac does speech to text and meeting notes on the user's own machine.
+
+  ## Highlights
+
+  - Nynorsk translation
+  - Language checking
+  - Local speech to text
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [nynodata.no](https://nynodata.no)
+  - **Sector:** AI Writing & Content
+  - **Headquarters:** Telemark, Norway
+  - **Founded:** 1988
+updated_at: 2026-12-07 17:45

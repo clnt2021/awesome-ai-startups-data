@@ -1,0 +1,32 @@
+name: AiSight
+description: AiSight is an industrial AI company whose sensor node monitors machines around the clock and diagnoses faults to reduce unplanned downtime.
+source_url: https://www.aisight.de
+category: AI for Science, Industry & Climate
+tags:
+  - Hardware
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Berlin
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  The sensor tracks equipment in real time, helping plants raise efficiency and lower maintenance costs.
+
+  ## Highlights
+
+  - Sensor node
+  - Machine diagnostics
+  - Real-time monitoring
+
+  ## Company facts
+
+  - **Website:** [aisight.de](https://www.aisight.de)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Berlin, Germany
+updated_at: 2026-12-07 17:45

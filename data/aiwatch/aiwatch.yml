@@ -1,0 +1,26 @@
+name: AIWatch
+description: AIWatch is an open-source dashboard that monitors the live status of AI services such as Claude, ChatGPT and Gemini.
+source_url: https://ai-watch.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It tracks uptime and incidents so users can check whether a service is down.
+
+  ## Highlights
+
+  - Status monitoring
+  - Uptime tracking
+  - Incident history
+
+  ## Company facts
+
+  - **Website:** [ai-watch.dev](https://ai-watch.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

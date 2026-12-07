@@ -1,0 +1,24 @@
+name: Whisper
+description: Whisper traces every host that people and AI agents contact back to its true owner, network and jurisdiction, then blocks the unwanted ones.
+source_url: https://whisper.security
+category: AI Security, Safety & Governance
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its WhisperGraph engine can be embedded in other products through a query API and MCP.
+
+  ## Highlights
+
+  - Host ownership resolution
+  - Blocking
+  - Query API and MCP
+
+  ## Company facts
+
+  - **Website:** [whisper.security](https://whisper.security)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

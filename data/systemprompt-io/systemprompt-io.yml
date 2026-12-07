@@ -1,0 +1,25 @@
+name: systemprompt.io
+description: systemprompt.io is a governance layer for enterprise AI, controlling which AI clients, models and tools are allowed to connect, on the customer's own infrastructure.
+source_url: https://systemprompt.io
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - Self-Hosted
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It centralizes access policies and audit, checks governed calls before tools run, and connects to identity systems. Teams can also build custom capabilities on its runtime.
+
+  ## Highlights
+
+  - Access policies
+  - Audit trail
+  - Policy enforcement before tool calls
+
+  ## Company facts
+
+  - **Website:** [systemprompt.io](https://systemprompt.io)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

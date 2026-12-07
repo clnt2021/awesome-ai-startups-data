@@ -1,0 +1,25 @@
+name: CybeDefend
+description: CybeDefend is a security layer for AI agents that knows the system, holds the rules and decides when each agent may act.
+source_url: https://cybedefend.com
+category: AI Security, Safety & Governance
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It protects the code an agent produces from within the agent itself, and lets teams show their agents followed the rules. It has an open source release.
+
+  ## Highlights
+
+  - Agent policy enforcement
+  - Code security inside agents
+
+  ## Company facts
+
+  - **Website:** [cybedefend.com](https://cybedefend.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

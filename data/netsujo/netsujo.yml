@@ -1,0 +1,33 @@
+name: Netsujo
+description: Netsujo is a Kyoto company that supports Web3 and AI business development, and offers Netsujo SIGNAL, a continuous improvement service that turns a company website into a sales platform.
+source_url: https://netsujo.jp
+category: AI for Marketing & SEO
+tags:
+  - B2B
+  - Asia
+  - Japan
+featured: false
+location:
+  city: Kyoto
+  country: Japan
+collections:
+  - asian-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  SEO, AI search optimization and LLM optimization are used to help customers discover, compare and buy. It also does proofs of concept and system implementation.
+
+  ## Highlights
+
+  - Netsujo SIGNAL
+  - SEO and AI search optimization
+  - Proof of concept work
+
+  ## Company facts
+
+  - **Website:** [netsujo.jp](https://netsujo.jp)
+  - **Sector:** AI for Marketing & SEO
+  - **Headquarters:** Kyoto, Japan
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

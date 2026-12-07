@@ -1,0 +1,28 @@
+name: Tiptap
+description: Tiptap is an open-source editor for rich text, plus infrastructure for documents, with real-time collaboration, comments and an AI toolkit.
+source_url: https://www.tiptap.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers embed it in apps, using Tiptap Cloud or an on-premises setup. It handles Word conversion and track changes.
+
+  ## Highlights
+
+  - Rich text editor
+  - Real-time collaboration
+  - AI toolkit
+  - Word conversion
+
+  ## Company facts
+
+  - **Website:** [tiptap.dev](https://www.tiptap.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

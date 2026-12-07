@@ -1,0 +1,23 @@
+name: CodeI Lab
+description: CodeI Lab is a third-party gateway that sells GPT API credit for coding agents such as Claude Code, Codex CLI and OpenCode.
+source_url: https://www.codeilab.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  The gateway speaks both the OpenAI and Anthropic protocols, so a coding agent can be set up with one command. Access is prepaid credit with a usage dashboard.
+
+  ## Highlights
+
+  - OpenAI and Anthropic protocols
+  - One-command setup
+  - API key usage view
+
+  ## Company facts
+
+  - **Website:** [codeilab.com](https://www.codeilab.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

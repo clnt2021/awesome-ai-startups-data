@@ -1,0 +1,32 @@
+name: nomtek
+description: nomtek is a software development agency that builds mobile, AR/VR and AI products for clients such as field force teams and companies in medtech and HR tech.
+source_url: https://www.nomtek.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+  - Europe
+  - Poland
+featured: false
+location:
+  country: Poland
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It covers the full cycle from discovery and design to launch. The company is ISO 27001 certified and works with Claude.
+
+  ## Highlights
+
+  - Mobile development
+  - AR/VR
+  - AI applications
+  - Design and strategy
+
+  ## Company facts
+
+  - **Website:** [nomtek.com](https://www.nomtek.com)
+  - **Sector:** AI Coding & Software Development
+  - **Headquarters:** Poland
+  - **Founded:** 2009
+updated_at: 2026-12-07 17:45

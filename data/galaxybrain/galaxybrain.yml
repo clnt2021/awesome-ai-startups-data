@@ -1,0 +1,23 @@
+name: GalaxyBrain
+description: GalaxyBrain is an operating system for information built on local files, mixing a text editor with a database and a small programming language.
+source_url: https://galaxybrain.com
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users write as in a document and calculate as in a spreadsheet, and the files are ready for any AI pointed at them. It is in beta.
+
+  ## Highlights
+
+  - Local files
+  - Document and spreadsheet in one
+  - AI-ready files
+
+  ## Company facts
+
+  - **Website:** [galaxybrain.com](https://galaxybrain.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

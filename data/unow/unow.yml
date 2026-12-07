@@ -1,0 +1,32 @@
+name: Unow
+description: Unow is a Spanish software company that builds websites, intranets and apps and now implements AI solutions for businesses.
+source_url: https://unow.es
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Spain
+featured: false
+location:
+  city: Barcelona
+  country: Spain
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It serves clients across Europe and focuses on AI deployments with the best return for each company.
+
+  ## Highlights
+
+  - AI implementation
+  - Web and intranet development
+  - Custom apps
+
+  ## Company facts
+
+  - **Website:** [unow.es](https://unow.es)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Barcelona, Spain
+  - **Founded:** 2011
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: Cyanite
+description: Cyanite uses AI so music companies can label, search and organize their catalogs, and find similar tracks.
+source_url: https://cyanite.ai
+category: AI Music
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Products include tagging, conversational search and AI music detection, with an API for integration. It is aimed at labels, publishers and music libraries.
+
+  ## Highlights
+
+  - Music tagging
+  - Similarity search
+  - Conversational search
+  - AI music detection
+
+  ## Company facts
+
+  - **Website:** [cyanite.ai](https://cyanite.ai)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

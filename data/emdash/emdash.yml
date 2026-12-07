@@ -1,0 +1,28 @@
+name: Emdash
+description: Emdash runs coding agents like Claude Code and Codex for a whole team, on its own cloud, on the team's servers or locally.
+source_url: https://emdash.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users bring their own AI subscriptions and models. The open-source desktop app lets developers run several agents side by side, watch sessions, inspect diffs and convert issues to pull requests.
+
+  ## Highlights
+
+  - Parallel coding agents
+  - Session monitoring
+  - Diff review
+  - Issues to pull requests
+
+  ## Company facts
+
+  - **Website:** [emdash.com](https://emdash.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

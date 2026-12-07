@@ -1,0 +1,24 @@
+name: Cleanvoice AI
+description: Cleanvoice AI is a podcast and audio editor that removes background noise, filler words, stutters, mouth sounds and silence.
+source_url: https://cleanvoice.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It handles audio and video podcasts and has a developer API.
+
+  ## Highlights
+
+  - Filler word removal
+  - Noise removal
+  - Silence trimming
+
+  ## Company facts
+
+  - **Website:** [cleanvoice.ai](https://cleanvoice.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

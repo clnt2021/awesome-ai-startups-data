@@ -1,0 +1,23 @@
+name: Localdock
+description: Localdock is a Mac app where users tap a bug in a local project from a phone or browser and an AI agent such as Claude Code or Codex fixes it.
+source_url: https://localdock.dev
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It gives local projects a real HTTPS link. It is sold as a one-time purchase.
+
+  ## Highlights
+
+  - Tap-to-fix bug reports
+  - HTTPS links for local projects
+  - Agent handoff
+
+  ## Company facts
+
+  - **Website:** [localdock.dev](https://localdock.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

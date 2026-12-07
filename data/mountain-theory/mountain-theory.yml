@@ -1,0 +1,32 @@
+name: Mountain Theory
+description: Mountain Theory checks every action an AI agent wants to take before it runs, then lets it proceed, holds it for a person to approve or blocks it.
+source_url: https://mountaintheory.ai
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - North America
+  - United States
+featured: false
+location:
+  city: Denver
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It works as an execution-layer security product for autonomous agents and AI infrastructure. The company is American and describes the product as an antivirus for AI.
+
+  ## Highlights
+
+  - Action checking before execution
+  - Human approval holds
+  - Agent security
+
+  ## Company facts
+
+  - **Website:** [mountaintheory.ai](https://mountaintheory.ai)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Denver, United States
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

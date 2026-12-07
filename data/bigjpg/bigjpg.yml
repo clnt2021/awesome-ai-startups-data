@@ -1,0 +1,25 @@
+name: Bigjpg
+description: Bigjpg enlarges images with deep convolutional neural networks, tuned for anime-style artwork and also working on photos.
+source_url: https://bigjpg.com
+category: AI Image Generation & Editing
+tags:
+  - API
+  - Mobile App
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload an image in the browser or use desktop and mobile apps for Windows, Mac, iOS and Android. An API is available, with paid plans.
+
+  ## Highlights
+
+  - Image upscaling
+  - Anime art support
+  - Apps and API
+
+  ## Company facts
+
+  - **Website:** [bigjpg.com](https://bigjpg.com)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

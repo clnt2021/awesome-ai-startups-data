@@ -1,0 +1,26 @@
+name: Komla
+description: Komla is a desktop app for running several AI coding agents at once, each isolated in its own git worktree.
+source_url: https://komla.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Formerly Baton. It shows which agent needs attention next and works with Claude Code, Codex, OpenCode and other agents, including over remote SSH. It runs on Mac, Windows and Linux, and is free and open source.
+
+  ## Highlights
+
+  - Parallel coding agents
+  - Git worktree isolation
+  - Remote SSH
+
+  ## Company facts
+
+  - **Website:** [komla.dev](https://komla.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

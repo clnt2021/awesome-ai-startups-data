@@ -1,0 +1,26 @@
+name: Inworld AI
+description: Inworld builds realtime voice models and inference for consumer applications, and earlier made AI characters for games.
+source_url: https://inworld.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Inworld Inference targets faster first-token response for consumer AI. The platform also supports AI characters in games and immersive worlds.
+
+  ## Highlights
+
+  - Realtime voice models
+  - LLM inference
+  - AI characters
+
+  ## Company facts
+
+  - **Website:** [inworld.ai](https://inworld.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

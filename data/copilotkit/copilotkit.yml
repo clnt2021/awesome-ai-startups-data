@@ -1,0 +1,26 @@
+name: CopilotKit
+description: CopilotKit is an open-source frontend stack that lets developers connect LLMs and agents to real-time app context and interface control.
+source_url: https://www.copilotkit.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams use it to build in-app copilots. The company also offers OpenBot, an AI coworker that explains its steps, checks before acting and runs in Slack, Teams and on the desktop.
+
+  ## Highlights
+
+  - Agent frontend toolkit
+  - UI control
+  - OpenBot AI coworker
+
+  ## Company facts
+
+  - **Website:** [copilotkit.ai](https://www.copilotkit.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

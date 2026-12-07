@@ -1,0 +1,31 @@
+name: Cognite
+description: Cognite provides industrial data and AI software that unifies plant and operations data for productivity, safety and performance use cases.
+source_url: https://www.cognite.com
+category: AI for Science, Industry & Climate
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Norway
+featured: false
+location:
+  city: Bærum Municipality
+  country: Norway
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Companies use it to deploy and scale industrial AI on trusted data. It is sold to asset-heavy industries.
+
+  ## Highlights
+
+  - Industrial data platform
+  - Industrial AI solutions
+
+  ## Company facts
+
+  - **Website:** [cognite.com](https://www.cognite.com)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Bærum Municipality, Norway
+updated_at: 2026-12-07 17:45

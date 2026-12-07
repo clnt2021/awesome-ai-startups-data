@@ -1,0 +1,23 @@
+name: RunAPI
+description: RunAPI is a unified API for video, music, image and language models such as Kling, Suno, Flux, Claude and Gemini, as well as DeepSeek.
+source_url: https://runapi.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It has client SDKs in several languages and covers jobs for turning text or images into video, extending clips and upscaling, with predictable pricing.
+
+  ## Highlights
+
+  - Unified model API
+  - Client SDKs
+  - Video generation jobs
+
+  ## Company facts
+
+  - **Website:** [runapi.ai](https://runapi.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

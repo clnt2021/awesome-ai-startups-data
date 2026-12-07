@@ -1,0 +1,25 @@
+name: Revocalize AI
+description: Revocalize AI generates studio-quality AI vocals from a licensed voice library or voice models users train themselves.
+source_url: https://www.revocalize.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It works from a web dashboard or a VST audio plugin, and offers an API and documentation. A beta is live.
+
+  ## Highlights
+
+  - AI voice generation
+  - Voice model training
+  - VST plugin
+  - API
+
+  ## Company facts
+
+  - **Website:** [revocalize.ai](https://www.revocalize.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

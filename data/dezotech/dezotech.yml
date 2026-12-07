@@ -1,0 +1,32 @@
+name: Dezotech
+description: Dezotech is a Canadian company offering AI governance, process automation and modernization of legacy systems.
+source_url: https://dezotech.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - North America
+  - Canada
+featured: false
+location:
+  city: Windsor
+  country: Canada
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Clients begin with a single workflow, defined review points and a set first stage.
+
+  ## Highlights
+
+  - AI governance
+  - Process automation
+  - Legacy modernization
+
+  ## Company facts
+
+  - **Website:** [dezotech.com](https://dezotech.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Windsor, Canada
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

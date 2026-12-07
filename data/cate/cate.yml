@@ -1,0 +1,25 @@
+name: CATE
+description: CATE is an open-source desktop IDE that arranges editors, terminals, web views and Claude Code agent panels on one endless, zoomable canvas.
+source_url: https://cate.cero-ai.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Instead of tabs, developers place Monaco editors, xterm.js terminals and embedded browsers freely in space.
+
+  ## Highlights
+
+  - Infinite canvas
+  - Claude Code agent panels
+  - Embedded terminals and browsers
+
+  ## Company facts
+
+  - **Website:** [cate.cero-ai.com](https://cate.cero-ai.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

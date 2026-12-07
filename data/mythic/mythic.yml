@@ -1,0 +1,24 @@
+name: Mythic
+description: Mythic makes analog machine learning accelerators for efficient AI computing.
+source_url: https://mythic.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Products include Vanguard, Starlight and Mead M1, aimed at automotive, robotics, enterprise LLM, defense and sensing uses.
+
+  ## Highlights
+
+  - Analog AI accelerators
+  - Starlight
+  - Mead M1
+
+  ## Company facts
+
+  - **Website:** [mythic.ai](https://mythic.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

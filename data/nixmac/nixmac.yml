@@ -1,0 +1,25 @@
+name: nixmac
+description: nixmac is an open-source macOS configuration manager where users describe what they want in plain English and it writes, builds and applies the Nix configuration.
+source_url: https://nixmac.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It makes a Mac reproducible and version-controlled, with diffs and history to review changes.
+
+  ## Highlights
+
+  - Plain-English config
+  - Diffs
+  - History
+
+  ## Company facts
+
+  - **Website:** [nixmac.com](https://nixmac.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

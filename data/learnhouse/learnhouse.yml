@@ -1,0 +1,27 @@
+name: LearnHouse
+description: LearnHouse is an open-source LMS for training staff, educating customers and selling online courses.
+source_url: https://learnhouse.app
+category: AI for Education
+tags:
+  - Open Source
+  - Mobile App
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Organizations can run public academies, build courses with AI help and let students ask questions about course content. It charges no fees on course sales and has a mobile app.
+
+  ## Highlights
+
+  - Course builder with AI
+  - Public academies
+  - Student Q&A assistant
+
+  ## Company facts
+
+  - **Website:** [learnhouse.app](https://learnhouse.app)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,32 @@
+name: Bay
+description: "Bay is an AI agent security platform: one control plane for agent activity across endpoints, browsers and cloud workspaces."
+source_url: https://www.bay.io
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+  - Middle East
+  - Israel
+featured: false
+location:
+  country: Israel
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It inventories every agent and the skills, plugins, extensions and packages they use, assesses the risk and blocks harmful actions as they happen.
+
+  ## Highlights
+
+  - Agent inventory
+  - Risk assessment
+  - Runtime blocking
+
+  ## Company facts
+
+  - **Website:** [bay.io](https://www.bay.io)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Israel
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

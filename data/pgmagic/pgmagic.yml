@@ -1,0 +1,22 @@
+name: pgMagic
+description: pgMagic is a macOS app for querying a PostgreSQL database in natural language.
+source_url: https://pgmagic.app
+category: AI Data & Analytics
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users ask questions in plain words and the app writes the database queries. It is a paid app.
+
+  ## Highlights
+
+  - Natural-language queries
+  - PostgreSQL
+
+  ## Company facts
+
+  - **Website:** [pgmagic.app](https://pgmagic.app)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

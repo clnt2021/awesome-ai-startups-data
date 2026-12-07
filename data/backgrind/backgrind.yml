@@ -1,0 +1,23 @@
+name: Backgrind
+description: Backgrind runs AI coding agents such as Claude Code, Cursor and Codex inside an overlay window that stays on top and alerts you only when needed.
+source_url: https://backgrind.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It works on macOS and Windows, includes a hosted option called Fusion Council, and is free to try.
+
+  ## Highlights
+
+  - Overlay window
+  - Multi-agent support
+  - Attention alerts
+
+  ## Company facts
+
+  - **Website:** [backgrind.com](https://backgrind.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

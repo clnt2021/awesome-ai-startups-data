@@ -1,0 +1,24 @@
+name: Volantis
+description: Volantis builds photonic AI infrastructure so very large models can run at low latency, using an optical interconnect with rack-scale memory.
+source_url: https://volantissemi.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It targets inference of models above 10 trillion parameters.
+
+  ## Highlights
+
+  - Photonic interconnect
+  - Rack-scale memory
+  - Large model inference
+
+  ## Company facts
+
+  - **Website:** [volantissemi.ai](https://volantissemi.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

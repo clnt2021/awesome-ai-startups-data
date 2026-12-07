@@ -1,0 +1,24 @@
+name: HandyAI
+description: HandyAI provides free tools for LLM developers, each doing one job, such as counting tokens, analyzing prompts, converting schemas and calculating API cost.
+source_url: https://handyai.tools
+category: AI Developer Platforms & APIs
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  The tools cover Claude, GPT and Gemini, run in the browser and need no sign-up.
+
+  ## Highlights
+
+  - Token counter
+  - Cost calculator
+  - Prompt analyzer
+  - JSON to tool-use converter
+
+  ## Company facts
+
+  - **Website:** [handyai.tools](https://handyai.tools)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

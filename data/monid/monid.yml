@@ -1,0 +1,23 @@
+name: Monid
+description: Monid gives AI agents access to thousands of tools and APIs through one skill, with agents paying per call instead of signing up to each tool.
+source_url: https://monid.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  An agent discovers the tool it needs and pays for it from a wallet, without per-tool subscriptions. The site also lists tool rankings and documentation.
+
+  ## Highlights
+
+  - Tool discovery
+  - Pay-per-call access
+  - Agent wallet
+
+  ## Company facts
+
+  - **Website:** [monid.ai](https://monid.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

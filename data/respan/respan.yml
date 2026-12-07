@@ -1,0 +1,27 @@
+name: Respan
+description: Respan is an AI gateway, open source, with observability and evals included, giving one API key for more than 1,000 models.
+source_url: https://respan.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The gateway is open source, while observability and evals run on its cloud. It includes tracing, prompt management and evals for LLM applications.
+
+  ## Highlights
+
+  - AI gateway
+  - Tracing
+  - Evals
+  - Prompt management
+
+  ## Company facts
+
+  - **Website:** [respan.ai](https://respan.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

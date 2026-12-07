@@ -1,0 +1,24 @@
+name: Instafill
+description: Instafill fills in PDF and Word forms automatically with AI once a document is uploaded, as an online service.
+source_url: https://instafill.ai
+category: AI Data & Analytics
+tags:
+  - Consumer
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It maps data to fields using language-model extraction and explains the source and reasoning for each filled field. Fields are also grouped intelligently.
+
+  ## Highlights
+
+  - AI field filling
+  - Fill explanations
+  - PDF and Word forms
+
+  ## Company facts
+
+  - **Website:** [instafill.ai](https://instafill.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

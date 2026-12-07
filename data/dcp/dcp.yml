@@ -1,0 +1,26 @@
+name: DCP
+description: "DCP is an open-source permission layer for AI agents: users set rules once, and agents may then use their wallets, keys, identity and personal data within them."
+source_url: https://dcpagent.com
+category: AI Security, Safety & Governance
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Keys stay on the user's machine, allowed actions run automatically and unusual ones ask for approval. It works with Claude, Cursor and any MCP agent.
+
+  ## Highlights
+
+  - Agent permission rules
+  - Non-custodial key storage
+  - Approval prompts
+
+  ## Company facts
+
+  - **Website:** [dcpagent.com](https://dcpagent.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

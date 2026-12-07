@@ -1,0 +1,23 @@
+name: Manifest
+description: Manifest reads any web page and returns a structured JSON map of the buttons, fields and forms an AI agent can use, in one API call.
+source_url: https://omfang.io
+category: AI Agents & Automation
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It replaces fragile page selectors for agents that act on websites, and comes from omfang.
+
+  ## Highlights
+
+  - Page action map
+  - JSON output
+  - Single API call
+
+  ## Company facts
+
+  - **Website:** [omfang.io](https://omfang.io)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

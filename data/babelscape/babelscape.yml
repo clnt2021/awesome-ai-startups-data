@@ -1,0 +1,33 @@
+name: Babelscape
+description: Babelscape works on multilingual natural language processing, offering language models, retrieval-augmented generation, fine-tuning and evaluation.
+source_url: https://babelscape.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+  - Europe
+  - Italy
+featured: false
+location:
+  city: Rome
+  country: Italy
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Its solutions include large language models for multilingual text generation, the Minerva AI model and agentic AI, with the goal of text understanding in many languages.
+
+  ## Highlights
+
+  - Large language models
+  - RAG
+  - Model fine-tuning
+  - AI evaluation
+
+  ## Company facts
+
+  - **Website:** [babelscape.com](https://babelscape.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Rome, Italy
+  - **Founded:** 2016
+updated_at: 2026-12-07 17:45

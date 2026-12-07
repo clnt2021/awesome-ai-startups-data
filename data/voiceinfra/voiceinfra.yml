@@ -1,0 +1,24 @@
+name: VoiceInfra
+description: VoiceInfra puts AI voice agents on an existing PBX as SIP extensions, with no hardware changes.
+source_url: https://voiceinfra.ai
+category: AI Voice & Speech
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It works with 3CX, Asterisk, Cisco, Avaya, FreeSWITCH and other SIP phone systems, built for contact centers, telecom operators and MSPs.
+
+  ## Highlights
+
+  - SIP voice agents
+  - PBX integration
+  - 24/7 agents
+
+  ## Company facts
+
+  - **Website:** [voiceinfra.ai](https://voiceinfra.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

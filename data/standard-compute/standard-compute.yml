@@ -1,0 +1,25 @@
+name: Standard Compute
+description: Standard Compute is an AI gateway for a company's staff, apps and agents, with an OpenAI- and Anthropic-compatible API that routes every step to the cheapest model able to do it.
+source_url: https://standardcompute.com
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It adds automatic fallback, optional rules for processing in Europe or the US, and does not store prompts. It plugs into coding tools such as Cursor, Codex CLI and Claude Code.
+
+  ## Highlights
+
+  - Model routing
+  - Automatic fallback
+  - Region rules
+  - No prompt storage
+
+  ## Company facts
+
+  - **Website:** [standardcompute.com](https://standardcompute.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

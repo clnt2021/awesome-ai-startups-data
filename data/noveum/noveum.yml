@@ -1,0 +1,27 @@
+name: Noveum
+description: Noveum is an evaluation platform for AI agents that traces runs and scores chat, voice and workflow agents with a library of published checks.
+source_url: https://noveum.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Products include noveum-trace for capturing agent runs, NovaEval for evaluation and NovaPilot for reviewing fixes. It can simulate callers with different personas, noise and accents.
+
+  ## Highlights
+
+  - Agent tracing
+  - Evaluation scorers
+  - Caller simulation
+  - Model comparison
+
+  ## Company facts
+
+  - **Website:** [noveum.ai](https://noveum.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,34 @@
+name: Yvia
+description: Yvia is an AI consulting and delivery firm that takes company processes into production with AI, from leadership advisory to team training and development.
+source_url: https://www.yvia.io
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Services cover advisory, audits, training and development, delivered by independent experts schooled in AI delivery.
+
+  ## Highlights
+
+  - AI advisory
+  - AI audit
+  - Training
+  - Development
+
+  ## Company facts
+
+  - **Website:** [yvia.io](https://www.yvia.io)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Paris, France
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

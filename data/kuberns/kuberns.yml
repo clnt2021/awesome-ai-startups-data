@@ -1,0 +1,24 @@
+name: Kuberns
+description: Kuberns is an agentic AI deployment platform that detects a project's tech stack, provisions infrastructure and deploys apps from GitHub with no configuration.
+source_url: https://kuberns.com
+category: AI Infrastructure & Compute
+tags:
+  - B2B
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Teams run and grow backend and full-stack applications from one dashboard. A free trial is offered.
+
+  ## Highlights
+
+  - Auto stack detection
+  - GitHub deployment
+  - Single dashboard
+
+  ## Company facts
+
+  - **Website:** [kuberns.com](https://kuberns.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

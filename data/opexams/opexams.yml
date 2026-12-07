@@ -1,0 +1,25 @@
+name: OpExams
+description: OpExams helps teachers prepare, administer, grade and analyse paper and online exams, with AI generators for questions, quizzes, rubrics and flashcards.
+source_url: https://opexams.com
+category: AI for Education
+tags:
+  - API
+  - Browser Extension
+featured: false
+markdown: |
+  ## Overview
+
+  Teachers can generate questions from a topic or supplied text, convert exams between formats and run online tests. A Chrome extension and an API are also offered for question generation.
+
+  ## Highlights
+
+  - AI question generator
+  - Quiz and rubric generators
+  - Exam grading
+  - Chrome extension
+
+  ## Company facts
+
+  - **Website:** [opexams.com](https://opexams.com)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

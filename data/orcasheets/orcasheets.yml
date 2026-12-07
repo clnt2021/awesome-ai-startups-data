@@ -1,0 +1,25 @@
+name: OrcaSheets
+description: OrcaSheets is a local-first analytics platform that lets teams ask questions of their data in plain English or SQL and build dashboards on their own infrastructure.
+source_url: https://orcasheets.io
+category: AI Data & Analytics
+tags:
+  - Self-Hosted
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It runs on a laptop or company servers so data stays under the customer's control. Pricing is a flat rate per team.
+
+  ## Highlights
+
+  - Plain-English queries
+  - SQL
+  - Dashboards
+  - Local-first deployment
+
+  ## Company facts
+
+  - **Website:** [orcasheets.io](https://orcasheets.io)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

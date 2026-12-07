@@ -1,0 +1,24 @@
+name: GeminiTTS
+description: GeminiTTS is a text-to-speech studio on the web built on Gemini models, with 30 preset voices and two-speaker dialogue, exporting WAV files.
+source_url: https://geminitts.app
+category: AI Voice & Speech
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users choose between an expressive model and a faster one for drafts. New sign-ups get free credits.
+
+  ## Highlights
+
+  - 30 voices
+  - Two-speaker dialogue
+  - WAV export
+
+  ## Company facts
+
+  - **Website:** [geminitts.app](https://geminitts.app)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: StackBlitz
+description: StackBlitz is a browser-based development environment and the maker of Bolt, which turns text prompts into working web apps.
+source_url: https://stackblitz.com
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also builds WebContainers, the technology that runs development environments in the browser without local setup.
+
+  ## Highlights
+
+  - Bolt.new
+  - Browser IDE
+  - WebContainers
+
+  ## Company facts
+
+  - **Website:** [stackblitz.com](https://stackblitz.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

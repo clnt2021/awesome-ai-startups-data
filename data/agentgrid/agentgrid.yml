@@ -1,0 +1,25 @@
+name: AgentGrid
+description: AgentGrid is a desktop app with an infinite canvas for running several AI coding agents in parallel alongside terminals, browsers and notes.
+source_url: https://agentgrid.sh
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs Claude Code, Codex, OpenCode and others on macOS, Linux and Windows, so developers can delegate work and review results.
+
+  ## Highlights
+
+  - Infinite canvas
+  - Parallel agents
+  - Terminals and notes
+
+  ## Company facts
+
+  - **Website:** [agentgrid.sh](https://agentgrid.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Load Nova
+description: Load Nova adds a Chrome side panel for freight dispatchers that parses broker emails, calculates per-mile profit and plans routes with live weather.
+source_url: https://www.loadnova.app
+category: AI for Science, Industry & Climate
+tags:
+  - Browser Extension
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It sits next to the load board so dispatchers quote loads without switching tabs.
+
+  ## Highlights
+
+  - Broker email parsing
+  - Profit calculation
+  - Route planning
+
+  ## Company facts
+
+  - **Website:** [loadnova.app](https://www.loadnova.app)
+  - **Sector:** AI for Science, Industry & Climate
+updated_at: 2026-12-07 17:45

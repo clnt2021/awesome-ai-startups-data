@@ -1,0 +1,23 @@
+name: Code Fundi
+description: Code Fundi builds a map of a codebase that AI agents, teams and applications can use to work on the code with more context.
+source_url: https://www.codefundi.app
+category: AI Coding & Software Development
+tags:
+  - Browser Extension
+featured: false
+markdown: |
+  ## Overview
+
+  It ships as an extension for Visual Studio Code and Cursor, with a web product, pricing plans and documentation for teams.
+
+  ## Highlights
+
+  - Codebase map
+  - VS Code and Cursor extension
+  - Context for AI agents
+
+  ## Company facts
+
+  - **Website:** [codefundi.app](https://www.codefundi.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

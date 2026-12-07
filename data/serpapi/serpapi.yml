@@ -1,0 +1,24 @@
+name: SerpApi
+description: SerpApi returns Google search results as structured data through an API, taking care of proxies, captchas and parsing so developers do not run scrapers.
+source_url: https://serpapi.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers and AI agent builders call it to get search results without maintaining scrapers. It offers standard and enterprise plans.
+
+  ## Highlights
+
+  - Google search API
+  - Structured rich results
+  - Proxy and captcha handling
+
+  ## Company facts
+
+  - **Website:** [serpapi.com](https://serpapi.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

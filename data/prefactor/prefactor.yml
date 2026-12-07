@@ -1,0 +1,23 @@
+name: Prefactor
+description: Prefactor evaluates and improves AI agents while they work, aiming to close the gap between passing tests and failing in production.
+source_url: https://prefactor.tech
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It offers observability, evaluation, governance and open-source evals, with comparison guides for related tools.
+
+  ## Highlights
+
+  - Agent evaluation
+  - Observability
+  - Open-source evals
+
+  ## Company facts
+
+  - **Website:** [prefactor.tech](https://prefactor.tech)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

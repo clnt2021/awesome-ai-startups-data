@@ -1,0 +1,26 @@
+name: Trigger.dev
+description: Trigger.dev is an open-source platform for building durable AI agents and workflows with TypeScript.
+source_url: https://trigger.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs long tasks with retries, queues, realtime updates and LLM observability, with elastic scaling.
+
+  ## Highlights
+
+  - Durable agents
+  - Queues and retries
+  - LLM observability
+
+  ## Company facts
+
+  - **Website:** [trigger.dev](https://trigger.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

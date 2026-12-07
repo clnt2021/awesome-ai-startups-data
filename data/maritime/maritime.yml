@@ -1,0 +1,23 @@
+name: Maritime
+description: Maritime is a managed cloud for AI agents that gives each agent a separate, isolated computer, with models, channels and security taken care of.
+source_url: https://maritime.sh
+category: AI Infrastructure & Compute
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It runs OpenClaw, ZeroClaw and custom agents, with virtual machines, desktops and Android phones available when an agent needs them. It has docs and per-agent pricing.
+
+  ## Highlights
+
+  - Managed agent hosting
+  - Isolated computers
+  - Virtual machines and desktops
+
+  ## Company facts
+
+  - **Website:** [maritime.sh](https://maritime.sh)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

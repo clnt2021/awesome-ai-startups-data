@@ -1,0 +1,26 @@
+name: AgentConnect
+description: AgentConnect is a platform, open source, where teams and AI agents collaborate in Slack, Telegram, Discord and GitHub.
+source_url: https://www.agentconnect.md
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users mention any agent where work happens, and agents work alongside the team and each other, learning over time.
+
+  ## Highlights
+
+  - Multi-agent collaboration
+  - Chat integrations
+  - GitHub integration
+
+  ## Company facts
+
+  - **Website:** [agentconnect.md](https://www.agentconnect.md)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

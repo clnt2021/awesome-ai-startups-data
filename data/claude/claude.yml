@@ -1,0 +1,25 @@
+name: Claude
+description: Claude is the AI assistant from Anthropic, used for conversation, working with documents, coding and agent-style tasks.
+source_url: https://claude.ai
+category: Foundation Models & AI Labs
+tags:
+  - Consumer
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It is the main interface for Anthropic's Claude models.
+
+  ## Highlights
+
+  - Chat
+  - Document work
+  - Coding
+  - Agent workflows
+
+  ## Company facts
+
+  - **Website:** [claude.ai](https://claude.ai)
+  - **Sector:** Foundation Models & AI Labs
+updated_at: 2026-12-07 17:45

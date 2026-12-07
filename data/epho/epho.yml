@@ -1,0 +1,23 @@
+name: Epho
+description: "Epho hosts Claude Code, Codex or OpenCode on its servers and exposes them as an API: post a message and stream back what the agent does."
+source_url: https://epho.io
+category: AI Agents & Automation
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers need no SDK, background process or infrastructure of their own. Agents get the user's repositories and files, and access is by API key.
+
+  ## Highlights
+
+  - Agents as an API
+  - Cloud-run coding agents
+  - Streamed results
+
+  ## Company facts
+
+  - **Website:** [epho.io](https://epho.io)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

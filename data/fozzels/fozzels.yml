@@ -1,0 +1,34 @@
+name: Fozzels
+description: Fozzels is an AI platform that writes product content for online shops, from descriptions and alt texts to meta tags and images.
+source_url: https://fozzels.com
+category: AI for Marketing & SEO
+tags:
+  - B2B
+  - Europe
+  - Netherlands
+featured: false
+location:
+  city: Hilversum
+  country: Netherlands
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Content is written in the store's tone of voice and published directly to the shop. An agentic e-commerce feature runs content work autonomously.
+
+  ## Highlights
+
+  - Product descriptions
+  - Alt text generator
+  - Meta tags
+  - Image generation
+
+  ## Company facts
+
+  - **Website:** [fozzels.com](https://fozzels.com)
+  - **Sector:** AI for Marketing & SEO
+  - **Headquarters:** Hilversum, Netherlands
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

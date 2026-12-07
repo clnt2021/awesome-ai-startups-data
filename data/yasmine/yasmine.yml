@@ -1,0 +1,24 @@
+name: Yasmine
+description: Yasmine is an AI coworker inside Slack, where it handles email and keeps track of work for a team.
+source_url: https://yasmine.works
+category: AI Agents & Automation
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It can use bundled models or, on certain plans, a customer's own account or API key. Each customer's identity, stored data and credentials are kept separate and encrypted. A free start is offered.
+
+  ## Highlights
+
+  - Slack-based AI coworker
+  - Email handling
+  - Per-customer separation
+
+  ## Company facts
+
+  - **Website:** [yasmine.works](https://yasmine.works)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

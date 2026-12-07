@@ -1,0 +1,23 @@
+name: DXAP
+description: DXAP lets users describe a trading strategy in plain language and turns it into an AI agent that trades on Hyperliquid around the clock.
+source_url: https://www.dxap.ai
+category: AI for Finance & Insurance
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  The agent trades the user's own account within limits enforced by a policy engine, and every decision is logged and explained. There is no subscription; the service takes a fee on traded volume. Built by DX Research Group.
+
+  ## Highlights
+
+  - Natural-language strategies
+  - Policy engine limits
+  - Decision log
+
+  ## Company facts
+
+  - **Website:** [dxap.ai](https://www.dxap.ai)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

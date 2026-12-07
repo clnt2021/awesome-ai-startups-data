@@ -1,0 +1,24 @@
+name: Sandscale
+description: Sandscale gives each AI coding agent its own isolated cloud sandbox, workspace or build machine.
+source_url: https://sandscale.dev
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Each run gets a Firecracker microVM, plus MCP integration covering Cursor, Claude Code and Codex and a TypeScript SDK. A free plan is available.
+
+  ## Highlights
+
+  - MicroVM sandboxes
+  - Cloud workspaces
+  - Build hosts
+
+  ## Company facts
+
+  - **Website:** [sandscale.dev](https://sandscale.dev)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

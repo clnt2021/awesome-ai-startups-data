@@ -1,0 +1,23 @@
+name: CartAI
+description: CartAI is a checkout API that lets AI platforms place orders on merchant sites across the web, automatically or interactively.
+source_url: https://cartai.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The customer is only asked when a checkout needs input, and the merchant remains merchant of record.
+
+  ## Highlights
+
+  - Programmatic checkout
+  - Order placement API
+
+  ## Company facts
+
+  - **Website:** [cartai.ai](https://cartai.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

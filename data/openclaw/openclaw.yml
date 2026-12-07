@@ -1,0 +1,27 @@
+name: OpenClaw
+description: OpenClaw is an open-source personal AI assistant that runs on the user's own machine and is used through WhatsApp, Telegram or other chat apps.
+source_url: https://openclaw.ai
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Formerly Clawdbot. It handles tasks such as inbox, email, calendar and flights. It has a skills and plugins ecosystem and an enterprise offering.
+
+  ## Highlights
+
+  - Personal assistant
+  - Chat app access
+  - Skills and plugins
+
+  ## Company facts
+
+  - **Website:** [openclaw.ai](https://openclaw.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

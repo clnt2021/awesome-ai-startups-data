@@ -1,0 +1,24 @@
+name: Denglin
+description: Denglin develops general-purpose GPU chips for AI computing, with data center and edge inference products.
+source_url: https://denglinai.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  The Chinese company's GPU+ architecture is compatible with the CUDA ecosystem. Products serve smart cities, computing centers, industry models and industrial vision.
+
+  ## Highlights
+
+  - Data center GPUs
+  - Edge inference products
+  - CUDA compatibility
+
+  ## Company facts
+
+  - **Website:** [denglinai.com](https://denglinai.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

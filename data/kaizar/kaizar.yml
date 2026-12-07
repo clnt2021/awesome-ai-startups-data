@@ -1,0 +1,33 @@
+name: Kaizar
+description: Kaizar is a Dutch data science consultancy that simulates project decisions in cost, risk and time for construction and building services.
+source_url: https://kaizar.nl
+category: AI for Science, Industry & Climate
+tags:
+  - B2B
+  - Europe
+  - Netherlands
+featured: false
+location:
+  city: Amsterdam
+  country: Netherlands
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It combines simulation, risk analysis and machine learning to show what projects really cost.
+
+  ## Highlights
+
+  - Project simulation
+  - Risk analysis
+  - Decision engineering
+
+  ## Company facts
+
+  - **Website:** [kaizar.nl](https://kaizar.nl)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Amsterdam, Netherlands
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

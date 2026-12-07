@@ -1,0 +1,24 @@
+name: AIMS
+description: AIMS is an AI music search and auto-tagging service for catalogs, used by publishers, labels and sync platforms.
+source_url: https://aimsapi.com
+category: AI Music
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It offers prompt search, similarity search and lyrics search.
+
+  ## Highlights
+
+  - Prompt search
+  - Similarity search
+  - Auto-tagging
+
+  ## Company facts
+
+  - **Website:** [aimsapi.com](https://aimsapi.com)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

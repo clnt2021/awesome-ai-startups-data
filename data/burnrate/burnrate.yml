@@ -1,0 +1,24 @@
+name: BurnRate
+description: BurnRate shows spending across AI model providers in one dashboard and flags budget surprises, with analytics for AI coding tools.
+source_url: https://getburnrate.io
+category: AI Developer Platforms & APIs
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Users connect their providers on the web, and can add a local command-line tool for agent-level detail. It tracks coding tools such as Claude Code, Cursor, Codex and Copilot, and offers a free start.
+
+  ## Highlights
+
+  - AI spend dashboard
+  - Coding tool cost analytics
+  - Optimization rules
+  - Rate limit monitoring
+
+  ## Company facts
+
+  - **Website:** [getburnrate.io](https://getburnrate.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

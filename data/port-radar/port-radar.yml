@@ -1,0 +1,26 @@
+name: Port Radar
+description: Port Radar is a free, open-source macOS menu bar app that lists every local process listening on a port and uses Apple Intelligence to explain what each one is.
+source_url: https://portradar.devmesh.xyz
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs on-device and privately, and can open Cloudflare tunnels to give any local app a public URL.
+
+  ## Highlights
+
+  - Port discovery
+  - On-device AI explanations
+  - Cloudflare tunnels
+
+  ## Company facts
+
+  - **Website:** [portradar.devmesh.xyz](https://portradar.devmesh.xyz)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

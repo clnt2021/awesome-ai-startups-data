@@ -1,0 +1,22 @@
+name: Suprbox
+description: Suprbox is a vault with access policies for the data AI agents read, and a swarm of agents that reads papers, runs analysis and delivers a verified report.
+source_url: https://www.suprbox.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It controls which data agents can access.
+
+  ## Highlights
+
+  - Policy-gated data vault
+  - Research agents
+
+  ## Company facts
+
+  - **Website:** [suprbox.com](https://www.suprbox.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

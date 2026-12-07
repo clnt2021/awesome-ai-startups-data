@@ -1,0 +1,24 @@
+name: Memdex
+description: Memdex saves conversations from ChatGPT, Claude and Gemini through a Chrome extension, so past context can be found and reused.
+source_url: https://memdex.ai
+category: AI Productivity & Workplace
+tags:
+  - Browser Extension
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Storage is entirely local. Each saved chat becomes reusable memory across tools.
+
+  ## Highlights
+
+  - Auto-saved AI chats
+  - Search past conversations
+  - Local storage
+
+  ## Company facts
+
+  - **Website:** [memdex.ai](https://memdex.ai)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

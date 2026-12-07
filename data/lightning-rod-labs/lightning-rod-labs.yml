@@ -1,0 +1,24 @@
+name: Lightning Rod Labs
+description: Lightning Rod Labs turns a company's messy data into a reinforcement-learning environment and trains expert models where the sensitive data lives.
+source_url: https://www.lightningrod.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It also offers Foresight, a forecasting API compatible with the OpenAI format for developers building forecasting agents and prediction bots.
+
+  ## Highlights
+
+  - RL training environments
+  - Private model training
+  - Forecasting API
+
+  ## Company facts
+
+  - **Website:** [lightningrod.ai](https://www.lightningrod.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

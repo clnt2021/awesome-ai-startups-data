@@ -1,0 +1,24 @@
+name: Qodo
+description: Qodo is an AI code review platform that reviews pull requests with full codebase context and enforces team rules.
+source_url: https://www.qodo.ai
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It also reviews code locally inside coding agents and IDEs, and includes automated test generation. Workflows include auto approval and agent session review.
+
+  ## Highlights
+
+  - Pull request review
+  - Enforceable rules
+  - Local review
+  - Test generation
+
+  ## Company facts
+
+  - **Website:** [qodo.ai](https://www.qodo.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Vocali.se
+description: Vocali.se separates vocals and instrumentals from any song in seconds, free online.
+source_url: https://vocali.se
+category: AI Music
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is a one-step web service currently in beta, with an Arabic interface option.
+
+  ## Highlights
+
+  - Vocal separation
+  - Music separation
+
+  ## Company facts
+
+  - **Website:** [vocali.se](https://vocali.se)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

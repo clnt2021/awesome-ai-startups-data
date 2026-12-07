@@ -1,0 +1,24 @@
+name: Revana
+description: Revana is a pay-as-you-go API that gives one key access to more than 120 video, image, music, voice and conversation models.
+source_url: https://revana.si
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Models include Seedance, Veo, Kling and Nano Banana. It also has a studio and MCP access, and failed jobs are not charged.
+
+  ## Highlights
+
+  - Unified model API
+  - Studio
+  - MCP access
+
+  ## Company facts
+
+  - **Website:** [revana.si](https://revana.si)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

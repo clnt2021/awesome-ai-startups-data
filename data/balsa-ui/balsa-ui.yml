@@ -1,0 +1,25 @@
+name: Balsa UI
+description: Balsa UI offers open-code components for Vue and React, designed to be used by AI agents.
+source_url: https://balsa-ui.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It lets teams build with AI agents while keeping components in their own code.
+
+  ## Highlights
+
+  - Component system
+  - Vue and React
+  - Agent-native
+
+  ## Company facts
+
+  - **Website:** [balsa-ui.com](https://balsa-ui.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

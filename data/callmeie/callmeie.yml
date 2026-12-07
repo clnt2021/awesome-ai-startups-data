@@ -1,0 +1,33 @@
+name: CallMeIE
+description: CallMeIE is an AI phone receptionist for businesses that answers calls during agreed hours with business-specific answers.
+source_url: https://callmeie.ie
+category: AI Voice & Speech
+tags:
+  - B2B
+  - Europe
+  - Ireland
+featured: false
+location:
+  city: Limerick
+  country: Ireland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It supports booking and handoff to a person. Service runs on plan hours chosen by the business.
+
+  ## Highlights
+
+  - AI receptionist
+  - Call booking
+  - Human handoff
+
+  ## Company facts
+
+  - **Website:** [callmeie.ie](https://callmeie.ie)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** Limerick, Ireland
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

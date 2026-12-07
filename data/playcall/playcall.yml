@@ -1,0 +1,26 @@
+name: Playcall
+description: Playcall is an open-source call intelligence tool that scores sales calls against a team's playbook and the buyer's context.
+source_url: https://playcall.dphenomenal.com
+category: AI for Sales & Revenue
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It goes beyond reporting what a rep said, and is built for go-to-market teams working with AI. The code is on GitHub.
+
+  ## Highlights
+
+  - Call scoring
+  - Playbook alignment
+  - Buyer context
+
+  ## Company facts
+
+  - **Website:** [playcall.dphenomenal.com](https://playcall.dphenomenal.com)
+  - **Sector:** AI for Sales & Revenue
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Claro
+description: Claro cleans up supplier, catalog and order data, producing matched, enriched and validated records for downstream business systems.
+source_url: https://getclaro.ai
+category: AI Data & Analytics
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its first public module, Research Agents, runs more than ten task-specific agents inside a native table, for work such as enrichment. It feeds ERP, PIM and procurement tools.
+
+  ## Highlights
+
+  - Supplier data matching
+  - Data enrichment
+  - Research Agents
+  - Record validation
+
+  ## Company facts
+
+  - **Website:** [getclaro.ai](https://getclaro.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

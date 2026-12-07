@@ -1,0 +1,23 @@
+name: Tensordyne
+description: Tensordyne builds AI inference chips and systems.
+source_url: https://tensordyne.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+featured: false
+markdown: |
+  ## Overview
+
+  Its products include an inference system and silicon plus math technology, with an SDK planned.
+
+  ## Highlights
+
+  - Inference chips
+  - Inference systems
+  - SDK
+
+  ## Company facts
+
+  - **Website:** [tensordyne.ai](https://tensordyne.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

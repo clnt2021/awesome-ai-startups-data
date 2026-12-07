@@ -1,0 +1,27 @@
+name: Orkas
+description: Orkas is a free, open-source desktop client where a solo founder or small team directs AI agents by chat to produce research, documents, slides, videos and websites.
+source_url: https://orkas.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  A Commander agent splits goals into tasks and hands them to specialist agents that work side by side or one after another. It runs locally with private skills and memory, and also works alongside tools like Claude Code and Codex CLI. Mac and Windows are supported.
+
+  ## Highlights
+
+  - Multi-agent Commander
+  - Specialist agents
+  - Local-first workspace
+  - Approval controls
+
+  ## Company facts
+
+  - **Website:** [orkas.ai](https://orkas.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

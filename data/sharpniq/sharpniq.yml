@@ -1,0 +1,24 @@
+name: Sharpniq
+description: Sharpniq is an online tool that sharpens blurry photos, processing them privately in the browser with no upload or sign-in.
+source_url: https://unblurimage.me
+category: AI Image Generation & Editing
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Images are handled locally in the browser by default. An optional cloud unblur step covers supported files, and a Plus credit plan is offered for heavier use.
+
+  ## Highlights
+
+  - In-browser unblurring
+  - Optional cloud unblur
+  - No sign-in
+
+  ## Company facts
+
+  - **Website:** [unblurimage.me](https://unblurimage.me)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

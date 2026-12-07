@@ -1,0 +1,25 @@
+name: Pangram
+description: Pangram detects text written or assisted by AI tools such as ChatGPT, Claude and Gemini in essays, articles and documents.
+source_url: https://www.pangram.com
+category: AI Writing & Content
+tags:
+  - API
+  - Browser Extension
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It is available through a web interface, a browser extension and an API, with a free try and paid plans.
+
+  ## Highlights
+
+  - AI text detection
+  - Browser extension
+  - API
+
+  ## Company facts
+
+  - **Website:** [pangram.com](https://www.pangram.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,22 @@
+name: Rosentic
+description: Rosentic checks every pull request against every other open pull request before merge, catching breakage that passes each branch's tests alone.
+source_url: https://rosentic.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It connects to GitHub and targets teams where coding agents open many branches in parallel.
+
+  ## Highlights
+
+  - Cross-PR checks
+  - Merge conflict detection
+
+  ## Company facts
+
+  - **Website:** [rosentic.com](https://rosentic.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,36 @@
+name: nao
+description: nao is an open-source analytics agent that data teams build and control, so colleagues can ask questions about company data from Slack, Teams or Claude.
+source_url: https://getnao.io
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+  - Enterprise
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - open-source-ai-companies
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The data team owns the context layer and everyone else queries through the agent. It is free to self-host, and enterprise options exist.
+
+  ## Highlights
+
+  - Analytics agent
+  - Agentic BI
+  - Chat with data in Slack and Teams
+
+  ## Company facts
+
+  - **Website:** [getnao.io](https://getnao.io)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

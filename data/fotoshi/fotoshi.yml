@@ -1,0 +1,33 @@
+name: Fotoshi
+description: Fotoshi collects street-level photos to keep map knowledge fresh, and offers a GeoAI API built on that imagery.
+source_url: https://fotoshi.com
+category: AI for Science, Industry & Climate
+tags:
+  - API
+  - Mobile App
+  - North America
+  - United States
+featured: false
+location:
+  city: Sioux Falls
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Contributors add photos of places through a mobile app, and the pictures feed geospatial machine-learning models that understand locations.
+
+  ## Highlights
+
+  - Street-level imagery
+  - GeoAI API
+  - Photo contribution app
+
+  ## Company facts
+
+  - **Website:** [fotoshi.com](https://fotoshi.com)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Sioux Falls, United States
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

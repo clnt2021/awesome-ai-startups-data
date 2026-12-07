@@ -1,0 +1,24 @@
+name: Manus
+description: Manus is a general-purpose AI agent that executes tasks and automates workflows instead of only answering questions.
+source_url: https://manus.im
+category: AI Agents & Automation
+tags:
+  - Consumer
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It runs in a cloud sandbox with a browser and code execution, and can build slides, websites and games. Version 2.0 added an always-on cloud computer.
+
+  ## Highlights
+
+  - Task execution
+  - Cloud sandbox
+  - Slides and websites
+
+  ## Company facts
+
+  - **Website:** [manus.im](https://manus.im)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

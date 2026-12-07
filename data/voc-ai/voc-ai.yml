@@ -1,0 +1,24 @@
+name: VOC.AI
+description: "VOC.AI analyzes e-commerce reviews with AI: paste an ASIN and get product insights in about a minute."
+source_url: https://www.voc.ai
+category: AI Data & Analytics
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  A product research tool built around customer voice, for operators, sellers and engineering teams. Free to start, with docs and pricing.
+
+  ## Highlights
+
+  - Review analysis
+  - Product research
+  - Insight modules
+
+  ## Company facts
+
+  - **Website:** [voc.ai](https://www.voc.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

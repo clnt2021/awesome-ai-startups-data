@@ -1,0 +1,23 @@
+name: Archivarix Tube Search
+description: Archivarix Tube Search finds deleted, private and region-blocked YouTube videos in web archives.
+source_url: https://tube.archivarix.net
+category: AI Search & Research
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It recovers metadata, thumbnails and subtitles, and uses LLMs to write video summaries and transcribe videos without captions.
+
+  ## Highlights
+
+  - Deleted video search
+  - LLM summaries
+  - Auto-transcription
+
+  ## Company facts
+
+  - **Website:** [tube.archivarix.net](https://tube.archivarix.net)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

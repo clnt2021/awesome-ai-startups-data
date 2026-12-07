@@ -1,0 +1,26 @@
+name: SpecStory
+description: SpecStory preserves the conversations behind AI-written code, and RunStory is its AI QA agent that tests software and returns defects to the coding agent.
+source_url: https://specstory.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Browser Extension
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works as an extension for Cursor, VS Code and Claude Code, helping developers summarize and share the context of their AI chats.
+
+  ## Highlights
+
+  - AI chat history
+  - RunStory QA agent
+  - Editor extensions
+
+  ## Company facts
+
+  - **Website:** [specstory.com](https://specstory.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

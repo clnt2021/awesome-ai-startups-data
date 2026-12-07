@@ -1,0 +1,22 @@
+name: Tuff
+description: Tuff is a Rust command-line tool that manages what coding agents can do (skills, tools, hooks, workflows and MCP servers) from a single manifest.
+source_url: https://tuffcli.dev
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  It tracks provenance, catches configuration drift and outputs settings for each agent harness.
+
+  ## Highlights
+
+  - Capability manifest
+  - Drift detection
+  - Provenance tracking
+
+  ## Company facts
+
+  - **Website:** [tuffcli.dev](https://tuffcli.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

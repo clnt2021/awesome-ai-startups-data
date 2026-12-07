@@ -1,0 +1,24 @@
+name: Perceptlayer
+description: Perceptlayer turns hundreds of websites, from search engines to real estate portals and social networks, into structured JSON through one API or MCP server.
+source_url: https://perceptlayer.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  AI agents and developers get a catalogue of endpoints with a single key. Failed calls are free, and free credits are given to start.
+
+  ## Highlights
+
+  - Website data as JSON
+  - MCP server
+  - Endpoint catalogue
+
+  ## Company facts
+
+  - **Website:** [perceptlayer.com](https://perceptlayer.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

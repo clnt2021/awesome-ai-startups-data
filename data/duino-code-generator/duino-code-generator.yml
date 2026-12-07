@@ -1,0 +1,23 @@
+name: Duino Code Generator
+description: Duino Code Generator is a small web tool from CJS Robotics that writes Arduino sketch code from a plain description of what the project should do.
+source_url: https://www.duinocodegenerator.com
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users describe the behavior they want for an Arduino-compatible board and receive generated code to review before uploading it to hardware. It uses a GPT model behind the scenes and has a login.
+
+  ## Highlights
+
+  - Arduino code generation
+  - Board support
+  - Plain-language prompts
+
+  ## Company facts
+
+  - **Website:** [duinocodegenerator.com](https://www.duinocodegenerator.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,34 @@
+name: AIscienda
+description: AIscienda is a Belgian AI consultancy that helps companies work smarter through audits, automation and strategic advice.
+source_url: https://aiscienda.be
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Belgium
+featured: false
+location:
+  city: Kortrijk
+  country: Belgium
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Clients can book an AI scan to start. The company also offers AI coaching.
+
+  ## Highlights
+
+  - AI audit
+  - Automation
+  - Strategic advice
+  - AI coaching
+
+  ## Company facts
+
+  - **Website:** [aiscienda.be](https://aiscienda.be)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Kortrijk, Belgium
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

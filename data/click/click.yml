@@ -1,0 +1,25 @@
+name: Click
+description: Click is a managed-agent platform with one API for running serverless agents on any model, with persistent sessions, tools and sandboxed runs.
+source_url: https://useclick.ai
+category: AI Agents & Automation
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Developers submit jobs through a single API request, then stream the output or get a webhook once it finishes. It also provides research connectors over MCP, and starting is free.
+
+  ## Highlights
+
+  - Serverless agents
+  - Durable sessions
+  - Isolated sandboxes
+  - MCP research connectors
+
+  ## Company facts
+
+  - **Website:** [useclick.ai](https://useclick.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

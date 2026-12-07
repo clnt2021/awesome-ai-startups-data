@@ -1,0 +1,32 @@
+name: Owkin
+description: Owkin builds an AI scientist that aims to automate R&D and connect research directly to care.
+source_url: https://www.owkin.com
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It offers a data lab and validation work with partners and publishes scientific papers.
+
+  ## Highlights
+
+  - AI scientist
+  - Data lab
+  - Validation
+
+  ## Company facts
+
+  - **Website:** [owkin.com](https://www.owkin.com)
+  - **Sector:** AI for Healthcare & Life Sciences
+  - **Headquarters:** Paris, France
+  - **Founded:** 2016
+updated_at: 2026-12-07 17:45

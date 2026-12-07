@@ -1,0 +1,25 @@
+name: DataLine
+description: DataLine is an open-source AI tool for data analysis where users chat with their data to get tables, charts and dashboards.
+source_url: https://dataline.app
+category: AI Data & Analytics
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It suits non-technical people who need to query data and developers who want a flexible base to build on.
+
+  ## Highlights
+
+  - Chat with data
+  - Charts and dashboards
+  - Tables
+
+  ## Company facts
+
+  - **Website:** [dataline.app](https://dataline.app)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: AI Photo Forge
+description: AI Photo Forge is a Telegram bot that creates realistic AI portraits and headshots of a person from uploaded photos, in over 30 styles.
+source_url: https://aiphotoforge.com
+category: AI Image Generation & Editing
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Everything happens inside Telegram chat: users send their photos and receive generated portraits in the style they choose.
+
+  ## Highlights
+
+  - AI headshots
+  - 30+ styles
+  - Telegram bot
+
+  ## Company facts
+
+  - **Website:** [aiphotoforge.com](https://aiphotoforge.com)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

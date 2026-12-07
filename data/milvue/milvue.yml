@@ -1,0 +1,31 @@
+name: Milvue
+description: Milvue is a French AI company whose Milvue Suite detects and measures findings in radiology images.
+source_url: https://www.milvue.com
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It is aimed at radiologists and hospitals.
+
+  ## Highlights
+
+  - Radiology AI
+  - Detection and measurement
+
+  ## Company facts
+
+  - **Website:** [milvue.com](https://www.milvue.com)
+  - **Sector:** AI for Healthcare & Life Sciences
+  - **Headquarters:** Paris, France
+  - **Founded:** 2018
+updated_at: 2026-12-07 17:45

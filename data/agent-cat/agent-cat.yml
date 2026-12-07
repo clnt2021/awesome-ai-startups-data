@@ -1,0 +1,25 @@
+name: Agent Cat
+description: Agent Cat is a free menu-bar app for Mac and Windows that follows usage and rate limits across the AI coding tools a developer runs.
+source_url: https://agentcat.app
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Mobile App
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It supports Claude Code, Codex, Gemini, Grok, Copilot, Cursor and others, works locally and extends to iPhone and Android for checking remaining limits.
+
+  ## Highlights
+
+  - Usage tracking
+  - Rate limit monitor
+  - Menu-bar app
+
+  ## Company facts
+
+  - **Website:** [agentcat.app](https://agentcat.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: DeepAI
+description: DeepAI offers AI tools for chat, image, video, music and voice generation, photo editing and code.
+source_url: https://deepai.org
+category: AI Image Generation & Editing
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It runs in the browser and in iMessage, with a developer dashboard and paid pricing.
+
+  ## Highlights
+
+  - Image generator
+  - Video generator
+  - Chat
+  - Photo editor
+
+  ## Company facts
+
+  - **Website:** [deepai.org](https://deepai.org)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

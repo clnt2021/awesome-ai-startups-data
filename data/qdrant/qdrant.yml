@@ -1,0 +1,28 @@
+name: Qdrant
+description: Qdrant is an open-source engine for vector search, built in Rust, with fast similarity search offered through an API.
+source_url: https://qdrant.tech
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs as managed cloud, hybrid cloud, private cloud or edge deployments. Developers use it for retrieval in AI products.
+
+  ## Highlights
+
+  - Vector similarity search
+  - Managed cloud
+  - Hybrid cloud
+  - Edge
+
+  ## Company facts
+
+  - **Website:** [qdrant.tech](https://qdrant.tech)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

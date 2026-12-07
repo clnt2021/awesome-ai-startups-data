@@ -1,0 +1,23 @@
+name: Endaro
+description: Endaro is an AI medical scribe for physicians that converts office and telehealth visits into structured clinical notes ready for the EHR.
+source_url: https://endaro.ai
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Notes are checked against sources so physicians sign only what was said in the visit. The platform is HIPAA-compliant and sold as a subscription.
+
+  ## Highlights
+
+  - Clinical notes
+  - Note templates
+  - Source verification
+
+  ## Company facts
+
+  - **Website:** [endaro.ai](https://endaro.ai)
+  - **Sector:** AI for Healthcare & Life Sciences
+updated_at: 2026-12-07 17:45

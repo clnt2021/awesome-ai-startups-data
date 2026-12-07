@@ -1,0 +1,25 @@
+name: Lingo.dev
+description: Lingo.dev lets teams set up translation engines that use glossaries, brand voice and per-language model chains, as a localization engineering platform.
+source_url: https://lingo.dev
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Engines are called from code, the command line, CI/CD pipelines or MCP. It also publishes translation quality benchmarks to compare LLMs across languages.
+
+  ## Highlights
+
+  - Translation API
+  - Glossaries and brand voice
+  - CI/CD and MCP access
+  - Quality benchmarks
+
+  ## Company facts
+
+  - **Website:** [lingo.dev](https://lingo.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

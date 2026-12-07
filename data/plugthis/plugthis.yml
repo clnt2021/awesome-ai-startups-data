@@ -1,0 +1,24 @@
+name: PlugThis
+description: "PlugThis builds Chrome extensions with AI: describe the extension and get a working Manifest v3 build with full source in minutes."
+source_url: https://plugthis.ai
+category: AI Coding & Software Development
+tags:
+  - Browser Extension
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  No coding is needed and the result is a real download with a backend. It is sold as a lifetime offer.
+
+  ## Highlights
+
+  - Prompt-to-extension
+  - Manifest v3
+  - Full source code
+
+  ## Company facts
+
+  - **Website:** [plugthis.ai](https://plugthis.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

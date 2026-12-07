@@ -1,0 +1,23 @@
+name: Agent Activity
+description: Agent Activity, from the Apple studio LeMax, shows what AI coding agents are doing on a Mac, live and per agent.
+source_url: https://le-max-app.com
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It tracks each agent session along with builds, test runs and screenshots, so developers can follow several agents at once. LeMax builds small Mac and iPhone apps that keep data on the user's machine.
+
+  ## Highlights
+
+  - Live per-agent view
+  - Build and test tracking
+  - Screenshots
+
+  ## Company facts
+
+  - **Website:** [le-max-app.com](https://le-max-app.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

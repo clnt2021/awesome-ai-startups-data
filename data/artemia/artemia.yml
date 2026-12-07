@@ -1,0 +1,35 @@
+name: Artemia
+description: Artemia makes MIA, an enterprise AI assistant installed on a company's own servers so data never leaves it.
+source_url: https://artemia.ai
+category: AI Assistants & Chatbots
+tags:
+  - Self-Hosted
+  - Enterprise
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  MIA answers from a company's documents through retrieval and is sold on a flat unlimited plan. The company says it is outside the reach of the US Cloud Act.
+
+  ## Highlights
+
+  - On-premise assistant
+  - Document retrieval
+  - Unlimited plan
+
+  ## Company facts
+
+  - **Website:** [artemia.ai](https://artemia.ai)
+  - **Sector:** AI Assistants & Chatbots
+  - **Headquarters:** Paris, France
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

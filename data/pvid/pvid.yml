@@ -1,0 +1,24 @@
+name: PVID
+description: PVID turns photos into short AI videos and also supports text-to-video as well as video-to-video, using models including Kling, Sora and Veo.
+source_url: https://pvid.app
+category: AI Video
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload a photo and get a video without editing skills. A free tier is offered to try it.
+
+  ## Highlights
+
+  - Photo to video
+  - Text to video
+  - Video to video
+
+  ## Company facts
+
+  - **Website:** [pvid.app](https://pvid.app)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

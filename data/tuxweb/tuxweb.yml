@@ -1,0 +1,35 @@
+name: TuxWeb
+description: TuxWeb is an Italian company building open-source, on-premise AI products and agents for Italian businesses.
+source_url: https://www.tuxweb.it
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - B2B
+  - Europe
+  - Italy
+featured: false
+location:
+  city: Rome
+  country: Italy
+collections:
+  - open-source-ai-companies
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It offers five in-house AI products, vertical solutions and infrastructure, with no vendor lock-in.
+
+  ## Highlights
+
+  - On-premise AI
+  - AI agents
+  - Vertical solutions
+
+  ## Company facts
+
+  - **Website:** [tuxweb.it](https://www.tuxweb.it)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Rome, Italy
+  - **Founded:** 2005
+updated_at: 2026-12-07 17:45

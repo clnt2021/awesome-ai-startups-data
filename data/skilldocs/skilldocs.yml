@@ -1,0 +1,24 @@
+name: SkillDocs
+description: SkillDocs is a collaborative markdown workspace where teams edit agent skills and docs together with live cursors and inline comments.
+source_url: https://skilldocs.dev
+category: AI Productivity & Workplace
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Everyone on a company email domain shares one workspace, and users sign in with Google. The editor renders markdown as you type and supports an agent loop.
+
+  ## Highlights
+
+  - Live co-editing
+  - Inline comments
+  - Markdown rendering
+  - Agent loop
+
+  ## Company facts
+
+  - **Website:** [skilldocs.dev](https://skilldocs.dev)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

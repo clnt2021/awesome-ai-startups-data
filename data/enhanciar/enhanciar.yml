@@ -1,0 +1,32 @@
+name: Enhanciar
+description: Enhanciar is a company knowledge assistant that answers questions from Slack, Gmail, Drive, Notion, Jira and GitHub and links each answer to its source.
+source_url: https://enhanciar.in
+category: AI Productivity & Workplace
+tags:
+  - B2B
+  - Asia
+  - India
+featured: false
+location:
+  country: India
+collections:
+  - asian-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Teams ask in plain English, and it can draft the reply or ticket for them to approve.
+
+  ## Highlights
+
+  - Company-wide Q&A
+  - Source links
+  - Draft replies and tickets
+
+  ## Company facts
+
+  - **Website:** [enhanciar.in](https://enhanciar.in)
+  - **Sector:** AI Productivity & Workplace
+  - **Headquarters:** India
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

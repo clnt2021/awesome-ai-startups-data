@@ -1,0 +1,33 @@
+name: Eevi
+description: Eevi is a language learning app where users practice real conversations with an AI partner and get instant feedback.
+source_url: https://eevi.ai
+category: AI for Education
+tags:
+  - Mobile App
+  - Consumer
+  - Europe
+  - Netherlands
+featured: false
+location:
+  country: Netherlands
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It supports Spanish, French, German and more, and runs on the web and as a mobile app. The interface is offered in many languages.
+
+  ## Highlights
+
+  - AI conversation practice
+  - Instant feedback
+  - Many languages
+
+  ## Company facts
+
+  - **Website:** [eevi.ai](https://eevi.ai)
+  - **Sector:** AI for Education
+  - **Headquarters:** Netherlands
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

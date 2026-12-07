@@ -1,0 +1,26 @@
+name: Yoink
+description: Yoink is an open source command line tool and menu bar app for macOS that switches between AI coding logins such as Claude Code, Codex, Kimi, Gemini and Copilot.
+source_url: https://yoink.codes
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It also hooks API-key providers up to 13 coding agents. It runs on macOS, Linux and Windows under the MIT license.
+
+  ## Highlights
+
+  - Account switching
+  - API-key provider setup
+  - 13 coding agents
+
+  ## Company facts
+
+  - **Website:** [yoink.codes](https://yoink.codes)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

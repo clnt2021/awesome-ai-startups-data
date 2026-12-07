@@ -1,0 +1,34 @@
+name: Algolia
+description: Algolia is an AI search and retrieval platform with APIs that let developers build search and discovery for products and content.
+source_url: https://www.algolia.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Enterprise
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It spans agentic, generative and classic search, and supports personalization and AI agents for customer-facing experiences.
+
+  ## Highlights
+
+  - Search API
+  - Generative search
+  - AI agents
+  - Personalization
+
+  ## Company facts
+
+  - **Website:** [algolia.com](https://www.algolia.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Paris, France
+  - **Founded:** 2012
+updated_at: 2026-12-07 17:45

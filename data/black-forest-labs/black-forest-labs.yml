@@ -1,0 +1,36 @@
+name: Black Forest Labs
+description: Black Forest Labs is an AI lab behind the FLUX family of image models, offered through an API.
+source_url: https://bfl.ai
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Open Source
+  - Enterprise
+  - Europe
+  - Germany
+featured: true
+location:
+  city: Freiburg im Breisgau
+  country: Germany
+collections:
+  - open-source-ai-companies
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  FLUX.2 produces photorealistic images and edits from several reference images, and a small open model runs on-device. FLUX 3 is announced as one multimodal model across image, video, audio and action prediction.
+
+  ## Highlights
+
+  - FLUX image models
+  - API access
+  - Multimodal models
+
+  ## Company facts
+
+  - **Website:** [bfl.ai](https://bfl.ai)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Freiburg im Breisgau, Germany
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

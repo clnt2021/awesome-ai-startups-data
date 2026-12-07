@@ -1,0 +1,32 @@
+name: Run2AI
+description: Run2AI is an Italian software house offering AI for healthcare facilities, including an AI secretary for medical practices.
+source_url: https://www.run2.ai
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+  - Europe
+  - Italy
+featured: false
+location:
+  city: Milan
+  country: Italy
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It handles inbound and outbound contacts and WhatsApp automation for clinics, dentistry, diagnostics and pharmacies.
+
+  ## Highlights
+
+  - AI secretary
+  - WhatsApp automation
+  - Inbound and outbound contacts
+
+  ## Company facts
+
+  - **Website:** [run2.ai](https://www.run2.ai)
+  - **Sector:** AI for Healthcare & Life Sciences
+  - **Headquarters:** Milan, Italy
+  - **Founded:** 2016
+updated_at: 2026-12-07 17:45

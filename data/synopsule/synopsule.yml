@@ -1,0 +1,24 @@
+name: Synopsule
+description: Synopsule records and transcribes meetings on Mac, iPhone and Apple Watch, with speakers labeled and summaries only on request.
+source_url: https://synopsule.com
+category: AI Productivity & Workplace
+tags:
+  - Mobile App
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Audio is recorded locally and never sent to AI. Users can add context and files to notes and ask questions that return answers with source quotes. Transcription uses Whisper.
+
+  ## Highlights
+
+  - Local recording
+  - Speaker labels
+  - Q&A with source quotes
+
+  ## Company facts
+
+  - **Website:** [synopsule.com](https://synopsule.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: OpenVids
+description: OpenVids is an open-source desktop video editor, for Mac and Windows, where AI agents build the timeline, layer in motion and sound and check the render from your description.
+source_url: https://openvids.ai
+category: AI Video
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The user directs and the agents edit. It is free, with a Discord community and releases for both desktop systems.
+
+  ## Highlights
+
+  - Agent-driven editing
+  - Motion and sound
+  - Render review
+
+  ## Company facts
+
+  - **Website:** [openvids.ai](https://openvids.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

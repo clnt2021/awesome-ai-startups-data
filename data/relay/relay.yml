@@ -1,0 +1,24 @@
+name: Relay
+description: Relay picks up decisions, tasks and limits from AI chats and maintains a project brief that stays in sync across ChatGPT, Claude, Gemini, Cursor and more via MCP.
+source_url: https://onrelay.app
+category: AI Productivity & Workplace
+tags:
+  - Browser Extension
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It spares users from pasting the same context into each new chat. It comes as a browser extension with documentation and pricing.
+
+  ## Highlights
+
+  - Context capture
+  - Project brief sync
+  - MCP
+
+  ## Company facts
+
+  - **Website:** [onrelay.app](https://onrelay.app)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

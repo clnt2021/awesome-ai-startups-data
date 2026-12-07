@@ -1,0 +1,23 @@
+name: Tenter
+description: Tenter is a Mac desktop app that runs Claude Code and Codex on changes spanning several repositories at once.
+source_url: https://tenter.build
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Every change has its own workspace, with a git worktree, branch and pull request for each repository, and tasks run in parallel. The app is free and closed source.
+
+  ## Highlights
+
+  - Multi-repo workspaces
+  - Parallel tasks
+  - Per-repo branches
+
+  ## Company facts
+
+  - **Website:** [tenter.build](https://tenter.build)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

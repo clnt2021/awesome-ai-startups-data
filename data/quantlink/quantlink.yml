@@ -1,0 +1,34 @@
+name: QuantLink
+description: QuantLink is a data science platform for investment teams, combining financial data, AI research agents, screening and analytics.
+source_url: https://www.quantlink.ai
+category: AI for Finance & Insurance
+tags:
+  - B2B
+  - API
+  - North America
+  - United States
+featured: false
+location:
+  city: Minneapolis
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It offers US-equity research grounded in SEC filings, a stock screener with backtesting, plus institutional 13F holder analysis and insider activity tracking. It is built for portfolio managers and analysts.
+
+  ## Highlights
+
+  - Deep-research agents
+  - Stock screener with backtesting
+  - 13F holder analysis
+  - Insider activity
+
+  ## Company facts
+
+  - **Website:** [quantlink.ai](https://www.quantlink.ai)
+  - **Sector:** AI for Finance & Insurance
+  - **Headquarters:** Minneapolis, United States
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

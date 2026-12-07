@@ -1,0 +1,25 @@
+name: KreatorFlow
+description: KreatorFlow is an AI video, image and voice generator using models such as Seedance and Wan, also offered through a REST API.
+source_url: https://kreatorflow.ai
+category: AI Video
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  The API offers signed webhooks, idempotent requests and prepaid tokens, with docs. Users can start free with starter credits.
+
+  ## Highlights
+
+  - AI video generation
+  - Image generation
+  - Voice
+  - REST API
+
+  ## Company facts
+
+  - **Website:** [kreatorflow.ai](https://kreatorflow.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

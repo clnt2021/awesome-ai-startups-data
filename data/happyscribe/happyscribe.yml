@@ -1,0 +1,30 @@
+name: HappyScribe
+description: HappyScribe is a speech-to-text technology company that transcribes audio and video.
+source_url: https://www.happyscribe.com
+category: AI Voice & Speech
+tags:
+  - B2B
+  - Europe
+  - Spain
+featured: false
+location:
+  city: Barcelona
+  country: Spain
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It is delivered as a web service.
+
+  ## Highlights
+
+  - Speech-to-text
+
+  ## Company facts
+
+  - **Website:** [happyscribe.com](https://www.happyscribe.com)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** Barcelona, Spain
+  - **Founded:** 2017
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: uncovr
+description: uncovr is a chat assistant that gives access to several models, including ChatGPT, Claude and Gemini, in one interface.
+source_url: https://uncovr.app
+category: AI Assistants & Chatbots
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Used for everyday questions, writing help and research. Conversations are saved in threads and a library, with more daily messages available after signing in.
+
+  ## Highlights
+
+  - Multiple AI models
+  - Saved threads
+  - Library
+
+  ## Company facts
+
+  - **Website:** [uncovr.app](https://uncovr.app)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

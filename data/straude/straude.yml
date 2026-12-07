@@ -1,0 +1,26 @@
+name: Straude
+description: Straude keeps a daily log of what developers use in Claude Code, Codex and many other tools, covering token counts, approximate API spend and usage streaks.
+source_url: https://straude.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers share their progress through a feed, leaderboard and teams. It supports 18 coding tools.
+
+  ## Highlights
+
+  - Usage logging
+  - Cost tracking
+  - Leaderboard
+
+  ## Company facts
+
+  - **Website:** [straude.com](https://straude.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: Open WebUI
+description: Open WebUI is a self-hosted AI workspace that connects to any model and can run on your own machine, in your cloud or with no internet access.
+source_url: https://openwebui.com
+category: AI Assistants & Chatbots
+tags:
+  - Self-Hosted
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Organizations use it as a private place to chat with models and run agents. It also offers a terminal environment for AI agents and on-premises options for sovereign deployments.
+
+  ## Highlights
+
+  - Self-hosted AI workspace
+  - Any-model connections
+  - Air-gapped deployment
+  - Agent terminal
+
+  ## Company facts
+
+  - **Website:** [openwebui.com](https://openwebui.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: Ray
+description: Ray is a financial advisor powered by AI that is open source that learns a user's full situation from real bank data and works locally on their machine.
+source_url: https://rayfinance.app
+category: AI for Finance & Insurance
+tags:
+  - Open Source
+  - Self-Hosted
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Instead of showing charts, it tells users what to do with their money. The code is on GitHub and privacy is a central point of the product.
+
+  ## Highlights
+
+  - AI financial advice
+  - Real bank data
+  - Local operation
+
+  ## Company facts
+
+  - **Website:** [rayfinance.app](https://rayfinance.app)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

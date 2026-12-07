@@ -1,0 +1,26 @@
+name: OpenPilot
+description: OpenPilot is a free, open-source desktop AI agent that works with any OpenAI-compatible model, creating files, running terminal commands and searching the web.
+source_url: https://openpilot.in
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users bring their own language model and keep control of it, with no vendor login. The agent can also ship projects from the desktop. A Windows download is available under the MIT license.
+
+  ## Highlights
+
+  - Bring your own LLM
+  - File creation and terminal use
+  - Web search
+
+  ## Company facts
+
+  - **Website:** [openpilot.in](https://openpilot.in)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

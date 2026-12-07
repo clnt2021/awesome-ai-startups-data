@@ -1,0 +1,23 @@
+name: Clark
+description: Clark is an AI coworker that has its own cloud computer, including a browser, terminal, files and code, for research, writing and automation.
+source_url: https://www.clarkchat.com
+category: AI Agents & Automation
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also offers Clark Code, an AI coding app and terminal tool that works on a local machine or over SSH.
+
+  ## Highlights
+
+  - AI coworker
+  - Cloud computer
+  - Clark Code CLI
+
+  ## Company facts
+
+  - **Website:** [clarkchat.com](https://www.clarkchat.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

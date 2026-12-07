@@ -1,0 +1,27 @@
+name: Lockpaw
+description: Lockpaw is an open-source macOS menu-bar app that covers the screen with a hotkey while AI coding agents such as Claude Code and Codex keep running.
+source_url: https://getlockpaw.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The Mac does not sleep, so agents, builds and downloads continue even with the lid closed. The locked screen glows when an agent needs attention.
+
+  ## Highlights
+
+  - Screen cover hotkey
+  - Keeps agents running
+  - Agent attention glow
+
+  ## Company facts
+
+  - **Website:** [getlockpaw.com](https://getlockpaw.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

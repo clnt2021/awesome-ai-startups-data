@@ -1,0 +1,23 @@
+name: Pagerly
+description: Pagerly is an operations co-pilot inside Slack and Teams that manages on-call schedules and incident response and prompts on-call staff with debugging context.
+source_url: https://www.pagerly.io
+category: AI Agents & Automation
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams create rotations, sync on-call groups, and work with Jira and Opsgenie from Slack. It is built for engineering teams that run on-call.
+
+  ## Highlights
+
+  - On-call schedules
+  - Incident response in Slack
+  - Debugging assistance
+
+  ## Company facts
+
+  - **Website:** [pagerly.io](https://www.pagerly.io)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

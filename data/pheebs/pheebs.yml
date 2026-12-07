@@ -1,0 +1,26 @@
+name: Pheebs
+description: Pheebs is a telemetry tool from Eversynced, open source, that shows how developers use AI coding assistants and the cost of the models behind them.
+source_url: https://eversynced.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It collects data through hooks and OpenTelemetry and turns it into readings of each person's proficiency with AI tools.
+
+  ## Highlights
+
+  - Agent usage telemetry
+  - Cost tracking
+  - Proficiency reads
+
+  ## Company facts
+
+  - **Website:** [eversynced.com](https://eversynced.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

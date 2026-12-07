@@ -1,0 +1,23 @@
+name: Pineify
+description: Pineify is an AI trading toolkit with code-writing agents for TradingView, MetaTrader and cTrader scripts, plus a market screener, stock research, strategy tuning and backtests.
+source_url: https://pineify.app
+category: AI for Finance & Insurance
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Traders build indicators and strategies using AI or a visual editor.
+
+  ## Highlights
+
+  - Pine Script AI agent
+  - Market screener
+  - Backtest analysis
+
+  ## Company facts
+
+  - **Website:** [pineify.app](https://pineify.app)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

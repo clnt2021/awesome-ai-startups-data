@@ -1,0 +1,24 @@
+name: SignalWire
+description: SignalWire is a programmable communications platform for developers, covering AI-driven voice agents, call center software and unified communications in one place.
+source_url: https://signalwire.com
+category: AI Voice & Speech
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is built on FreeSWITCH and offers a TwiML-compatible API, its own SWML markup and an AI Agents SDK, so developers can run telephony and agents on one platform.
+
+  ## Highlights
+
+  - AI voice agents
+  - AI Agents SDK
+  - Telephony and SIP
+
+  ## Company facts
+
+  - **Website:** [signalwire.com](https://signalwire.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

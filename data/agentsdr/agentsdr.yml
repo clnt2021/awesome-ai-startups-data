@@ -1,0 +1,27 @@
+name: AgentSDR
+description: AgentSDR is an open-source AI sales development tool that covers cold email sequences, LinkedIn campaigns and calling over WhatsApp.
+source_url: https://agentsdr.ai
+category: AI for Sales & Revenue
+tags:
+  - Open Source
+  - Self-Hosted
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  An AI CRM classifies each reply and drafts the answer. It can be self-hosted.
+
+  ## Highlights
+
+  - Email sequences
+  - LinkedIn automation
+  - AI CRM
+
+  ## Company facts
+
+  - **Website:** [agentsdr.ai](https://agentsdr.ai)
+  - **Sector:** AI for Sales & Revenue
+updated_at: 2026-12-07 17:45

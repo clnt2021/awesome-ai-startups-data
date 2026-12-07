@@ -1,0 +1,23 @@
+name: Haystack
+description: Haystack hands coding agents hundreds of app copies, each configured like a different customer, so they can see what a change actually affected.
+source_url: https://haystack.sh
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It reads the diff to find the blast radius of a change, and helps engineering teams cope with the rising volume of AI-written pull requests.
+
+  ## Highlights
+
+  - Customer-like app copies
+  - Diff blast radius analysis
+  - Pull request verification
+
+  ## Company facts
+
+  - **Website:** [haystack.sh](https://haystack.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

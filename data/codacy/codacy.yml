@@ -1,0 +1,24 @@
+name: Codacy
+description: Codacy manages quality, security and AI coding rules in one place, with an AI reviewer and guardrails.
+source_url: https://www.codacy.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It supports more than 30 languages and covers SAST, SCA and test coverage, plus an AI inventory and risk hub for AI-assisted engineering teams.
+
+  ## Highlights
+
+  - AI reviewer
+  - AI guardrails
+  - SAST and SCA
+
+  ## Company facts
+
+  - **Website:** [codacy.com](https://www.codacy.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

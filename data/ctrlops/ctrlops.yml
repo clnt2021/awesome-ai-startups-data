@@ -1,0 +1,24 @@
+name: CtrlOps
+description: CtrlOps is a desktop app for managing Linux servers with an AI terminal that asks for approval before running commands.
+source_url: https://ctrlops.io
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It combines SSH access, monitoring, security audits and deploys with a single click, and runs locally with no agents installed on the servers.
+
+  ## Highlights
+
+  - AI terminal with approval
+  - SSH and monitoring
+  - Security audits
+  - One-click deploys
+
+  ## Company facts
+
+  - **Website:** [ctrlops.io](https://ctrlops.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

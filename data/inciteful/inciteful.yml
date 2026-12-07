@@ -1,0 +1,22 @@
+name: Inciteful
+description: Inciteful helps researchers find relevant academic literature by analyzing citation graphs.
+source_url: https://incitefulmed.com
+category: AI Search & Research
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users start from papers they know and find connected work through graph analysis. It is committed to open access and aimed at academics.
+
+  ## Highlights
+
+  - Citation graph analysis
+  - Literature discovery
+
+  ## Company facts
+
+  - **Website:** [incitefulmed.com](https://incitefulmed.com)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

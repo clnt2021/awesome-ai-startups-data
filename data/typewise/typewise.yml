@@ -1,0 +1,34 @@
+name: Typewise
+description: Typewise is an AI customer experience platform where agents resolve support requests end to end, in any language and across every channel.
+source_url: https://typewise.app
+category: AI Customer Support & CX
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Zurich
+  country: Switzerland
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It adds ticket management for what needs a human, an AI operator named Nova for setup and many integrations. A Swiss company.
+
+  ## Highlights
+
+  - AI support agents
+  - Ticket management
+  - Nova AI operator
+  - Connectors
+
+  ## Company facts
+
+  - **Website:** [typewise.app](https://typewise.app)
+  - **Sector:** AI Customer Support & CX
+  - **Headquarters:** Zurich, Switzerland
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: AgentX
+description: AgentX is an enterprise platform for orchestrating, evaluating, tracing and observing AI agents, from building multi-agent systems to running them in production.
+source_url: https://www.agentx.so
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It also organizes agents into collaborative hierarchical teams. Demos are available.
+
+  ## Highlights
+
+  - Multi-agent orchestration
+  - Evals
+  - Tracing
+
+  ## Company facts
+
+  - **Website:** [agentx.so](https://www.agentx.so)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

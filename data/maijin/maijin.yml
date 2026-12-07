@@ -1,0 +1,33 @@
+name: Maijin
+description: Maijin provides generative AI training, audits and deployment help for small and mid-sized companies and institutions.
+source_url: https://www.maijin.ch
+category: AI for Education
+tags:
+  - B2B
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Geneva
+  country: Switzerland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Offers include workshops, a lab, case studies and a newsletter.
+
+  ## Highlights
+
+  - AI training workshops
+  - AI audit
+  - Deployment support
+
+  ## Company facts
+
+  - **Website:** [maijin.ch](https://www.maijin.ch)
+  - **Sector:** AI for Education
+  - **Headquarters:** Geneva, Switzerland
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

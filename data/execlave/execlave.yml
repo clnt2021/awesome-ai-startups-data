@@ -1,0 +1,25 @@
+name: Execlave
+description: "Execlave governs AI agents: it checks each action against company policy before it runs and keeps signed audit evidence."
+source_url: https://www.execlave.com
+category: AI Security, Safety & Governance
+tags:
+  - Self-Hosted
+  - Free Plan
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It sits between autonomous agents and real systems to enforce rules before every action. It runs in the cloud or self-hosted, with a free tier.
+
+  ## Highlights
+
+  - Pre-action policy checks
+  - Signed audit evidence
+  - Runtime enforcement
+
+  ## Company facts
+
+  - **Website:** [execlave.com](https://www.execlave.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

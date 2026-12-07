@@ -1,0 +1,24 @@
+name: AgentKey
+description: AgentKey connects AI agents to live web search, social platforms and market data with one MCP install.
+source_url: https://agentkey.app
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It works with Claude Code, Cursor and Windsurf under a single subscription.
+
+  ## Highlights
+
+  - Live web search
+  - Social data
+  - Market data
+  - MCP install
+
+  ## Company facts
+
+  - **Website:** [agentkey.app](https://agentkey.app)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

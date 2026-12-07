@@ -1,0 +1,23 @@
+name: CallShift
+description: CallShift is a platform for building and deploying AI voice agents that handle inbound calls and run outbound campaigns.
+source_url: https://www.callshift.ai
+category: AI Voice & Speech
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Agents run on speech-to-speech models or on speech-to-text, LLM and text-to-speech pipelines, chosen per call flow.
+
+  ## Highlights
+
+  - Speech-to-speech agents
+  - Outbound campaigns
+  - Call flow control
+
+  ## Company facts
+
+  - **Website:** [callshift.ai](https://www.callshift.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

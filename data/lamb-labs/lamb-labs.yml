@@ -1,0 +1,22 @@
+name: Lamb Labs
+description: Lamb Labs builds Model Processing Units, inference chips that hardcode an entire model with its weights into silicon.
+source_url: https://lamb-labs.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+featured: false
+markdown: |
+  ## Overview
+
+  The approach targets the GPU memory bandwidth limit and aims for very high token throughput.
+
+  ## Highlights
+
+  - Model-in-silicon chips
+  - Inference acceleration
+
+  ## Company facts
+
+  - **Website:** [lamb-labs.com](https://lamb-labs.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

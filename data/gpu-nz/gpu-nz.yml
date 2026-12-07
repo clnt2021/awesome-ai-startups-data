@@ -1,0 +1,26 @@
+name: gpu.nz
+description: gpu.nz rents GPU servers by the minute for AI and model training, with ready templates for ComfyUI and Ollama.
+source_url: https://gpu.nz
+category: AI Infrastructure & Compute
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Cards range from RTX 4090 and 5090 to A100 and H100, with a catalog and regions. It also offers a free open-source desktop coding agent that rents a GPU and runs an open model.
+
+  ## Highlights
+
+  - Per-minute GPU rental
+  - ComfyUI and Ollama templates
+  - GPU catalog
+
+  ## Company facts
+
+  - **Website:** [gpu.nz](https://gpu.nz)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

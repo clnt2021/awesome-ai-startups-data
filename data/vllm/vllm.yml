@@ -1,0 +1,27 @@
+name: vLLM
+description: vLLM is an open-source engine for running and serving large language models, tuned for high throughput and low memory use.
+source_url: https://vllm.ai
+category: AI Infrastructure & Compute
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers use it to deploy models faster and cheaper. It has documentation, a blog, events and community office hours.
+
+  ## Highlights
+
+  - LLM serving
+  - High throughput
+  - Memory efficiency
+
+  ## Company facts
+
+  - **Website:** [vllm.ai](https://vllm.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

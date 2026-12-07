@@ -1,0 +1,26 @@
+name: KV Cache Store
+description: KV Cache Store is a hosted registry for precomputed KV-cache artifacts with an open source Rust CLI.
+source_url: https://kvcachestore.com
+category: AI Infrastructure & Compute
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams precompute, check, quantize and share attention states for retrieval and long-context prompts, cutting prefill cost and latency.
+
+  ## Highlights
+
+  - KV-cache registry
+  - Rust CLI
+  - Attention state sharing
+
+  ## Company facts
+
+  - **Website:** [kvcachestore.com](https://kvcachestore.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

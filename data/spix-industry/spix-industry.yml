@@ -1,0 +1,25 @@
+name: SPIX Industry
+description: SPIX Industry makes operational voice AI assistants for industrial field work, usable hands-free in real time and in air-gapped setups.
+source_url: https://www.spix-industry.com
+category: AI Voice & Speech
+tags:
+  - API
+  - Enterprise
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  Products include Spix.SKILLS API, SpixForCheck and SpixForExcel.
+
+  ## Highlights
+
+  - Industrial voice assistant
+  - Air-gapped deployment
+  - Spix.SKILLS API
+
+  ## Company facts
+
+  - **Website:** [spix-industry.com](https://www.spix-industry.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

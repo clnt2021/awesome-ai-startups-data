@@ -1,0 +1,25 @@
+name: OTF
+description: OTF sells ready-built full-stack kits for web and mobile on Next.js and Expo, prepared for AI coding tools such as Claude Code, Cursor and Lovable.
+source_url: https://otf-kit.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Each kit includes tested prompt libraries and AI configurations so developers build on code they own. The SDK is MIT licensed and the kits are commercial.
+
+  ## Highlights
+
+  - Next.js and Expo kits
+  - Prompt libraries
+  - AI tool configs
+
+  ## Company facts
+
+  - **Website:** [otf-kit.dev](https://otf-kit.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

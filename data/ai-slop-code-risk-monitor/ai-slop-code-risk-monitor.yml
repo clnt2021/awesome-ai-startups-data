@@ -1,0 +1,22 @@
+name: AI Slop Code Risk Monitor
+description: AI Slop Code Risk Monitor reviews GitHub repositories for signs of poor-quality or AI-written code, to support maintenance and governance.
+source_url: https://slopcodemonitor.ai
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  It offers a leaderboard, trends, benchmarks and research categories. Findings are heuristic and need human verification.
+
+  ## Highlights
+
+  - Code risk detection
+  - Repository leaderboard
+  - Benchmarks
+
+  ## Company facts
+
+  - **Website:** [slopcodemonitor.ai](https://slopcodemonitor.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

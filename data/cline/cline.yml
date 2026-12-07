@@ -1,0 +1,27 @@
+name: Cline
+description: Cline is a coding agent that is open source, with separate Plan and Act modes, MCP support and a terminal-first workflow.
+source_url: https://cline.bot
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Enterprise
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs in the editor and from the command line, works with the developer's choice of model, and has a desktop app, an SDK and an MCP marketplace. An enterprise plan is available.
+
+  ## Highlights
+
+  - Plan and Act modes
+  - MCP integration
+  - CLI and SDK
+
+  ## Company facts
+
+  - **Website:** [cline.bot](https://cline.bot)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: MyHandler
+description: MyHandler is a private AI assistant that handles a user's email, meetings and calls, acting as a gatekeeper.
+source_url: https://myhandler.ai
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is local-first and encrypted so the user stays in control. Its GhostWriter feature writes in the user's own voice.
+
+  ## Highlights
+
+  - Email handling
+  - Meeting handling
+  - Call handling
+  - GhostWriter
+
+  ## Company facts
+
+  - **Website:** [myhandler.ai](https://myhandler.ai)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

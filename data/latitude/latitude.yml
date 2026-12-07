@@ -1,0 +1,26 @@
+name: Latitude
+description: Latitude is an open source platform for observing and measuring the quality of AI agents, watching what they do in production.
+source_url: https://latitude.so
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams get tracing and evaluation, with docs, a community, an AI evaluation playbook and an AI product management course.
+
+  ## Highlights
+
+  - Agent observability
+  - Evaluations
+  - Monitoring
+
+  ## Company facts
+
+  - **Website:** [latitude.so](https://latitude.so)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: Imbue
+description: Imbue builds AI software meant to help people think, make and build, with tools that stay loyal to the user.
+source_url: https://imbue.com
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Self-Hosted
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Products include Studio, Bouncer for filtering a social feed and Cloud in a Bottle for self-hosting personal and open source software.
+
+  ## Highlights
+
+  - Studio
+  - Bouncer
+  - Cloud in a Bottle
+
+  ## Company facts
+
+  - **Website:** [imbue.com](https://imbue.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

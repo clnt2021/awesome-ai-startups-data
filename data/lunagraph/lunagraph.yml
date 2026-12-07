@@ -1,0 +1,23 @@
+name: Lunagraph
+description: Lunagraph is a design canvas whose elements are actual HTML, CSS and React code, powered by Claude Code.
+source_url: https://lunagraph.com
+category: AI Design & 3D
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Designers, developers and agents work on the same code, so there is no handoff between design and implementation. It is a desktop app with docs and a changelog.
+
+  ## Highlights
+
+  - Code-based design canvas
+  - React output
+  - Agent collaboration
+
+  ## Company facts
+
+  - **Website:** [lunagraph.com](https://lunagraph.com)
+  - **Sector:** AI Design & 3D
+updated_at: 2026-12-07 17:45

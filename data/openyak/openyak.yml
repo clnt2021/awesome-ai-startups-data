@@ -1,0 +1,28 @@
+name: OpenYak
+description: OpenYak is a desktop agent powered by AI, released as open source, that runs locally, takes a folder and calls tools to return files, reports and tables.
+source_url: https://open-yak.com
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works with the user's own keys or more than 100 models through OpenRouter, supports MCP and runs offline with Ollama. A team version, yakTeam, is available.
+
+  ## Highlights
+
+  - Local-first agent
+  - Tool calling
+  - MCP support
+  - Offline models
+
+  ## Company facts
+
+  - **Website:** [open-yak.com](https://open-yak.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,28 @@
+name: Atomic
+description: Atomic is a self-hosted, local-first notes app that links freeform notes into a semantic knowledge graph.
+source_url: https://atomicapp.ai
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Features include self-organizing notes, semantic search, wiki-style synthesis and chat with an agent. It has a cloud option, an API and open-source code.
+
+  ## Highlights
+
+  - Knowledge graph
+  - Semantic search
+  - Wiki synthesis
+  - Agentic chat
+
+  ## Company facts
+
+  - **Website:** [atomicapp.ai](https://atomicapp.ai)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

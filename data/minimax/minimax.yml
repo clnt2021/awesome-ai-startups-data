@@ -1,0 +1,35 @@
+name: MiniMax
+description: MiniMax builds foundation models that handle text, speech, video and music, and AI products such as Hailuo.
+source_url: https://www.minimax.io
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Open Source
+  - Consumer
+  - Asia
+  - China
+featured: false
+location:
+  city: Shanghai
+  country: China
+collections:
+  - open-source-ai-companies
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Models include the MiniMax M series for language and H series for multimodal work, available through an API and coding plans.
+
+  ## Highlights
+
+  - MiniMax LLMs
+  - Hailuo video
+  - MiniMax Speech
+  - API
+
+  ## Company facts
+
+  - **Website:** [minimax.io](https://www.minimax.io)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Shanghai, China
+updated_at: 2026-12-07 17:45

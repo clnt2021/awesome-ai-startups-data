@@ -1,0 +1,26 @@
+name: Edgee
+description: Edgee is a gateway for coding agents that compresses prompts and routes requests across models to cut token costs for engineering teams.
+source_url: https://www.edgee.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers keep their usual tools while platform teams choose models, set rules and budgets, and watch usage. It includes team observability and an on-premise option.
+
+  ## Highlights
+
+  - Smart model routing
+  - Token compression
+  - Budgets
+  - Team observability
+
+  ## Company facts
+
+  - **Website:** [edgee.ai](https://www.edgee.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

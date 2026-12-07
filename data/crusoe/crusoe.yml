@@ -1,0 +1,32 @@
+name: Crusoe
+description: Crusoe provides AI infrastructure and cloud compute with an energy-first approach, including serverless inference for hosted models.
+source_url: https://www.crusoe.ai
+category: AI Infrastructure & Compute
+tags:
+  - Enterprise
+  - B2B
+  - API
+  - North America
+  - United States
+featured: false
+location:
+  city: Denver
+  country: United States
+markdown: |
+  ## Overview
+
+  Customers deploy AI workloads on Crusoe Cloud with round-the-clock support. Serverless inference gives access to models from other labs.
+
+  ## Highlights
+
+  - AI cloud compute
+  - Serverless inference
+  - Energy-first data centers
+
+  ## Company facts
+
+  - **Website:** [crusoe.ai](https://www.crusoe.ai)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Denver, United States
+  - **Founded:** 2018
+updated_at: 2026-12-07 17:45

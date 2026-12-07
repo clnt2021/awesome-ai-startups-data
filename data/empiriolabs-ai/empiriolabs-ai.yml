@@ -1,0 +1,31 @@
+name: EmpirioLabs AI
+description: EmpirioLabs AI hosts AI models across open, proprietary and custom setups and provides endpoints for putting them in front of users.
+source_url: https://empiriolabs.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It offers hosted open models and tuned endpoints for proprietary ones. The company has also released its first own model, Aplomb 1.
+
+  ## Highlights
+
+  - Hosted open models
+  - Proprietary model endpoints
+  - Turnkey deployment
+
+  ## Company facts
+
+  - **Website:** [empiriolabs.ai](https://empiriolabs.ai)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** United States
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

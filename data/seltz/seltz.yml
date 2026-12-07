@@ -1,0 +1,25 @@
+name: Seltz
+description: Seltz is a web search API aimed at AI agents with separate endpoints for searching, answering, running agents, monitoring and fetching that return current web data.
+source_url: https://seltz.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It runs in Seltz's cloud or the customer's own.
+
+  ## Highlights
+
+  - Search API
+  - Answer endpoint
+  - Monitoring
+  - Fetch endpoint
+
+  ## Company facts
+
+  - **Website:** [seltz.ai](https://seltz.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

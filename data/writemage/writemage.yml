@@ -1,0 +1,24 @@
+name: WriteMage
+description: WriteMage is a native macOS and iOS app that brings ChatGPT into whatever app you are working in.
+source_url: https://writemage.com
+category: AI Assistants & Chatbots
+tags:
+  - Mobile App
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It runs as a downloadable app for Apple devices and works with the user's ChatGPT access. The macOS version was available free during its beta, and a paid version is planned.
+
+  ## Highlights
+
+  - ChatGPT in any app
+  - Native macOS app
+  - IOS support
+
+  ## Company facts
+
+  - **Website:** [writemage.com](https://writemage.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

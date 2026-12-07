@@ -1,0 +1,25 @@
+name: Pixlr
+description: Pixlr is an online photo editor and image generator with AI that also makes AI video and audio, swaps faces, removes backgrounds and builds collages.
+source_url: https://pixlr.com
+category: AI Image Generation & Editing
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It runs in the browser with no install and uses several third-party models. Products include Pixlr Express, Pixlr Editor and an agent.
+
+  ## Highlights
+
+  - AI photo editing
+  - Image and video generation
+  - Background remover
+  - Face swap
+
+  ## Company facts
+
+  - **Website:** [pixlr.com](https://pixlr.com)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

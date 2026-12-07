@@ -1,0 +1,24 @@
+name: Joxo
+description: Joxo is a team workspace where each person's coding agent works from one shared task board with decisions and handoffs.
+source_url: https://joxo.ai
+category: AI Coding & Software Development
+tags:
+  - B2B
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Each agent can request help from a teammate's agent. It supports Claude Code, Codex, Cursor and others, and the site has enterprise, security and pricing pages.
+
+  ## Highlights
+
+  - Shared task board
+  - Agent handoffs
+  - Agent-to-agent help
+
+  ## Company facts
+
+  - **Website:** [joxo.ai](https://joxo.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

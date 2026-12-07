@@ -1,0 +1,23 @@
+name: FlyCode
+description: "FlyCode recovers failed subscription payments for SaaS and online stores with AI: it reads the decline reason, picks retry times and falls back to another payment method."
+source_url: https://www.flycode.com
+category: AI for Finance & Insurance
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It aims to reduce churn from failed payments and works with Stripe.
+
+  ## Highlights
+
+  - Decline code analysis
+  - Smart retries
+  - Backup payment methods
+
+  ## Company facts
+
+  - **Website:** [flycode.com](https://www.flycode.com)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: TypingMind
+description: TypingMind is an advanced chat interface for AI models, used with the user's own API keys for ChatGPT, Gemini, Claude and others.
+source_url: https://www.typingmind.com
+category: AI Assistants & Chatbots
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users pay only for what they use through their keys, and the client is private and local. A lifetime license is offered.
+
+  ## Highlights
+
+  - Multi-model chat UI
+  - Bring your own API keys
+  - Local storage
+
+  ## Company facts
+
+  - **Website:** [typingmind.com](https://www.typingmind.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,31 @@
+name: 1X
+description: 1X is an AI and robotics company building NEO, a humanoid robot for the home that handles chores and gives personalized help.
+source_url: https://www.1x.tech
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+  - Consumer
+  - Europe
+  - Norway
+featured: false
+location:
+  country: Norway
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  NEO is a consumer humanoid robot that people can pre-order with a deposit. The company also publishes material about its AI training setup and robot fleet.
+
+  ## Highlights
+
+  - Humanoid home robot
+  - Household chores
+  - Personalized assistance
+
+  ## Company facts
+
+  - **Website:** [1x.tech](https://www.1x.tech)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** Norway
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: MiroMiro
+description: MiroMiro is a Chrome extension and API that copies elements from any website and converts them to Tailwind, React or Vue markup for front-end developers and designers.
+source_url: https://miromiro.app
+category: AI Coding & Software Development
+tags:
+  - Browser Extension
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Users can grab sections, colors, fonts, spacing, images, videos and SVG icons from a live page instead of rebuilding designs from screenshots. Assets can be saved in formats such as PNG, JPG or WebP.
+
+  ## Highlights
+
+  - Website to code
+  - Design system extraction
+  - Image and SVG download
+
+  ## Company facts
+
+  - **Website:** [miromiro.app](https://miromiro.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

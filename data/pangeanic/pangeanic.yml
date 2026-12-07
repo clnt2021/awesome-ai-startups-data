@@ -1,0 +1,33 @@
+name: Pangeanic
+description: Pangeanic sells training data, alignment services, language technology for many languages and sovereign AI systems to enterprises, labs and governments.
+source_url: https://pangeanic.com
+category: AI Developer Platforms & APIs
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Spain
+featured: false
+location:
+  city: Valencia
+  country: Spain
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Its datasets include parallel text for machine translation, speech, images, video and multimodal data. The company specializes in multilingual AI.
+
+  ## Highlights
+
+  - AI training datasets
+  - Model alignment
+  - Multilingual language technology
+
+  ## Company facts
+
+  - **Website:** [pangeanic.com](https://pangeanic.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Valencia, Spain
+  - **Founded:** 2000
+updated_at: 2026-12-07 17:45

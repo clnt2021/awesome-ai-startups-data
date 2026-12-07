@@ -1,0 +1,23 @@
+name: MySpec
+description: MySpec is an AI architect that questions developers and generates a four-file spec bundle before any code is written, to reduce errors from coding agents.
+source_url: https://myspec.dev
+category: AI Coding & Software Development
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  The bundle holds a constitution, requirements, solution and tasks. It works with Cursor, Claude Code and Devin, and connects through an MCP server. A beta is open.
+
+  ## Highlights
+
+  - Spec generation
+  - 4-file spec bundle
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [myspec.dev](https://myspec.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

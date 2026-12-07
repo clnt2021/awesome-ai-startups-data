@@ -1,0 +1,33 @@
+name: Valarian
+description: Valarian is a British company offering sovereign AI that governments and enterprises can run without depending on an outside inference endpoint.
+source_url: https://www.valarian.com
+category: AI Infrastructure & Compute
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: London
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It serves government and enterprise customers who want control over jurisdiction and trust. Tasks such as summarising board papers run inside the organisation.
+
+  ## Highlights
+
+  - Sovereign AI
+  - Private inference
+  - Government and enterprise solutions
+
+  ## Company facts
+
+  - **Website:** [valarian.com](https://www.valarian.com)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** London, United Kingdom
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

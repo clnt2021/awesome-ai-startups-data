@@ -1,0 +1,23 @@
+name: Literal Labs
+description: Literal Labs trains explainable logic-based AI models built on Tsetlin machines that run on edge devices without a GPU.
+source_url: https://literal-labs.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its ModelMill product targets microcontrollers and other small chips. The company writes its own algorithms and publishes benchmarks and demos.
+
+  ## Highlights
+
+  - Logic-based models
+  - Edge deployment
+  - Explainable AI
+
+  ## Company facts
+
+  - **Website:** [literal-labs.ai](https://literal-labs.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

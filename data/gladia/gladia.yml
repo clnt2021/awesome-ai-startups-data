@@ -1,0 +1,27 @@
+name: Gladia
+description: Gladia is audio AI infrastructure with a single API for transcription, translation, speaker separation and content extraction.
+source_url: https://www.gladia.io
+category: AI Voice & Speech
+tags:
+  - API
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers use it to turn conversations into structured data inside voice products and meeting assistants.
+
+  ## Highlights
+
+  - Transcription API
+  - Translation
+  - Speaker diarization
+
+  ## Company facts
+
+  - **Website:** [gladia.io](https://www.gladia.io)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

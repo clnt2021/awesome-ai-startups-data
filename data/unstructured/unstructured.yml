@@ -1,0 +1,26 @@
+name: Unstructured
+description: Unstructured converts PDFs, scans, spreadsheets and more than 50 other formats into clean data that RAG systems and AI agents can use.
+source_url: https://unstructured.io
+category: AI Data & Analytics
+tags:
+  - API
+  - Free Plan
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Its conversion product runs through an API or MCP, and a pipelines product handles ETL. A free start is offered, and an enterprise search layer called Foundation is also listed.
+
+  ## Highlights
+
+  - Document parsing
+  - Chunking
+  - ETL pipelines
+  - Conversion API
+
+  ## Company facts
+
+  - **Website:** [unstructured.io](https://unstructured.io)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

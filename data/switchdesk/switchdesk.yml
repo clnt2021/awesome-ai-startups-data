@@ -1,0 +1,26 @@
+name: Switchdesk
+description: Switchdesk is a free desktop editor, open source, that runs several coding agents side by side through their own command-line tools.
+source_url: https://switchdesk.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Eight agents are supported: DeepSeek, Qwen, Gemini, Kimi, Cursor, GitHub Copilot, Codex and Claude Code, each through its own CLI. Users sign in with their existing plans and keys. It carries an MIT license.
+
+  ## Highlights
+
+  - Multi-agent code editor
+  - Runs agents via their own CLIs
+  - Bring your own plans and keys
+
+  ## Company facts
+
+  - **Website:** [switchdesk.dev](https://switchdesk.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

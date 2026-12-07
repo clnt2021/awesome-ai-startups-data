@@ -1,0 +1,26 @@
+name: Loudly
+description: Loudly is an AI music generator that creates songs with vocals or instrumentals, then lets users remix, master and release them.
+source_url: https://www.loudly.com
+category: AI Music
+tags:
+  - API
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It includes text-to-music, a remixer, an agent generator, an API and MCP access, and offers a free start.
+
+  ## Highlights
+
+  - Text to music
+  - Remixer
+  - Mastering
+  - API
+
+  ## Company facts
+
+  - **Website:** [loudly.com](https://www.loudly.com)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Anaconda
+description: Anaconda is a platform for building, securing and running AI on open-source Python and data science tooling, from first experiment to production.
+source_url: https://www.anaconda.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It offers AI workspaces with agents, packages and model choice, plus security and guardrail testing. Its Python and R distribution is widely used for scientific computing.
+
+  ## Highlights
+
+  - AI workspaces
+  - Package management
+  - AI security and guardrails
+
+  ## Company facts
+
+  - **Website:** [anaconda.com](https://www.anaconda.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

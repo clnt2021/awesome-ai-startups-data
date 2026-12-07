@@ -1,0 +1,26 @@
+name: MangaTranslate
+description: MangaTranslate is a manga reader and translator using OCR and smart typesetting, with batch translation for individuals and an editor and API for studios.
+source_url: https://www.mangatranslate.com
+category: AI Writing & Content
+tags:
+  - API
+  - Consumer
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It supports many languages and has documentation, a showcase and a community on Discord.
+
+  ## Highlights
+
+  - OCR text recognition
+  - Smart typesetting
+  - Batch translation
+  - API
+
+  ## Company facts
+
+  - **Website:** [mangatranslate.com](https://www.mangatranslate.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

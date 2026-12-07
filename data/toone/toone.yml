@@ -1,0 +1,23 @@
+name: Toone
+description: Toone turns repeated work into routines on a Mac, where scripts run the fixed steps and AI agents handle only the steps needing judgment.
+source_url: https://www.trytoone.com
+category: AI Agents & Automation
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users describe a routine in plain words and watch each run, using their own Claude Code or Codex.
+
+  ## Highlights
+
+  - Routine builder
+  - Scripts plus agents
+  - Run monitoring
+
+  ## Company facts
+
+  - **Website:** [trytoone.com](https://www.trytoone.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

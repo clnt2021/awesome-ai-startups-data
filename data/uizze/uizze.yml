@@ -1,0 +1,25 @@
+name: UIZZE
+description: UIZZE supplies Claude Code, Codex and Cursor with references from real apps plus fonts and icons, so the interfaces they build look designed rather than generic.
+source_url: https://uizze.com
+category: AI Design & 3D
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It has a searchable library of UI references and a free MIT-licensed skill that gives coding agents a design contract and finish gate.
+
+  ## Highlights
+
+  - UI reference search
+  - Design skill for agents
+  - Fonts and icons
+
+  ## Company facts
+
+  - **Website:** [uizze.com](https://uizze.com)
+  - **Sector:** AI Design & 3D
+updated_at: 2026-12-07 17:45

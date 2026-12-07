@@ -1,0 +1,32 @@
+name: Softr
+description: Softr is a no-code platform where users describe a business app or internal tool and AI builds it with permissions, databases and workflows included.
+source_url: https://www.softr.io
+category: No-Code & AI App Builders
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Berlin
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It has built-in databases, workflows and forms, and an MCP option for building internal tools with an AI agent.
+
+  ## Highlights
+
+  - AI app builder
+  - Databases
+  - Workflows
+  - MCP
+
+  ## Company facts
+
+  - **Website:** [softr.io](https://www.softr.io)
+  - **Sector:** No-Code & AI App Builders
+  - **Headquarters:** Berlin, Germany
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,21 @@
+name: Airuncode
+description: Airuncode is a local-first runtime for coding agents, made for serious software development work.
+source_url: https://airuncode.com
+category: AI Coding & Software Development
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It is a developer tool that runs coding agents locally, on the user's own machine.
+
+  ## Highlights
+
+  - Local-first agent runtime
+
+  ## Company facts
+
+  - **Website:** [airuncode.com](https://airuncode.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

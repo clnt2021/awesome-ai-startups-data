@@ -1,0 +1,24 @@
+name: Logic
+description: Logic is a spec-driven agent platform that turns written specs into production APIs, handling prompts, model orchestration and testing.
+source_url: https://logic.inc
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams skip building the infrastructure around an AI agent. It provides docs, a guide to building agents and a trust center.
+
+  ## Highlights
+
+  - Specs to APIs
+  - Model orchestration
+  - Automated testing
+
+  ## Company facts
+
+  - **Website:** [logic.inc](https://logic.inc)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

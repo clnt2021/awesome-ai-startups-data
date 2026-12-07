@@ -1,0 +1,24 @@
+name: Prediction Guard
+description: Prediction Guard is a self-hosted AI control plane that enforces runtime controls and governance on every AI agent action inside a customer's boundary.
+source_url: https://www.predictionguard.com
+category: AI Security, Safety & Governance
+tags:
+  - Self-Hosted
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Its controls are aligned with NIST and OWASP guidance. It started as a way to run private, compliant large language models.
+
+  ## Highlights
+
+  - Agent runtime controls
+  - Governance
+  - Private LLMs
+
+  ## Company facts
+
+  - **Website:** [predictionguard.com](https://www.predictionguard.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

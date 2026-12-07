@@ -1,0 +1,27 @@
+name: alphaXiv
+description: alphaXiv lets researchers read, discuss and comment on arXiv papers, with AI answers grounded in papers and authors.
+source_url: https://www.alphaxiv.org
+category: AI Search & Research
+tags:
+  - Browser Extension
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users can comment line by line, follow authors and browse trending research. It also offers an MCP server, an autoresearch feature and a browser extension.
+
+  ## Highlights
+
+  - Paper discussion
+  - AI answers
+  - MCP server
+  - Browser extension
+
+  ## Company facts
+
+  - **Website:** [alphaxiv.org](https://www.alphaxiv.org)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

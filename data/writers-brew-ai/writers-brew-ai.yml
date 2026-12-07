@@ -1,0 +1,24 @@
+name: Writers brew AI
+description: Writers brew AI is a Mac app that runs AI prompts on selected text in any browser or app, to rewrite, explain, summarize, translate or reply.
+source_url: https://writersbrew.app
+category: AI Writing & Content
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is triggered by shortcuts or from the menu bar. The app also bundles text snippets, OCR for images and a set of text utilities that do not use AI.
+
+  ## Highlights
+
+  - AI prompts on selected text
+  - Text snippets
+  - OCR for images
+  - Menu bar access
+
+  ## Company facts
+
+  - **Website:** [writersbrew.app](https://writersbrew.app)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

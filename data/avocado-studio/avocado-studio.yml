@@ -1,0 +1,26 @@
+name: Avocado Studio
+description: "Avocado Studio is an open-source AI editor for existing Next.js and Astro sites: describe a change and an agent updates text, images and SEO metadata."
+source_url: https://www.avocadostudio.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works inside the site's own components and headless CMS rather than replacing them. It can be self-hosted and lets teams bring their own AI models.
+
+  ## Highlights
+
+  - AI site editing
+  - SEO metadata updates
+  - Headless CMS support
+
+  ## Company facts
+
+  - **Website:** [avocadostudio.dev](https://www.avocadostudio.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

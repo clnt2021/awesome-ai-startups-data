@@ -1,0 +1,24 @@
+name: Koreshield
+description: Koreshield is runtime security for AI support agents, inspecting customer input, retrieved documents and proposed actions before they are trusted.
+source_url: https://koreshield.ai
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It guards support workflows against untrusted instructions arriving through messages or retrieved context. It offers a demo, integrations and published research.
+
+  ## Highlights
+
+  - Input inspection
+  - Action checks
+  - Support workflow protection
+
+  ## Company facts
+
+  - **Website:** [koreshield.ai](https://koreshield.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

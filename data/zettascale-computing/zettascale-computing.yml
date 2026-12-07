@@ -1,0 +1,24 @@
+name: Zettascale Computing
+description: Zettascale Computing designs reconfigurable AI chips, called XPUs, to run training and inference for large models with much less energy.
+source_url: https://zscc.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its first product, XPU Grasshopper, is open for pre-orders, and a second, Monolith, is announced.
+
+  ## Highlights
+
+  - XPU Grasshopper
+  - Reconfigurable chips
+  - AI training and inference
+
+  ## Company facts
+
+  - **Website:** [zscc.ai](https://zscc.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

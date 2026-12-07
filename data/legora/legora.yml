@@ -1,0 +1,33 @@
+name: Legora
+description: Legora is a collaborative AI for lawyers that helps them research, review and draft faster.
+source_url: https://legora.com
+category: AI for Legal
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Sweden
+featured: false
+location:
+  country: Sweden
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Law firms and legal teams can book a demo to see it working.
+
+  ## Highlights
+
+  - Legal research
+  - Contract review
+  - Drafting
+
+  ## Company facts
+
+  - **Website:** [legora.com](https://legora.com)
+  - **Sector:** AI for Legal
+  - **Headquarters:** Sweden
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

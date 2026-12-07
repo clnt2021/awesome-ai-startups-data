@@ -1,0 +1,23 @@
+name: Braintrust
+description: Braintrust is an evaluation and observability platform whose agent finds problems in AI traces and logs and converts them into evals.
+source_url: https://www.braintrust.dev
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams trace their AI apps, test what ships and find what to improve. Workshops and docs support adoption.
+
+  ## Highlights
+
+  - Tracing
+  - Evals
+  - Observability agent
+
+  ## Company facts
+
+  - **Website:** [braintrust.dev](https://www.braintrust.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

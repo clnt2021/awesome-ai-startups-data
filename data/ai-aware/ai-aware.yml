@@ -1,0 +1,35 @@
+name: AI Aware
+description: AI Aware detects AI-written text, deepfake video, AI-made images and cloned audio.
+source_url: https://aiaware.io
+category: AI Security, Safety & Governance
+tags:
+  - API
+  - Free Plan
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: London
+  country: United Kingdom
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It offers separate detectors, a detection API and an AI gateway called RouteAware. A few free checks work without signup.
+
+  ## Highlights
+
+  - Text detector
+  - Deepfake detector
+  - Audio detector
+  - Detection API
+
+  ## Company facts
+
+  - **Website:** [aiaware.io](https://aiaware.io)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** London, United Kingdom
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

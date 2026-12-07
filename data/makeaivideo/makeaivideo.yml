@@ -1,0 +1,25 @@
+name: MakeAIVideo
+description: MakeAIVideo is a video generation tool that ChatGPT, Claude and other AI agents can use to write, voice, build and post finished videos.
+source_url: https://makeaivideo.ai
+category: AI Video
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  From a prompt, script or photo it produces scenes, captions, music and voiceover in 24 languages. It comes as a REST API, hosted MCP server, CLI and app, with paid plans and a free trial.
+
+  ## Highlights
+
+  - REST API
+  - MCP server
+  - 24-language voiceover
+  - Social posting
+
+  ## Company facts
+
+  - **Website:** [makeaivideo.ai](https://makeaivideo.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

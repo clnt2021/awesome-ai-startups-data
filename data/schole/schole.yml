@@ -1,0 +1,34 @@
+name: Scholé
+description: Scholé is an AI learning system personalized to how each person learns, with a version for organizations and one for individual learners.
+source_url: https://schole.ai
+category: AI for Education
+tags:
+  - B2B
+  - Consumer
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Lausanne
+  country: Switzerland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It ties learning to the work people need to do. Plans start with a sign-up.
+
+  ## Highlights
+
+  - Personalized learning
+  - Organization learning
+  - Learner plans
+
+  ## Company facts
+
+  - **Website:** [schole.ai](https://schole.ai)
+  - **Sector:** AI for Education
+  - **Headquarters:** Lausanne, Switzerland
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

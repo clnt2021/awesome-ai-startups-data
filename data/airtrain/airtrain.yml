@@ -1,0 +1,23 @@
+name: Airtrain
+description: Airtrain is a no-code platform for running large batches of evaluation and tuning jobs on language models.
+source_url: https://www.airtrain.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams run evaluation and tuning workloads in bulk without writing code, to compare how language models perform on their own data.
+
+  ## Highlights
+
+  - LLM evaluation
+  - Batch compute
+  - Model tuning
+
+  ## Company facts
+
+  - **Website:** [airtrain.ai](https://www.airtrain.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

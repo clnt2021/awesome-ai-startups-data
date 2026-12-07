@@ -1,0 +1,58 @@
+- id: foundation-models
+  name: Foundation Models & AI Labs
+- id: ai-infrastructure
+  name: AI Infrastructure & Compute
+- id: ai-developer-platforms
+  name: AI Developer Platforms & APIs
+- id: ai-agents
+  name: AI Agents & Automation
+- id: ai-coding
+  name: AI Coding & Software Development
+- id: ai-assistants-chatbots
+  name: AI Assistants & Chatbots
+- id: ai-companions
+  name: AI Companions & Characters
+- id: ai-writing
+  name: AI Writing & Content
+- id: ai-image
+  name: AI Image Generation & Editing
+- id: ai-design
+  name: AI Design & 3D
+- id: ai-video
+  name: AI Video
+- id: ai-voice-speech
+  name: AI Voice & Speech
+- id: ai-music
+  name: AI Music
+- id: ai-search-research
+  name: AI Search & Research
+- id: ai-productivity
+  name: AI Productivity & Workplace
+- id: ai-sales
+  name: AI for Sales & Revenue
+- id: ai-customer-support
+  name: AI Customer Support & CX
+- id: ai-marketing
+  name: AI for Marketing & SEO
+- id: ai-data-analytics
+  name: AI Data & Analytics
+- id: ai-healthcare
+  name: AI for Healthcare & Life Sciences
+- id: ai-legal
+  name: AI for Legal
+- id: ai-finance
+  name: AI for Finance & Insurance
+- id: ai-education
+  name: AI for Education
+- id: ai-hr-recruiting
+  name: AI for HR & Recruiting
+- id: ai-robotics
+  name: AI Robotics & Autonomous Systems
+- id: ai-security
+  name: AI Security, Safety & Governance
+- id: ai-science-industry
+  name: AI for Science, Industry & Climate
+- id: ai-gaming-entertainment
+  name: AI Gaming & Entertainment
+- id: no-code-ai
+  name: No-Code & AI App Builders

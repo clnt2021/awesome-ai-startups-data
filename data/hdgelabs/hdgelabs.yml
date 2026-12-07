@@ -1,0 +1,31 @@
+name: HDGELabs
+description: HDGELabs builds AI software for smaller businesses, including HDGEbot, a chatbot for WhatsApp and the web, and HDGEcalls, which syncs call recordings and transcripts.
+source_url: https://hdgelabs.com
+category: AI Customer Support & CX
+tags:
+  - B2B
+  - Asia
+  - India
+featured: false
+location:
+  city: Mumbai
+  country: India
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  HDGEbot reads a business's own knowledge and replies to customers in plain language. Docs and pricing are on the site.
+
+  ## Highlights
+
+  - HDGEbot customer chatbot
+  - WhatsApp support
+  - HDGEcalls call transcripts
+
+  ## Company facts
+
+  - **Website:** [hdgelabs.com](https://hdgelabs.com)
+  - **Sector:** AI Customer Support & CX
+  - **Headquarters:** Mumbai, India
+updated_at: 2026-12-07 17:45

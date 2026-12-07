@@ -1,0 +1,23 @@
+name: Audiolizer
+description: Audiolizer converts research papers into audio narrations that researchers, students and lifelong learners can listen to anywhere.
+source_url: https://audiolizer.cloud
+category: AI Voice & Speech
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users add a PDF or an arXiv link, and the narration explains equations, tables and diagrams in everyday language. The audio can be sent to podcast apps.
+
+  ## Highlights
+
+  - Paper to audio
+  - Formula and figure explanations
+  - Podcast export
+
+  ## Company facts
+
+  - **Website:** [audiolizer.cloud](https://audiolizer.cloud)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

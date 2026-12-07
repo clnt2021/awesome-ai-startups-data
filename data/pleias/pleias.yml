@@ -1,0 +1,35 @@
+name: Pleias
+description: Pleias is a French-German AI lab building the data layer for AI, with products Common Corpus, Synth and Stratum.
+source_url: https://pleias.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - open-source-ai-companies
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It publishes models and datasets on Hugging Face and offers demos to businesses.
+
+  ## Highlights
+
+  - Common Corpus
+  - Synth
+  - Stratum
+
+  ## Company facts
+
+  - **Website:** [pleias.ai](https://pleias.ai)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Paris, France
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

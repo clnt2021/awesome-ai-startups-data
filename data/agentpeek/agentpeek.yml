@@ -1,0 +1,24 @@
+name: AgentPeek
+description: AgentPeek is a Mac app that monitors coding agents from the notch and menu bar.
+source_url: https://agentpeek.app
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users view sessions, reply to supported prompts, check remaining usage and handle local dev servers. It has a free trial and a one-time license.
+
+  ## Highlights
+
+  - Session monitoring
+  - Usage tracking
+  - Dev server management
+
+  ## Company facts
+
+  - **Website:** [agentpeek.app](https://agentpeek.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

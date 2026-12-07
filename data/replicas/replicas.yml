@@ -1,0 +1,23 @@
+name: Replicas
+description: Replicas is a cloud platform that runs coding agents such as Claude Code, Codex and Cursor in isolated VMs for engineering teams.
+source_url: https://replicas.dev
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Agents start from Slack, Linear or GitHub and run in the background.
+
+  ## Highlights
+
+  - Cloud coding agents
+  - Isolated VMs
+  - Slack and GitHub triggers
+
+  ## Company facts
+
+  - **Website:** [replicas.dev](https://replicas.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

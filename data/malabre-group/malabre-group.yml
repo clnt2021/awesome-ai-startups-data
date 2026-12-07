@@ -1,0 +1,30 @@
+name: Malabre Group
+description: Malabre Group is a French independent tech studio building AI software, including Theselis for sourced research and AtriaJuris for legal professionals.
+source_url: https://malabregroup.com
+category: AI Search & Research
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Boisseuil
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Theselis is available and AtriaJuris is coming soon. The studio also makes the LifeHavoc app.
+
+  ## Highlights
+
+  - Theselis sourced research
+  - AtriaJuris legal AI portal
+
+  ## Company facts
+
+  - **Website:** [malabregroup.com](https://malabregroup.com)
+  - **Sector:** AI Search & Research
+  - **Headquarters:** Boisseuil, France
+updated_at: 2026-12-07 17:45

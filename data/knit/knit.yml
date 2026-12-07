@@ -1,0 +1,23 @@
+name: Knit
+description: Knit is a prompt playground where teams store, edit, run and share prompts across models such as GPT-4o, Claude and Gemini.
+source_url: https://promptknit.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It includes function call simulation and is aimed at prompt designers collaborating in teams.
+
+  ## Highlights
+
+  - Prompt editor
+  - Multi-model playground
+  - Team sharing
+
+  ## Company facts
+
+  - **Website:** [promptknit.com](https://promptknit.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,33 @@
+name: Rasa
+description: Rasa is an agent platform that product teams use to build conversational AI agents facing customers, with generative AI.
+source_url: https://rasa.com
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - B2B
+  - Enterprise
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It began as an open-source chatbot framework and is now an agent platform focused on secure, scalable assistants.
+
+  ## Highlights
+
+  - Conversational AI platform
+  - Chatbot framework
+
+  ## Company facts
+
+  - **Website:** [rasa.com](https://rasa.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2016
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: HeyTensor
+description: HeyTensor is a free in-browser PyTorch shape calculator that works out tensor shapes through convolution, linear, recurrent and transformer layers without executing code.
+source_url: https://heytensor.com
+category: AI Developer Platforms & APIs
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Users can paste a shape error to get a fix. It lists more than twenty tools, plus guides and research pages.
+
+  ## Highlights
+
+  - Tensor shape calculator
+  - Error fixing
+  - Layer support
+
+  ## Company facts
+
+  - **Website:** [heytensor.com](https://heytensor.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

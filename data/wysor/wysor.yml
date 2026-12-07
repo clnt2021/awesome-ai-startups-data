@@ -1,0 +1,32 @@
+name: Wysor
+description: Wysor is a private AI workspace that connects to many AI providers, lets teams build agents and keeps control of their data.
+source_url: https://wysor.io
+category: AI Assistants & Chatbots
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It targets regulated professions such as authorities, hospitals and law firms. Agents can run recurring workflows and ask for approval on the steps that matter.
+
+  ## Highlights
+
+  - Multi-provider AI access
+  - Agent builder
+  - Recurring workflows
+  - Protected data access
+
+  ## Company facts
+
+  - **Website:** [wysor.io](https://wysor.io)
+  - **Sector:** AI Assistants & Chatbots
+  - **Headquarters:** Germany
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,30 @@
+name: Pixo
+description: Pixo is a chat-driven video maker whose AI agents research, write and edit, taking a story idea through storyboard and scene generation to a finished cut.
+source_url: https://pixo.video
+category: AI Video
+tags:
+  - Consumer
+  - Asia
+  - Singapore
+featured: false
+location:
+  country: Singapore
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  The user acts as director and the agents deliver. It is a web app available in several languages.
+
+  ## Highlights
+
+  - Storyboarding
+  - Scene generation
+  - Agent-assisted editing
+
+  ## Company facts
+
+  - **Website:** [pixo.video](https://pixo.video)
+  - **Sector:** AI Video
+  - **Headquarters:** Singapore
+updated_at: 2026-12-07 17:45

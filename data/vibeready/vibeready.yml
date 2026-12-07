@@ -1,0 +1,23 @@
+name: VibeReady
+description: VibeReady is a paid starter kit for SaaS built on Next.js, bundling an AI coding framework that coding tools follow, plus checks that gate quality and a full agentic app.
+source_url: https://vibeready.sh
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Sold as a template for founders shipping SaaS with AI agent features.
+
+  ## Highlights
+
+  - Next.js starter
+  - AI coding framework
+  - Quality gates
+
+  ## Company facts
+
+  - **Website:** [vibeready.sh](https://vibeready.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

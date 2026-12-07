@@ -1,0 +1,32 @@
+name: Achiral
+description: Achiral builds shared memory for groups of humans and agents working together, recording who can see what and which fact is current.
+source_url: https://achiral.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It offers a memory API, agents and apps, plus research papers and benchmarks.
+
+  ## Highlights
+
+  - Memory API
+  - Access control
+  - Fact provenance
+
+  ## Company facts
+
+  - **Website:** [achiral.ai](https://achiral.ai)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** United States
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

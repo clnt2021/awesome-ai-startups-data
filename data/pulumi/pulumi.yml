@@ -1,0 +1,26 @@
+name: Pulumi
+description: Pulumi is an infrastructure as code platform where engineers and AI agents define and manage cloud infrastructure in real programming languages.
+source_url: https://www.pulumi.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams write infrastructure in general-purpose languages and use AI assistance to manage cloud resources. Pulumi Agents and Pulumi Delivery extend this to agent-driven code going to production. The core is open source, with paid plans for enterprises.
+
+  ## Highlights
+
+  - Infrastructure as code
+  - AI-assisted cloud management
+  - Agents for delivery
+
+  ## Company facts
+
+  - **Website:** [pulumi.com](https://www.pulumi.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

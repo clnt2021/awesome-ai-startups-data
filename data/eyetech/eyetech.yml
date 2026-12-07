@@ -1,0 +1,32 @@
+name: EyeTech
+description: EyeTech is a Japanese image-processing company known for license plate recognition engines, and it also runs a dental AI business and contract development.
+source_url: https://www.eyetech.jp
+category: AI for Science, Industry & Climate
+tags:
+  - B2B
+  - Asia
+  - Japan
+featured: false
+location:
+  city: Bunkyō-ku
+  country: Japan
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Its technology supports social infrastructure such as roads, railways and utilities.
+
+  ## Highlights
+
+  - License plate recognition
+  - Dental AI
+  - Contract development
+
+  ## Company facts
+
+  - **Website:** [eyetech.jp](https://www.eyetech.jp)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Bunkyō-ku, Japan
+  - **Founded:** 2006
+updated_at: 2026-12-07 17:45

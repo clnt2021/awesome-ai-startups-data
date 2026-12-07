@@ -1,0 +1,25 @@
+name: agent-top
+description: agent-top is a terminal dashboard that shows every local coding agent session, along with token use, cost and MCP leak detection.
+source_url: https://agenttop.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports Claude Code, Codex, OpenCode and Gemini CLI in a view modeled on htop.
+
+  ## Highlights
+
+  - Session view
+  - Token and cost tracking
+  - MCP leak detection
+
+  ## Company facts
+
+  - **Website:** [agenttop.dev](https://agenttop.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Refs
+description: Refs is a library of launch videos and demos, each broken down shot by shot into blueprints covering timing, cuts, type, colour and sound.
+source_url: https://refs.video
+category: AI Video
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  An MCP connection lets Claude, Codex or Cursor use the blueprints. A Pro plan opens the full archive.
+
+  ## Highlights
+
+  - Shot-by-shot blueprints
+  - Video archive
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [refs.video](https://refs.video)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

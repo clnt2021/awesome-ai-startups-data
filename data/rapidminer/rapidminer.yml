@@ -1,0 +1,22 @@
+name: RapidMiner
+description: RapidMiner is a data science platform with a visual interface for building analytics and machine learning workflows.
+source_url: https://rapidminer.com
+category: AI Data & Analytics
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is used by analysts and data teams who want to build models without writing everything in code.
+
+  ## Highlights
+
+  - Visual workflow design
+  - Data science platform
+
+  ## Company facts
+
+  - **Website:** [rapidminer.com](https://rapidminer.com)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

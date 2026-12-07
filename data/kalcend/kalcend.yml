@@ -1,0 +1,27 @@
+name: Kalcend
+description: Kalcend builds and runs custom AI employees, agents and apps for a business from a plain-English description of the role.
+source_url: https://kalcend.ai
+category: AI Agents & Automation
+tags:
+  - Free Plan
+  - Enterprise
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Examples include WhatsApp and voice agents and hosted ERP and CRM, such as an analyst agent that answers in a team channel. It offers open source parts, enterprise plans and a free start.
+
+  ## Highlights
+
+  - AI teammates
+  - WhatsApp and voice agents
+  - Hosted ERP and CRM
+
+  ## Company facts
+
+  - **Website:** [kalcend.ai](https://kalcend.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

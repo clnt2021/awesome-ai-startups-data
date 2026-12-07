@@ -1,0 +1,24 @@
+name: host4.ai
+description: host4.ai is cloud hosting that comes with coding agents such as Claude Code and Codex already installed, so users describe an idea and it is built and deployed live.
+source_url: https://host4.ai
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It offers an SSH terminal and a subdomain. A free tier includes AI builder credits.
+
+  ## Highlights
+
+  - Preinstalled coding agents
+  - Live deployment
+  - SSH terminal
+
+  ## Company facts
+
+  - **Website:** [host4.ai](https://host4.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

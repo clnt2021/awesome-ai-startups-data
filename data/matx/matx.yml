@@ -1,0 +1,23 @@
+name: MatX
+description: MatX designs high-throughput chips for large language models, for the needs of frontier AI labs.
+source_url: https://matx.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Its MatX One chip targets higher throughput on LLM workloads.
+
+  ## Highlights
+
+  - LLM chips
+  - MatX One
+
+  ## Company facts
+
+  - **Website:** [matx.com](https://matx.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

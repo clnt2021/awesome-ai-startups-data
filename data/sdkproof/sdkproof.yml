@@ -1,0 +1,24 @@
+name: SDKProof
+description: SDKProof measures how well AI coding assistants write code for a library by compiling what a model writes against the real installed package.
+source_url: https://sdkproof.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It uses type checking rather than an LLM judge, runs with one command on any npm package and is open source.
+
+  ## Highlights
+
+  - Compile-based checks
+  - Npm package testing
+
+  ## Company facts
+
+  - **Website:** [sdkproof.dev](https://sdkproof.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

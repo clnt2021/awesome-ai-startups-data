@@ -1,0 +1,25 @@
+name: PostSider
+description: PostSider publishes social media content for people and AI agents, with an MCP server and API so tools like Claude and ChatGPT can post to 30+ networks.
+source_url: https://postsider.com
+category: AI for Marketing & SEO
+tags:
+  - API
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It connects to n8n and custom code and offers a 7-day free trial.
+
+  ## Highlights
+
+  - MCP server
+  - Social publishing API
+  - Workflow integrations
+
+  ## Company facts
+
+  - **Website:** [postsider.com](https://postsider.com)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

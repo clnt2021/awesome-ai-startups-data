@@ -1,0 +1,25 @@
+name: lucinate
+description: lucinate is an open-source terminal chat client for talking to AI agents, written in Go.
+source_url: https://lucinate.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works with OpenClaw gateways, Hermes profiles or any endpoint following the OpenAI format, so users can chat, reason and run actions from the terminal.
+
+  ## Highlights
+
+  - Terminal chat interface
+  - Agent gateway support
+  - OpenAI-compatible endpoints
+
+  ## Company facts
+
+  - **Website:** [lucinate.ai](https://lucinate.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Notra
+description: Notra tracks how a brand shows up in ChatGPT, Claude and Gemini answers and turns shipped work into changelogs, blog posts and social updates.
+source_url: https://www.usenotra.com
+category: AI for Marketing & SEO
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It poses the questions buyers ask to the AI tools, shows which competitors appear and suggests fixes. It connects to GitHub and Linear and offers an MCP and CLI.
+
+  ## Highlights
+
+  - AI search visibility
+  - Changelog generation
+  - GitHub and Linear integration
+
+  ## Company facts
+
+  - **Website:** [usenotra.com](https://www.usenotra.com)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,33 @@
+name: Cohere
+description: Cohere builds large language models and AI products for enterprises, including private and customizable deployments.
+source_url: https://cohere.com
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: true
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  Its offerings include the Command model family, NLP tools and an open-weight speech recognition model. Companies use it to automate processes and get insight from scattered data.
+
+  ## Highlights
+
+  - Large language models
+  - NLP tools
+  - Speech recognition
+  - Private deployment
+
+  ## Company facts
+
+  - **Website:** [cohere.com](https://cohere.com)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

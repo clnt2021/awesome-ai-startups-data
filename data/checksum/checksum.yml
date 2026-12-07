@@ -1,0 +1,24 @@
+name: Checksum
+description: Checksum creates, runs and updates end-to-end tests on its own, based on real user sessions, for engineering teams.
+source_url: https://checksum.ai
+category: AI Coding & Software Development
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is a continuous testing platform for teams whose release pace outruns manual QA, with an agent and API option.
+
+  ## Highlights
+
+  - Test generation
+  - Test maintenance
+  - Autonomous failure resolution
+
+  ## Company facts
+
+  - **Website:** [checksum.ai](https://checksum.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

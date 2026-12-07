@@ -1,0 +1,26 @@
+name: Strix
+description: Strix is an AI penetration testing agent, available as open source, that finds vulnerabilities in code, APIs, cloud and infrastructure, confirms them with proofs of concept and proposes fix pull requests.
+source_url: https://strix.ai
+category: AI Security, Safety & Governance
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It offers autonomous pentesting, security reviews of pull requests and auto-fix. Users can start free.
+
+  ## Highlights
+
+  - Autonomous pentesting
+  - PR security reviews
+  - Auto-fix
+
+  ## Company facts
+
+  - **Website:** [strix.ai](https://strix.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

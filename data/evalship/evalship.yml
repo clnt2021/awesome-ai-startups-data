@@ -1,0 +1,23 @@
+name: evalship
+description: evalship gives teams that ship AI features straightforward production monitoring of LLM calls, plus evaluations that run on each pull request.
+source_url: https://evalship.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It tests, monitors and tunes every AI call, tells you on a pull request which checks a change broke and the reason, and sends an email if a call fails live.
+
+  ## Highlights
+
+  - LLM observability
+  - Pull request evals
+  - Failure alerts
+
+  ## Company facts
+
+  - **Website:** [evalship.com](https://evalship.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

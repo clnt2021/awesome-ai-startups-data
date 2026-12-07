@@ -1,0 +1,31 @@
+name: EnliteAI
+description: EnliteAI builds FLEX, reinforcement-learning software that uses flexibility already in the grid to raise hosting capacity and cut curtailment for power networks.
+source_url: https://www.enlite.ai
+category: AI for Science, Industry & Climate
+tags:
+  - B2B
+  - Europe
+  - Austria
+featured: false
+location:
+  country: Austria
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It works with tap changers, reactive power, batteries, heat pumps and EVs, and measures each gain against a baseline without FLEX. The company also maintains an open-source engine called MazeRL.
+
+  ## Highlights
+
+  - Grid flexibility optimization
+  - Digital twin
+  - Reinforcement learning
+
+  ## Company facts
+
+  - **Website:** [enlite.ai](https://www.enlite.ai)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Austria
+  - **Founded:** 2017
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Pilothouse
+description: Pilothouse is a free desktop app that puts opencode, Antigravity, Gemini CLI, Codex and Claude Code in one window with a shared approval inbox.
+source_url: https://usepilothouse.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Approvals can be given from a phone, and it needs no account. The app is open source under the MIT license.
+
+  ## Highlights
+
+  - Multi-agent terminal tabs
+  - Approval inbox
+  - Phone approvals
+
+  ## Company facts
+
+  - **Website:** [usepilothouse.com](https://usepilothouse.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

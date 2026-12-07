@@ -1,0 +1,25 @@
+name: Lenz
+description: Lenz is a fact-checking API that verifies facts, figures and citations in documents, aimed at products that cannot afford hallucinations.
+source_url: https://lenz.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Browser Extension
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  A five-stage pipeline flags issues with evidence and reasoning. It is also reachable via SDKs, MCP, a Chrome extension, Google Docs and ChatGPT and Claude integrations.
+
+  ## Highlights
+
+  - Document fact-checking
+  - Citation verification
+  - SDKs and MCP
+
+  ## Company facts
+
+  - **Website:** [lenz.io](https://lenz.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

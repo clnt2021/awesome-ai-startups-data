@@ -1,0 +1,24 @@
+name: Portkey
+description: Portkey is an LLMOps platform for teams that monitor, manage and improve applications built on large language models.
+source_url: https://portkey.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It covers monitoring, caching and management of LLM calls across an organization, so teams can run generative AI in production.
+
+  ## Highlights
+
+  - LLM monitoring
+  - Caching
+  - LLM management
+
+  ## Company facts
+
+  - **Website:** [portkey.ai](https://portkey.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

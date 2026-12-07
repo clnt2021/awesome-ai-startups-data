@@ -1,0 +1,23 @@
+name: SayGM
+description: SayGM is a prepaid LLM API gateway that reaches Claude, GPT, Gemini and open-weight models with one key.
+source_url: https://saygm.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It supports OpenAI Chat Completions and Responses, Anthropic Messages plus Gemini endpoints, so existing SDKs keep working.
+
+  ## Highlights
+
+  - LLM gateway
+  - Single API key
+  - SDK compatibility
+
+  ## Company facts
+
+  - **Website:** [saygm.com](https://saygm.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

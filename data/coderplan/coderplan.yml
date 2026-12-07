@@ -1,0 +1,23 @@
+name: CoderPlan
+description: CoderPlan is a pay-as-you-go LLM gateway for developers running Claude Code, Cursor, Codex and the Gemini command line.
+source_url: https://coderplan.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It exposes an OpenAI-compatible API to Claude, GPT, Gemini and over 200 other models, with an itemized view of credits, tokens, caching and cost. No membership is required.
+
+  ## Highlights
+
+  - OpenAI-compatible API
+  - 200+ models
+  - Itemized usage and cost
+
+  ## Company facts
+
+  - **Website:** [coderplan.ai](https://coderplan.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

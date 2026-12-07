@@ -1,0 +1,26 @@
+name: Sarus
+description: Sarus is a privacy layer for analytics and AI that lets teams work with sensitive data while keeping it secure.
+source_url: https://www.sarus.tech
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It serves finance, healthcare, marketing and the public sector, with privacy-safe LLM workflows and multi-site analysis.
+
+  ## Highlights
+
+  - Privacy-safe analytics
+  - LLM workflows
+  - Multi-site analysis
+
+  ## Company facts
+
+  - **Website:** [sarus.tech](https://www.sarus.tech)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

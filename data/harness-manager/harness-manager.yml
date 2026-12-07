@@ -1,0 +1,27 @@
+name: Harness Manager
+description: "Harness Manager is a free, open-source Mac app for managing an AI coding setup: tools, MCP servers and skills."
+source_url: https://harnessmanager.devmesh.xyz
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users discover tools, check updates and compare models using ranking collections.
+
+  ## Highlights
+
+  - Tool and skill discovery
+  - Update review
+  - Model rankings
+
+  ## Company facts
+
+  - **Website:** [harnessmanager.devmesh.xyz](https://harnessmanager.devmesh.xyz)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

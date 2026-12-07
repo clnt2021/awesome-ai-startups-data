@@ -1,0 +1,27 @@
+name: Silos
+description: Silos is a self-hosted, open-source browser console where Claude Code and OpenCode agents each get a name and run the actual CLI.
+source_url: https://silosplatform.com
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Agents get a shared inbox, periodic check-ins and automations on a schedule, and the whole thing runs on the user's own Claude subscription.
+
+  ## Highlights
+
+  - Named agents
+  - Shared inbox
+  - Scheduled automations
+  - Browser terminal
+
+  ## Company facts
+
+  - **Website:** [silosplatform.com](https://silosplatform.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

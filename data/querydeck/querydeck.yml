@@ -1,0 +1,23 @@
+name: QueryDeck
+description: QueryDeck is a native macOS database client for Postgres, MySQL, SQLite and MongoDB that reads Drizzle, Prisma, TypeORM and Knex schemas.
+source_url: https://www.querydeck.app
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It includes a built-in Postgres MCP server so Claude Code and Cursor can query the database, and detects schema drift. It is sold as a one-time purchase with a free trial.
+
+  ## Highlights
+
+  - ORM auto-detection
+  - Postgres MCP server
+  - Schema drift detection
+
+  ## Company facts
+
+  - **Website:** [querydeck.app](https://www.querydeck.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

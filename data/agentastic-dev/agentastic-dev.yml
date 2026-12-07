@@ -1,0 +1,25 @@
+name: Agentastic.dev
+description: Agentastic.dev is a free native Mac IDE that runs many coding agent command-line tools side by side, giving each its own git worktree.
+source_url: https://www.agentastic.dev
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It supports Claude Code, Codex and dozens of other agents, and adds an embedded terminal, a browser preview, change review and a pull request flow.
+
+  ## Highlights
+
+  - Parallel coding agents
+  - Git worktrees
+  - Diff review
+  - Pull request flow
+
+  ## Company facts
+
+  - **Website:** [agentastic.dev](https://www.agentastic.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Kimi
+description: Kimi is an AI assistant from Moonshot AI offering chat, in-depth research, coding and multi-agent work.
+source_url: https://www.kimi.com
+category: AI Assistants & Chatbots
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is the main consumer interface for the Kimi K3.1 Pro model, which handles complex coding projects, 3D model building and in-depth financial research.
+
+  ## Highlights
+
+  - Chat
+  - Deep research
+  - Coding
+  - Multi-agent tasks
+
+  ## Company facts
+
+  - **Website:** [kimi.com](https://www.kimi.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Howso
+description: Howso offers a deterministic reasoning layer for generative AI, built on the Howso Engine for explainable decisions and agentic AI.
+source_url: https://howso.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Formerly Diveplane. It also provides privacy-enhancing synthetic twins of data sets that keep the original statistical properties. Demos are by request.
+
+  ## Highlights
+
+  - Howso Engine
+  - Reasoning layer
+  - Synthetic data twins
+
+  ## Company facts
+
+  - **Website:** [howso.com](https://howso.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

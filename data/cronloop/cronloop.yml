@@ -1,0 +1,23 @@
+name: Cronloop
+description: Cronloop runs unattended AI agents on a schedule, anywhere between every five minutes and weekly, to automate recurring work.
+source_url: https://cronloop.ai
+category: AI Agents & Automation
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Users explain the job and link the tools it needs. Each agent keeps a memory and improves between runs, and an MCP server lets people manage agents from ChatGPT and Claude.
+
+  ## Highlights
+
+  - Scheduled agents
+  - Agent memory
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [cronloop.ai](https://cronloop.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

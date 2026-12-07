@@ -1,0 +1,22 @@
+name: iFixAi
+description: iFixAi is an independent auditor that checks whether companies can trust their AI agents and what those agents did beyond the task asked.
+source_url: https://www.ifixai.ai
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It audits agent behavior for misalignment and reports findings to the teams that deploy them. The offering includes an MCP integration and published pricing.
+
+  ## Highlights
+
+  - Independent agent audits
+  - Misalignment testing
+
+  ## Company facts
+
+  - **Website:** [ifixai.ai](https://www.ifixai.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

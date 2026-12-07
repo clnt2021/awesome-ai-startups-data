@@ -1,0 +1,32 @@
+name: Franka Emika
+description: Franka Emika makes research robots and robot arms for robotics research, physical AI and industry.
+source_url: https://www.franka.de
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Munich
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Its range includes the Franka Research 3, duo and mobile variants, and tactile and teleoperation accessories.
+
+  ## Highlights
+
+  - Franka Research 3
+  - Mobile and duo robots
+  - Teleoperation accessories
+
+  ## Company facts
+
+  - **Website:** [franka.de](https://www.franka.de)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** Munich, Germany
+updated_at: 2026-12-07 17:45

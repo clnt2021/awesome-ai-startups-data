@@ -1,0 +1,26 @@
+name: Blume
+description: Blume is an open-source docs framework that builds a quick documentation site from Markdown files, for people and AI agents alike.
+source_url: https://useblume.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Put Markdown files in a folder to get search, API references and an llms.txt file agents can read. A CLI and a paid tier sit alongside the open-source core.
+
+  ## Highlights
+
+  - Markdown to docs site
+  - Search
+  - API references
+  - Llms.txt
+
+  ## Company facts
+
+  - **Website:** [useblume.dev](https://useblume.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

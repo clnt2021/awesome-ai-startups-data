@@ -1,0 +1,23 @@
+name: Overboard
+description: Overboard is a Mac app that keeps Claude Code agents working continuously, organized into departments each led by a captain agent.
+source_url: https://tryoverboard.com
+category: AI Agents & Automation
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users schedule recurring agents, check the output of each run and hand out single tasks from Telegram or Slack. It runs on the user's own Claude plan and needs no cloud.
+
+  ## Highlights
+
+  - Agent departments
+  - Scheduler
+  - Telegram and Slack dispatch
+
+  ## Company facts
+
+  - **Website:** [tryoverboard.com](https://tryoverboard.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

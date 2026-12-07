@@ -1,0 +1,29 @@
+name: OpenHands
+description: OpenHands is an open source platform for building and running AI coding agents, formerly All Hands AI.
+source_url: https://openhands.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams can start locally, use any model and automate engineering workflows, then scale with enterprise controls. Products include a cloud agent control plane and an SDK, and a free trial of Teams is offered.
+
+  ## Highlights
+
+  - Coding agents
+  - SDK
+  - Cloud agent control plane
+  - Enterprise controls
+
+  ## Company facts
+
+  - **Website:** [openhands.dev](https://openhands.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

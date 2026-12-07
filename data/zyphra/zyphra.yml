@@ -1,0 +1,27 @@
+name: Zyphra
+description: Zyphra provides open frontier models, inference infrastructure and a productivity agent, giving companies control over how they customize their AI.
+source_url: https://www.zyphra.com
+category: Foundation Models & AI Labs
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Products include Zyphra Cloud, the MAIA agent, an optimization engine and a customization studio.
+
+  ## Highlights
+
+  - Open models
+  - MAIA agent
+  - Zyphra Cloud
+  - Customization studio
+
+  ## Company facts
+
+  - **Website:** [zyphra.com](https://www.zyphra.com)
+  - **Sector:** Foundation Models & AI Labs
+updated_at: 2026-12-07 17:45

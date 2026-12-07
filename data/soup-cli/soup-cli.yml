@@ -1,0 +1,24 @@
+name: Soup CLI
+description: Soup is a command-line tool for fine-tuning open language models on a user's own GPU or Mac, from a single YAML file and the user's data.
+source_url: https://trysoup.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It covers deciding, training, shipping, operating and securing a fine-tune, using LoRA so the base model stays unchanged.
+
+  ## Highlights
+
+  - Fine-tuning CLI
+  - LoRA
+  - Alignment
+  - YAML configuration
+
+  ## Company facts
+
+  - **Website:** [trysoup.dev](https://trysoup.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

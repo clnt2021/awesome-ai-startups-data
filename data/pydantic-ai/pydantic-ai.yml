@@ -1,0 +1,25 @@
+name: Pydantic AI
+description: Pydantic AI is a Python framework for building type-safe, model-agnostic agents.
+source_url: https://ai.pydantic.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports agents, realtime voice, image generation and embeddings across models. It comes from the Pydantic team, who also make Logfire.
+
+  ## Highlights
+
+  - Typed agents
+  - Model-agnostic
+  - Realtime voice
+
+  ## Company facts
+
+  - **Website:** [ai.pydantic.dev](https://ai.pydantic.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

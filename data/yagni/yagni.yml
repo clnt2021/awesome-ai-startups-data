@@ -1,0 +1,23 @@
+name: YAGNI
+description: YAGNI provides engineering agents called yaks, each on its own machine with your stack, that carry a ticket through to an approved pull request.
+source_url: https://yagni.app
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  After the change is merged, the agent keeps watching production. It aims to go beyond agents that only hand over a pull request to check.
+
+  ## Highlights
+
+  - Engineering agents
+  - Ticket to pull request
+  - Production monitoring
+
+  ## Company facts
+
+  - **Website:** [yagni.app](https://yagni.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

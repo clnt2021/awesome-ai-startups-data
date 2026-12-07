@@ -1,0 +1,25 @@
+name: Prized
+description: Prized provides cloud sandboxes and Linux machines for AI agents that can run code, pause with memory and fork.
+source_url: https://prized.dev
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  An agent can sign its owner up with one email code, with no browser or card. Storage grows as the agent writes.
+
+  ## Highlights
+
+  - Agent sandboxes
+  - Pause with memory
+  - Forking
+  - Growing storage
+
+  ## Company facts
+
+  - **Website:** [prized.dev](https://prized.dev)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

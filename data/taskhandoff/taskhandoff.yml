@@ -1,0 +1,27 @@
+name: TaskHandoff
+description: TaskHandoff is a free, open-source control plane for running AI coding sessions across local and remote machines and servers.
+source_url: https://thandoff.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It manages sessions, instances and projects with end-to-end encrypted access from computer or phone, workspace isolation per task and a diff review before changes land. It can be self-hosted.
+
+  ## Highlights
+
+  - Remote AI sessions
+  - Task isolation
+  - Diff review gate
+
+  ## Company facts
+
+  - **Website:** [thandoff.com](https://thandoff.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

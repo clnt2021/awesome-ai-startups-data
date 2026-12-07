@@ -1,0 +1,23 @@
+name: Wispro
+description: Wispro is a Windows dictation tool that strips filler words, corrects grammar and pastes formatted text into any app.
+source_url: https://wisproapp.com
+category: AI Voice & Speech
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users speak naturally and the text appears where the cursor is.
+
+  ## Highlights
+
+  - Voice dictation
+  - Filler word removal
+  - Grammar fixes
+
+  ## Company facts
+
+  - **Website:** [wisproapp.com](https://wisproapp.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

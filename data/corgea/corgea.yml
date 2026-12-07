@@ -1,0 +1,24 @@
+name: Corgea
+description: Corgea is an AI-native application security platform that finds, triages and fixes vulnerabilities in code, packages, infrastructure and containers.
+source_url: https://corgea.com
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Products include AI static analysis with fixes, infrastructure-as-code scanning and AI pentesting. It is sold to engineering and security teams.
+
+  ## Highlights
+
+  - AI static analysis
+  - IaC scanning
+  - AI pentesting
+  - Automatic fixes
+
+  ## Company facts
+
+  - **Website:** [corgea.com](https://corgea.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

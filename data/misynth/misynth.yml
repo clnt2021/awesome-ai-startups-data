@@ -1,0 +1,23 @@
+name: MiSynth
+description: MiSynth is a music software plugin that uses brain-computer interface technology to turn sounds a musician imagines into a synthesized MIDI instrument.
+source_url: https://www.misynth.io
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is aimed at musicians, songwriters and producers who want to create sounds directly from imagination. The company describes it as a brain-controlled instrument built on neural signal technology.
+
+  ## Highlights
+
+  - Brain-controlled instrument
+  - MIDI synthesis
+  - Music plugin
+
+  ## Company facts
+
+  - **Website:** [misynth.io](https://www.misynth.io)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

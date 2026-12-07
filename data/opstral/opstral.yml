@@ -1,0 +1,33 @@
+name: Opstral
+description: Opstral offers an AI site reliability engineer that investigates incidents and checks approved recovery steps across a team's existing tools.
+source_url: https://www.opstral.ai
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Asia
+  - India
+featured: false
+location:
+  city: Indore
+  country: India
+collections:
+  - asian-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its Sentinel SRE product handles governed incident response. A Telemetry Ops module aims to cut what teams pay to store and process monitoring data while keeping the evidence. It is built for engineering and operations teams.
+
+  ## Highlights
+
+  - AI SRE incident investigation
+  - Governed recovery
+  - Telemetry cost reduction
+
+  ## Company facts
+
+  - **Website:** [opstral.ai](https://www.opstral.ai)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Indore, India
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Chalked
+description: Chalked reads the conversation on screen and drafts the reply the user would send, drawing on their calendar and facts they have accepted before.
+source_url: https://usechalked.com
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Tab inserts the draft in place, and holding fn lets the user adjust it. Privacy handling has its own page.
+
+  ## Highlights
+
+  - Reply drafting
+  - Calendar context
+  - Keyboard insertion
+
+  ## Company facts
+
+  - **Website:** [usechalked.com](https://usechalked.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

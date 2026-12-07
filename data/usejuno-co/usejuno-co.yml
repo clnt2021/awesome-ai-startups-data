@@ -1,0 +1,26 @@
+name: Juno
+description: Juno is a voice writing app for Mac that is open source, runs on the device and offers live transcription and voice commands.
+source_url: https://usejuno.co
+category: AI Voice & Speech
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Press a key, talk and the text is typed. Dictation works offline after setup, and there is no subscription or paid tier.
+
+  ## Highlights
+
+  - Live transcription
+  - Voice commands
+  - Offline dictation
+
+  ## Company facts
+
+  - **Website:** [usejuno.co](https://usejuno.co)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

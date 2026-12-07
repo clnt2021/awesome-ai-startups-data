@@ -1,0 +1,24 @@
+name: VoiceRun
+description: VoiceRun (formerly Primevoices) is a developer platform for building, deploying and scaling enterprise voice AI agents.
+source_url: https://voicerun.com
+category: AI Voice & Speech
+tags:
+  - Enterprise
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Production call data and human annotations feed a loop that builds systems and tunes models automatically. Products include a voice agent platform, an audio control plane and VoiceScore.
+
+  ## Highlights
+
+  - Voice agent platform
+  - Audio control plane
+  - VoiceScore
+
+  ## Company facts
+
+  - **Website:** [voicerun.com](https://voicerun.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

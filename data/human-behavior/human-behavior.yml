@@ -1,0 +1,23 @@
+name: Human Behavior
+description: Human Behavior is an AI that watches every user session, catches what dashboards miss, and acts by opening pull requests and reaching affected users.
+source_url: https://humanbehavior.co
+category: AI Data & Analytics
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It combines session replay, issue detection and agents.
+
+  ## Highlights
+
+  - Session replay
+  - Issue detection
+  - Agents that open PRs
+
+  ## Company facts
+
+  - **Website:** [humanbehavior.co](https://humanbehavior.co)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

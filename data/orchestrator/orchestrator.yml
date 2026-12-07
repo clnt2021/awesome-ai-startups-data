@@ -1,0 +1,26 @@
+name: Orchestrator
+description: Orchestrator is a free desktop application for running many coding agents side by side while tracking branches, reviews and CI failures.
+source_url: https://orchestrator.inc
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers manage a fleet of agents from one place and merge the finished work. The license is Apache 2.0 and the code is public. It works with a long list of agent tools.
+
+  ## Highlights
+
+  - Parallel coding agents
+  - Branch and review tracking
+  - CI failure tracking
+
+  ## Company facts
+
+  - **Website:** [orchestrator.inc](https://orchestrator.inc)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

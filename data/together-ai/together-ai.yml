@@ -1,0 +1,30 @@
+name: Together AI
+description: Together AI is a cloud for running open models, covering inference, tuning and dedicated GPU clusters.
+source_url: https://www.together.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - North America
+  - United States
+featured: true
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  Together Link lets coding agents use open models without changing their tools, and Together Post-Training handles model improvement.
+
+  ## Highlights
+
+  - Inference
+  - Fine-tuning
+  - GPU clusters
+  - Together Link
+
+  ## Company facts
+
+  - **Website:** [together.ai](https://www.together.ai)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** San Francisco, United States
+updated_at: 2026-12-07 17:45

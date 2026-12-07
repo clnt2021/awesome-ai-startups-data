@@ -1,0 +1,26 @@
+name: ShroomPen
+description: ShroomPen is a Chrome extension that replies, rewrites, fixes grammar and translates text on any website using the user's own API key or a local Ollama model.
+source_url: https://shroompen.com
+category: AI Writing & Content
+tags:
+  - Browser Extension
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It needs no ShroomPen account and does not send sensitive data to a ShroomPen cloud. The extension is free.
+
+  ## Highlights
+
+  - Reply and rewrite
+  - Grammar fixes
+  - Translation
+  - Bring your own key
+
+  ## Company facts
+
+  - **Website:** [shroompen.com](https://shroompen.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

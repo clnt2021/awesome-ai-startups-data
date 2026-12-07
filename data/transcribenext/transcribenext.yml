@@ -1,0 +1,32 @@
+name: TranscribeNext
+description: TranscribeNext turns audio, video and meeting recordings into editable, searchable transcripts with speaker labels using Whisper AI.
+source_url: https://transcribenext.com
+category: AI Voice & Speech
+tags:
+  - Consumer
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It supports more than 100 languages, produces meeting notes, and has a Mac download.
+
+  ## Highlights
+
+  - Transcription
+  - Speaker labels
+  - Meeting notes
+
+  ## Company facts
+
+  - **Website:** [transcribenext.com](https://transcribenext.com)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

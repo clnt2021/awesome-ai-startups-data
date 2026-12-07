@@ -1,0 +1,23 @@
+name: PromptHub
+description: PromptHub is a tool for teams to discover, version, test, deploy and monitor prompts.
+source_url: https://www.prompthub.us
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is built so both engineers and people outside engineering can use it.
+
+  ## Highlights
+
+  - Prompt versioning
+  - Prompt testing
+  - Deployment and monitoring
+
+  ## Company facts
+
+  - **Website:** [prompthub.us](https://www.prompthub.us)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

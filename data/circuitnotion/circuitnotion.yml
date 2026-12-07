@@ -1,0 +1,32 @@
+name: CircuitNotion
+description: CircuitNotion offers its own circuit-2-turbo and Astra models plus one API key that reaches many other models.
+source_url: https://www.circuitnotion.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Africa
+  - Rwanda
+featured: false
+location:
+  city: Kigali
+  country: Rwanda
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Users add funds via Mobile Money or card and pay as they go with no subscription. It has docs, a model list and a playground.
+
+  ## Highlights
+
+  - Own models
+  - Single API key
+  - Playground
+
+  ## Company facts
+
+  - **Website:** [circuitnotion.com](https://www.circuitnotion.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Kigali, Rwanda
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

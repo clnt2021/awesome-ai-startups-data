@@ -1,0 +1,34 @@
+name: Usermode
+description: Usermode connects an organisation's data to AI and runs a governed team of specialist agents over email, WhatsApp and Teams.
+source_url: https://usermode.ai
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Enterprise
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: Liverpool
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It builds integrations for MCP and Claude Desktop and wraps systems as tools for agents. Customers keep the IP. It is a British company.
+
+  ## Highlights
+
+  - MCP integrations
+  - Specialist agent fleet
+  - Durable memory
+  - Governance
+
+  ## Company facts
+
+  - **Website:** [usermode.ai](https://usermode.ai)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Liverpool, United Kingdom
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

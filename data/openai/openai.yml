@@ -1,0 +1,32 @@
+name: OpenAI
+description: OpenAI is a research and deployment company building models and products such as ChatGPT and Codex.
+source_url: https://openai.com
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Consumer
+  - Enterprise
+  - North America
+  - United States
+featured: true
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  It aims for artificial general intelligence that benefits humanity, and serves consumers, businesses and developers through products and an API.
+
+  ## Highlights
+
+  - ChatGPT
+  - Codex
+  - API
+
+  ## Company facts
+
+  - **Website:** [openai.com](https://openai.com)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2015
+updated_at: 2026-12-07 17:45

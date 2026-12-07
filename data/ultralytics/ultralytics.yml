@@ -1,0 +1,27 @@
+name: Ultralytics
+description: Ultralytics makes YOLO, a family of real-time computer vision models for detecting objects in images and video, and a platform to annotate data, train models and deploy them.
+source_url: https://ultralytics.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Companies can license the YOLO models for their own products or use the Ultralytics Platform to label data, train and deploy. A newer vision-language model detects objects without task-specific training data. The YOLO code is open source.
+
+  ## Highlights
+
+  - Real-time object detection models
+  - Annotation and training platform
+  - Model licensing
+
+  ## Company facts
+
+  - **Website:** [ultralytics.com](https://ultralytics.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

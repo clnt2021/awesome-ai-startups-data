@@ -1,0 +1,27 @@
+name: KNIME
+description: KNIME is a free, open source data analytics platform whose visual workflow builder creates data science solutions and takes them to production.
+source_url: https://www.knime.com
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - Enterprise
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Enterprise offerings add deployment and governance on top of the open source tools. Templates, reporting and integration are included.
+
+  ## Highlights
+
+  - Visual workflow builder
+  - Data analytics
+  - Reporting and integration
+
+  ## Company facts
+
+  - **Website:** [knime.com](https://www.knime.com)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

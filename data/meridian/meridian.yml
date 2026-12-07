@@ -1,0 +1,27 @@
+name: Meridian
+description: Meridian is an AI work journal, open source, that runs entirely on the user's device and gives engineering leaders a view of delivery health.
+source_url: https://meridiona.com
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Self-Hosted
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It shows risks, decisions and what changed in delivery, and connects to GitHub.
+
+  ## Highlights
+
+  - AI work journal
+  - Delivery health
+  - GitHub connection
+
+  ## Company facts
+
+  - **Website:** [meridiona.com](https://meridiona.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

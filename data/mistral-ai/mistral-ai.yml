@@ -1,0 +1,38 @@
+name: Mistral AI
+description: Mistral AI builds open-weight frontier models that customers can own, customize and run on their own infrastructure.
+source_url: https://mistral.ai
+category: Foundation Models & AI Labs
+tags:
+  - Open Source
+  - API
+  - Enterprise
+  - Self-Hosted
+  - Europe
+  - France
+featured: true
+location:
+  city: Paris
+  country: France
+collections:
+  - open-source-ai-companies
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Offerings include Forge for customization, Studio for agents, a document understanding API and a European sovereign cloud.
+
+  ## Highlights
+
+  - Open-weight models
+  - Forge
+  - Studio
+  - Sovereign cloud
+
+  ## Company facts
+
+  - **Website:** [mistral.ai](https://mistral.ai)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Paris, France
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

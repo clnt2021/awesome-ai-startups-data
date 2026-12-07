@@ -1,0 +1,23 @@
+name: TraceLLM
+description: TraceLLM provides observability for AI apps in production, tracing prompts, spans, tokens, errors and model calls.
+source_url: https://tracellm.in
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It supports OTLP exports for existing monitoring setups.
+
+  ## Highlights
+
+  - Prompt tracing
+  - Token and error tracking
+  - OTLP export
+
+  ## Company facts
+
+  - **Website:** [tracellm.in](https://tracellm.in)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

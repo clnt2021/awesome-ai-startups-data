@@ -1,0 +1,32 @@
+name: NIXFEO
+description: NIXFEO is an Estonian AI consultancy that makes tailor-made agents, automations and software, using AI throughout development.
+source_url: https://nixfeo.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Estonia
+featured: false
+location:
+  city: Tallinn
+  country: Estonia
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It is GDPR-first and offers a call to start.
+
+  ## Highlights
+
+  - AI agents
+  - Automations
+  - AI-assisted development
+
+  ## Company facts
+
+  - **Website:** [nixfeo.com](https://nixfeo.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Tallinn, Estonia
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

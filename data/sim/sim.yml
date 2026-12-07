@@ -1,0 +1,28 @@
+name: Sim
+description: Sim is an open-source AI workspace that converts a company's workflows into agents running in the background, with over 280 integrations.
+source_url: https://www.sim.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports every major model and can be self-hosted. It comes as a cloud app, desktop app, MCP server and CLI, with solutions such as IT service management and employee lifecycle.
+
+  ## Highlights
+
+  - Background agents
+  - 280+ integrations
+  - Knowledge graph
+  - Self-hosting
+
+  ## Company facts
+
+  - **Website:** [sim.ai](https://www.sim.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

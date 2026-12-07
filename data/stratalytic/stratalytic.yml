@@ -1,0 +1,33 @@
+name: Stratalytic
+description: Stratalytic is a data science and AI consultancy that builds custom inventory and demand forecasting for wholesale, retail and manufacturing.
+source_url: https://stratalytic.nl
+category: AI Data & Analytics
+tags:
+  - B2B
+  - Europe
+  - Netherlands
+featured: false
+location:
+  city: Amsterdam
+  country: Netherlands
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Results are first tested on the client's own data before any quote is made.
+
+  ## Highlights
+
+  - Inventory forecasting
+  - Demand forecasting
+  - Custom data models
+
+  ## Company facts
+
+  - **Website:** [stratalytic.nl](https://stratalytic.nl)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** Amsterdam, Netherlands
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

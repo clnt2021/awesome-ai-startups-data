@@ -1,0 +1,25 @@
+name: Intuned
+description: Intuned is a developer platform where an agent creates and operates integrations with services that offer no API.
+source_url: https://www.intunedhq.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The agent writes and maintains the integration code, relying on reverse-engineered network traffic or browser automation. It runs at scale with login handling, captcha solving and observability. Scrapers, docs and pricing are available.
+
+  ## Highlights
+
+  - Integration generation
+  - Browser automation
+  - Captcha solving
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [intunedhq.com](https://www.intunedhq.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

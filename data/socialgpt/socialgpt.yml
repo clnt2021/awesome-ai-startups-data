@@ -1,0 +1,24 @@
+name: SocialGPT
+description: SocialGPT is an AI video editor where users upload footage and describe the edit they want, such as cuts, captions, music and camera moves.
+source_url: https://gpt.social
+category: AI Video
+tags:
+  - Mobile App
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users refine the result on a timeline and export it. It has an MCP integration and an app.
+
+  ## Highlights
+
+  - Prompt-based video editing
+  - Captions and music
+  - Timeline refinement
+
+  ## Company facts
+
+  - **Website:** [gpt.social](https://gpt.social)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

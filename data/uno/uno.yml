@@ -1,0 +1,24 @@
+name: Uno
+description: Uno is a lightweight coding agent for the terminal, built in Rust, that works with Anthropic, OpenAI or any OpenAI-compatible model.
+source_url: https://unocode.motiontic.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Before changing files it asks permission, and shell commands run in a sandbox. Every file edit can be undone, and spending is tracked with an optional ceiling. Free to use.
+
+  ## Highlights
+
+  - Terminal coding agent
+  - Sandboxed commands
+  - Spend cap
+  - File change undo
+
+  ## Company facts
+
+  - **Website:** [unocode.motiontic.com](https://unocode.motiontic.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

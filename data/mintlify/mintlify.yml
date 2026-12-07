@@ -1,0 +1,25 @@
+name: Mintlify
+description: Mintlify is a documentation platform with self-updating docs for startups, enterprises and AI agents.
+source_url: https://www.mintlify.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Docs are designed to look good by default and are optimized for agents as well as readers.
+
+  ## Highlights
+
+  - Self-updating docs
+  - Agent-readable docs
+
+  ## Company facts
+
+  - **Website:** [mintlify.com](https://www.mintlify.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

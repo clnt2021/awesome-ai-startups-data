@@ -1,0 +1,21 @@
+name: Termi
+description: Termi shows AI coding agents as characters in a live 3D workspace, so developers can watch each file read, command and change.
+source_url: https://termiprotocol.com
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  It supports Gemini CLI, Codex, Claude Code and other agents that run on the user's own machine.
+
+  ## Highlights
+
+  - 3D agent visualization
+  - Live activity view
+
+  ## Company facts
+
+  - **Website:** [termiprotocol.com](https://termiprotocol.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,21 @@
+name: Tensorbox
+description: Tensorbox lets users customize GPT models through fine-tuning and deploy them with no coding.
+source_url: https://tensorbox.ai
+category: AI Developer Platforms & APIs
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  A web app for customizing language models for their own use.
+
+  ## Highlights
+
+  - No-code fine-tuning
+  - Model deployment
+
+  ## Company facts
+
+  - **Website:** [tensorbox.ai](https://tensorbox.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

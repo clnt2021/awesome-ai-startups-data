@@ -1,0 +1,24 @@
+name: Sightengine
+description: Sightengine offers APIs that moderate photos, videos and text by detecting nudity, violence and offensive content, and that spot AI-generated images and deepfakes.
+source_url: https://sightengine.com
+category: AI Security, Safety & Governance
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Platforms use it as an automated alternative to human moderation. It includes AI image detection and face swap detection.
+
+  ## Highlights
+
+  - Content moderation
+  - AI image detection
+  - Deepfake detection
+
+  ## Company facts
+
+  - **Website:** [sightengine.com](https://sightengine.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

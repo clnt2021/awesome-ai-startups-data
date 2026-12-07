@@ -1,0 +1,23 @@
+name: WOZCODE
+description: WOZCODE is a plugin for Claude Code that aims to make the coding agent faster and cheaper to run.
+source_url: https://www.wozcode.com
+category: AI Coding & Software Development
+tags:
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It works as an efficiency layer on top of Claude Code and installs without signing up. An enterprise option, documentation and published benchmarks are offered for teams.
+
+  ## Highlights
+
+  - Claude Code plugin
+  - Cost reduction
+  - Benchmarks
+
+  ## Company facts
+
+  - **Website:** [wozcode.com](https://www.wozcode.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

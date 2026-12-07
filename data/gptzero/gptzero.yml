@@ -1,0 +1,24 @@
+name: GPTZero
+description: GPTZero is an AI detector that checks pasted text and gives an overall score with sentence-by-sentence detection, aimed at educators.
+source_url: https://gptzero.me
+category: AI for Education
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It has a free tier, and plans for teams and enterprise.
+
+  ## Highlights
+
+  - AI text detection
+  - Sentence-level scoring
+  - Educator tools
+
+  ## Company facts
+
+  - **Website:** [gptzero.me](https://gptzero.me)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

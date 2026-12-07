@@ -1,0 +1,27 @@
+name: Okara
+description: Okara acts as an AI chief marketing officer, automating SEO, Reddit engagement, content creation, ads and influencer search.
+source_url: https://okara.ai
+category: AI for Marketing & SEO
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It has separate agents for each channel and integrations with marketing tools. A free start is available.
+
+  ## Highlights
+
+  - SEO agent
+  - Reddit agent
+  - Ads agent
+  - Influencer agent
+
+  ## Company facts
+
+  - **Website:** [okara.ai](https://okara.ai)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

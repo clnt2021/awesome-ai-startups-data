@@ -1,0 +1,24 @@
+name: Stigg
+description: Stigg is a usage runtime for AI products that meters usage, manages entitlements and enforces limits in real time between an app and its billing stack.
+source_url: https://www.stigg.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It offers entitlement checks in one API call, event metering in its cloud or the customer's, and contract management and invoicing.
+
+  ## Highlights
+
+  - Usage metering
+  - Entitlements
+  - Invoicing
+
+  ## Company facts
+
+  - **Website:** [stigg.io](https://www.stigg.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Ulpaso
+description: Ulpaso is an open-source Mac app, free to use, that transcribes meetings on the device and stores them as local Markdown files.
+source_url: https://ulpaso.app
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It needs no account or subscription and keeps recordings private.
+
+  ## Highlights
+
+  - On-device transcription
+  - Markdown notes
+
+  ## Company facts
+
+  - **Website:** [ulpaso.app](https://ulpaso.app)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

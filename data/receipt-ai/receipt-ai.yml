@@ -1,0 +1,24 @@
+name: Receipt-AI
+description: Receipt-AI lets users text a photo of a receipt and syncs the extracted line items to QuickBooks Online or Xero.
+source_url: https://receipt-ai.com
+category: AI for Finance & Insurance
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  There is no app to install. Machine learning reads each receipt so it arrives ready to match in the accounting system. It can be started for free.
+
+  ## Highlights
+
+  - Receipts by text message
+  - Line-item extraction
+  - QuickBooks and Xero sync
+
+  ## Company facts
+
+  - **Website:** [receipt-ai.com](https://receipt-ai.com)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

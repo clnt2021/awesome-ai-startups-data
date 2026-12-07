@@ -1,0 +1,23 @@
+name: AI Search API
+description: AI Search API gives LLMs and AI agents real-time web data through a low-cost search API.
+source_url: https://aisearchapi.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers connect it using Node.js and Python SDKs.
+
+  ## Highlights
+
+  - Web search API
+  - Node.js SDK
+  - Python SDK
+
+  ## Company facts
+
+  - **Website:** [aisearchapi.io](https://aisearchapi.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

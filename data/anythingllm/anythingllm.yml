@@ -1,0 +1,29 @@
+name: AnythingLLM
+description: AnythingLLM is a no-cost AI assistant that stays on the user's own device, with no accounts, API keys or token limits.
+source_url: https://anythingllm.com
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Free Plan
+  - Mobile App
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It comes as a desktop app, a local-first Android agent and a cloud version for teams, with a meeting assistant among its features. The project is open source.
+
+  ## Highlights
+
+  - Desktop app
+  - Mobile agent
+  - Team cloud
+  - Meeting assistant
+
+  ## Company facts
+
+  - **Website:** [anythingllm.com](https://anythingllm.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

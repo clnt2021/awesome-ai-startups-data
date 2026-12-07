@@ -1,0 +1,26 @@
+name: Opaline
+description: Opaline is a no-cost, open-source Mac app showing where Claude Code and Codex agents stall, what they cost and what in the setup to change.
+source_url: https://opaline.evren.so
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Formerly Rudel. Everything stays on the user's Mac and the app is released under Apache 2.0.
+
+  ## Highlights
+
+  - Agent session insights
+  - Cost tracking
+  - Local-only
+
+  ## Company facts
+
+  - **Website:** [opaline.evren.so](https://opaline.evren.so)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

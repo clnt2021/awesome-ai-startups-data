@@ -1,0 +1,25 @@
+name: Fiddler AI
+description: Fiddler AI is a control layer for enterprise AI agents that covers evaluation, monitoring, policy enforcement, governance and cost control.
+source_url: https://www.fiddler.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It supports both agentic and predictive AI, with continuous evaluations from pre-production to production across MLOps and LLMOps.
+
+  ## Highlights
+
+  - Evaluation
+  - Monitoring
+  - Governance
+  - LLMOps
+
+  ## Company facts
+
+  - **Website:** [fiddler.ai](https://www.fiddler.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

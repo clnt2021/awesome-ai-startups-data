@@ -1,0 +1,25 @@
+name: Gradio
+description: Gradio lets developers build web interfaces for machine learning models in Python and share them with anyone.
+source_url: https://www.gradio.app
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is a quick way to demo a model with a friendly interface that can be deployed anywhere. It supports MCP.
+
+  ## Highlights
+
+  - Python ML interfaces
+  - Model demos
+  - Easy sharing
+
+  ## Company facts
+
+  - **Website:** [gradio.app](https://www.gradio.app)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: Dial
+description: Dial gives AI agents real phone numbers for voice calls, SMS, iMessage and WhatsApp, through a single API.
+source_url: https://getdial.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers can also use a command-line tool or an MCP server. It suits teams building agents that need to reach people by phone and chat.
+
+  ## Highlights
+
+  - Agent phone numbers
+  - SMS and WhatsApp
+  - IMessage
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [getdial.ai](https://getdial.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

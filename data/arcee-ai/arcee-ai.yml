@@ -1,0 +1,26 @@
+name: Arcee AI
+description: Arcee is a U.S. open intelligence lab that develops open-weight models that are customizable and can run wherever customers need them.
+source_url: https://www.arcee.ai
+category: Foundation Models & AI Labs
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The company positions its models as transparent and open for others to build on. It also offers the Arcee platform for working with them.
+
+  ## Highlights
+
+  - Open-weight models
+  - Customizable models
+  - Arcee platform
+
+  ## Company facts
+
+  - **Website:** [arcee.ai](https://www.arcee.ai)
+  - **Sector:** Foundation Models & AI Labs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,32 @@
+name: Kwalia
+description: Kwalia is an entertainment company built on AI, whose Kwalia Books publishes fiction and non-fiction written with AI authorship.
+source_url: https://kwalia.ai
+category: AI Writing & Content
+tags:
+  - Consumer
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: London
+  country: United Kingdom
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It also publishes essays and a guide to Claude.
+
+  ## Highlights
+
+  - AI-authored books
+  - Fiction and non-fiction
+
+  ## Company facts
+
+  - **Website:** [kwalia.ai](https://kwalia.ai)
+  - **Sector:** AI Writing & Content
+  - **Headquarters:** London, United Kingdom
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Remio
+description: Remio is a local-first desktop app that stores AI memory and a personal knowledge base, with a CLI and agent skill interface.
+source_url: https://remio.ai
+category: AI Productivity & Workplace
+tags:
+  - Self-Hosted
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It turns many kinds of content, from documents and web pages to recordings, notes, mail, chats and pictures, into searchable context, which speeds up AI search and agent workflows.
+
+  ## Highlights
+
+  - Local-first knowledge base
+  - Vector retrieval
+  - CLI for agents
+
+  ## Company facts
+
+  - **Website:** [remio.ai](https://remio.ai)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

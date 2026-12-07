@@ -1,0 +1,27 @@
+name: Arcrawls
+description: Arcrawls, formerly Clawd, is a context-aware Chrome browser pet that responds to whatever page is open, with optional on-device AI.
+source_url: https://arcrawls.com
+category: AI Gaming & Entertainment
+tags:
+  - Open Source
+  - Browser Extension
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Formerly Clawd. It is open source, keeps data local and is available in 10 languages.
+
+  ## Highlights
+
+  - Context-aware reactions
+  - On-device AI
+  - Spring physics animation
+
+  ## Company facts
+
+  - **Website:** [arcrawls.com](https://arcrawls.com)
+  - **Sector:** AI Gaming & Entertainment
+updated_at: 2026-12-07 17:45

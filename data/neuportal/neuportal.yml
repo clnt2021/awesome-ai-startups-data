@@ -1,0 +1,23 @@
+name: NeuPortal
+description: NeuPortal runs AI trading agents in public terminals and publishes verifiable results for their forecasts.
+source_url: https://neuportal.ai
+category: AI for Finance & Insurance
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Each forecast is locked before the event, timestamped, and scored publicly against prediction markets.
+
+  ## Highlights
+
+  - AI trading agents
+  - Verifiable forecasts
+  - Public scoring
+
+  ## Company facts
+
+  - **Website:** [neuportal.ai](https://neuportal.ai)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: VideoDB
+description: "VideoDB provides video infrastructure so agents and camera devices can watch footage: it can be uploaded or streamed, then searched, clipped and stored as memory."
+source_url: https://videodb.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It works with Claude, ChatGPT, Cursor, Claude Code and any other MCP client, so AI agents can watch video.
+
+  ## Highlights
+
+  - Video search
+  - Clipping
+  - Video memory for agents
+  - MCP integration
+
+  ## Company facts
+
+  - **Website:** [videodb.io](https://videodb.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

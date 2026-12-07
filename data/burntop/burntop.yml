@@ -1,0 +1,25 @@
+name: burntop
+description: burntop is an open-source starter (FastAPI, React 19, Postgres) built to keep AI coding agents honest.
+source_url: https://burntop.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It ships with auth, CRUD and over 200 end-to-end tests, and the build fails on mocks or untested routes. It also ships agent guidance files covering Claude Code, Cursor and Codex.
+
+  ## Highlights
+
+  - Full-stack template
+  - 200+ end-to-end tests
+  - Agent instruction files
+
+  ## Company facts
+
+  - **Website:** [burntop.dev](https://burntop.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

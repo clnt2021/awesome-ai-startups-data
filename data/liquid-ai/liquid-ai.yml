@@ -1,0 +1,26 @@
+name: Liquid AI
+description: Liquid AI builds compact Liquid Foundation Models that run on devices, at the edge and in the cloud, with low latency and privacy.
+source_url: https://www.liquid.ai
+category: Foundation Models & AI Labs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its models run locally and support hardware-aware deployment, with an API and open models.
+
+  ## Highlights
+
+  - Liquid Foundation Models
+  - On-device AI
+  - API
+
+  ## Company facts
+
+  - **Website:** [liquid.ai](https://www.liquid.ai)
+  - **Sector:** Foundation Models & AI Labs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: SupportResponse
+description: SupportResponse is an AI agent made by SupportYourApp. It learns from a company's own information to answer customer questions, qualify leads and pass conversations to staff.
+source_url: https://response.supportyourapp.com
+category: AI Customer Support & CX
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Formerly Quidget. It handles conversations over live chat, WhatsApp, email and phone voice.
+
+  ## Highlights
+
+  - Support answers
+  - Lead qualification
+  - Human handoff
+
+  ## Company facts
+
+  - **Website:** [response.supportyourapp.com](https://response.supportyourapp.com)
+  - **Sector:** AI Customer Support & CX
+updated_at: 2026-12-07 17:45

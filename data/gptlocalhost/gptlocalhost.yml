@@ -1,0 +1,25 @@
+name: GPTLocalhost
+description: GPTLocalhost is an add-in that brings local or cloud AI models into Microsoft Word, working fully offline with local models.
+source_url: https://gptlocalhost.com
+category: AI Productivity & Workplace
+tags:
+  - Free Plan
+  - Self-Hosted
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users choose their own models and keep their prompts and data on their machine. It is a free download for Windows and Mac.
+
+  ## Highlights
+
+  - Word add-in
+  - Local LLM servers
+  - Cloud model support
+
+  ## Company facts
+
+  - **Website:** [gptlocalhost.com](https://gptlocalhost.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

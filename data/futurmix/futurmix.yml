@@ -1,0 +1,24 @@
+name: FuturMix
+description: FuturMix is a unified AI API gateway with an OpenAI-compatible endpoint across models from OpenAI, Anthropic and Google.
+source_url: https://futurmix.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It adds automatic failover and cost optimization, and includes an admin dashboard.
+
+  ## Highlights
+
+  - Unified API gateway
+  - Automatic failover
+  - Cost optimization
+
+  ## Company facts
+
+  - **Website:** [futurmix.ai](https://futurmix.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

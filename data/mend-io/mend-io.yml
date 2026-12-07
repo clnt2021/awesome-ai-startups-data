@@ -1,0 +1,31 @@
+name: Mend.io
+description: Mend.io, formerly WhiteSource, offers unified application security and AI security, covering both code and how AI systems behave.
+source_url: https://www.mend.io
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: Boston
+  country: United States
+markdown: |
+  ## Overview
+
+  Its AI security features include red teaming for conversational AI and system prompt hardening against jailbreaks, alongside security and license compliance for open source.
+
+  ## Highlights
+
+  - AI red teaming
+  - Prompt hardening
+  - Application security
+
+  ## Company facts
+
+  - **Website:** [mend.io](https://www.mend.io)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Boston, United States
+  - **Founded:** 2011
+updated_at: 2026-12-07 17:45

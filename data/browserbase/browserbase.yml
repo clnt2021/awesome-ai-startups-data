@@ -1,0 +1,24 @@
+name: Browserbase
+description: Browserbase provides cloud browser infrastructure so AI agents can use the web at scale.
+source_url: https://www.browserbase.com
+category: AI Agents & Automation
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers run headless browsers through code and deploy agents that use sites like a person would. It is built for developers.
+
+  ## Highlights
+
+  - Cloud browsers
+  - Headless at scale
+  - Agent web access
+
+  ## Company facts
+
+  - **Website:** [browserbase.com](https://www.browserbase.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

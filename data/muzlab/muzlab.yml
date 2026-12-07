@@ -1,0 +1,23 @@
+name: MuzLab
+description: MuzLab removes vocals from songs and splits music into drums, bass and other instrument tracks.
+source_url: https://muzlab.co
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is a web tool for stem separation, used by producers and musicians who want isolated parts of a track.
+
+  ## Highlights
+
+  - Vocal removal
+  - Stem separation
+  - Drum and bass splitting
+
+  ## Company facts
+
+  - **Website:** [muzlab.co](https://muzlab.co)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

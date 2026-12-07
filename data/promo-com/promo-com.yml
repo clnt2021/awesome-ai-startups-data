@@ -1,0 +1,30 @@
+name: Promo.com
+description: Promo.com is a video maker with AI for business, with templates, AI editing and branded media for social posts, ads and campaigns.
+source_url: https://promo.com
+category: AI Video
+tags:
+  - B2B
+  - Middle East
+  - Israel
+featured: false
+location:
+  city: Tel Aviv
+  country: Israel
+markdown: |
+  ## Overview
+
+  Marketing teams create videos faster in the browser.
+
+  ## Highlights
+
+  - Video templates
+  - AI editing
+  - Brand media
+
+  ## Company facts
+
+  - **Website:** [promo.com](https://promo.com)
+  - **Sector:** AI Video
+  - **Headquarters:** Tel Aviv, Israel
+  - **Founded:** 2012
+updated_at: 2026-12-07 17:45

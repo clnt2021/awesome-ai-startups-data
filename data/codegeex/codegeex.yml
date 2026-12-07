@@ -1,0 +1,25 @@
+name: CodeGeeX
+description: CodeGeeX is an AI coding assistant that suggests code for the current and following lines, backed by a multilingual code generation model.
+source_url: https://codegeex.cn
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The model has 13 billion parameters and was pretrained on code in more than 20 programming languages. It is offered as an open-source model and as editor extensions.
+
+  ## Highlights
+
+  - Line and block code suggestions
+  - Multilingual code model
+  - Editor extensions
+
+  ## Company facts
+
+  - **Website:** [codegeex.cn](https://codegeex.cn)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

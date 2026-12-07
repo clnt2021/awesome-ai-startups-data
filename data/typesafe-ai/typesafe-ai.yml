@@ -1,0 +1,23 @@
+name: TypeSafe AI
+description: TypeSafe AI is a lab that builds intelligence infrastructure meant for machines, aimed at automation, with a first model called Jev.
+source_url: https://typesafe.ai
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Jev takes unstructured state in and returns typed probabilistic decisions. It is in early access through an API console.
+
+  ## Highlights
+
+  - Jev decision model
+  - API console
+
+  ## Company facts
+
+  - **Website:** [typesafe.ai](https://typesafe.ai)
+  - **Sector:** Foundation Models & AI Labs
+updated_at: 2026-12-07 17:45

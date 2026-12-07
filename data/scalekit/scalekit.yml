@@ -1,0 +1,25 @@
+name: Scalekit
+description: Scalekit's AgentKit connects AI agents to more than 1,100 connectors and tens of thousands of tools through one MCP gateway.
+source_url: https://www.scalekit.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It handles per-user OAuth, scoped calls to tools and audit logs, and offers virtual MCP servers. Developers can start free.
+
+  ## Highlights
+
+  - MCP gateway
+  - Per-user OAuth
+  - Scoped tool access
+  - Audit logs
+
+  ## Company facts
+
+  - **Website:** [scalekit.com](https://www.scalekit.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: BotBus
+description: BotBus connects local coding agents like Codex and Claude Code to a phone and watch so developers can check on them remotely.
+source_url: https://botbus.io
+category: AI Coding & Software Development
+tags:
+  - Mobile App
+featured: false
+markdown: |
+  ## Overview
+
+  Users follow tasks, approve requests, send follow-ups and start new tasks away from the computer.
+
+  ## Highlights
+
+  - Remote agent monitoring
+  - Task approval
+  - Phone and watch access
+
+  ## Company facts
+
+  - **Website:** [botbus.io](https://botbus.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

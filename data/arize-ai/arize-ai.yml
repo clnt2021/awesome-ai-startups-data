@@ -1,0 +1,27 @@
+name: Arize AI
+description: Arize AI makes an observability and evaluation platform for AI agents, covering tracing, experiments and ongoing improvement.
+source_url: https://arize.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its open source tool Phoenix runs in a notebook and monitors LLM, computer vision and tabular models. The commercial platform serves teams shipping AI agents.
+
+  ## Highlights
+
+  - Agent observability
+  - LLM evaluation
+  - Tracing
+  - Experimentation
+
+  ## Company facts
+
+  - **Website:** [arize.com](https://arize.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

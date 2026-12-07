@@ -1,0 +1,22 @@
+name: Blume
+description: Blume follows coding agents from planning through handover so developers can review what changed and approve the exact revision.
+source_url: https://blume.codes
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  One screen shows what each agent changed, how it was tested and what is still open. It also watches agent sessions locally to build better context for later runs.
+
+  ## Highlights
+
+  - Agent delivery review
+  - Test evidence
+  - Local session context
+
+  ## Company facts
+
+  - **Website:** [blume.codes](https://blume.codes)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

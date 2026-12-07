@@ -1,0 +1,24 @@
+name: Baud
+description: Baud has designed a multiplier-free chip for AI training and inference, aimed at lowering the cost of building frontier AI.
+source_url: https://baudlabs.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The company argues AI has a compute problem and builds a new ASIC to address it.
+
+  ## Highlights
+
+  - Multiplier-free ASIC
+  - AI training
+  - AI inference
+
+  ## Company facts
+
+  - **Website:** [baudlabs.ai](https://baudlabs.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

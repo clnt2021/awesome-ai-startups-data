@@ -1,0 +1,24 @@
+name: Letterfork
+description: Letterfork rewrites a single newsletter issue as seven posts, one each for Reddit, Instagram, Threads, Substack Notes, Bluesky, X and LinkedIn.
+source_url: https://letterfork.com
+category: AI Writing & Content
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It works with Substack, Beehiiv and Ghost issues and learns the author's voice from past writing. It does not publish automatically. Three rewrites are free.
+
+  ## Highlights
+
+  - Newsletter repurposing
+  - Voice learning
+  - Seven platform formats
+
+  ## Company facts
+
+  - **Website:** [letterfork.com](https://letterfork.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

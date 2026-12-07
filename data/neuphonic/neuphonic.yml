@@ -1,0 +1,26 @@
+name: Neuphonic
+description: Neuphonic is a voice AI lab making fast, human-like text-to-speech and speech models that run on a device, on premises or through a cloud API.
+source_url: https://neuphonic.com
+category: AI Voice & Speech
+tags:
+  - API
+  - Self-Hosted
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The multilingual, low-latency models target real-time applications and private deployments.
+
+  ## Highlights
+
+  - Text-to-speech
+  - Speech-to-action
+  - On-device deployment
+  - Cloud API
+
+  ## Company facts
+
+  - **Website:** [neuphonic.com](https://neuphonic.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

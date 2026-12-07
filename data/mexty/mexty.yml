@@ -1,0 +1,34 @@
+name: MEXTY
+description: MEXTY is an AI-native learning platform combining course authoring, an LMS and governance in one workflow.
+source_url: https://mexty.ai
+category: AI for Education
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  With AI, teams build learning paths, assessments, simulations and interactive experiences, then deploy, track and govern them.
+
+  ## Highlights
+
+  - AI course authoring
+  - LMS
+  - Assessments
+  - Governance
+
+  ## Company facts
+
+  - **Website:** [mexty.ai](https://mexty.ai)
+  - **Sector:** AI for Education
+  - **Headquarters:** Paris, France
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

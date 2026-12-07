@@ -1,0 +1,24 @@
+name: stagewise
+description: stagewise builds Klex, a coding agent released as open source that can see the app it is working on.
+source_url: https://stagewise.io
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The company is Y Combinator-backed and publishes its agent as open source.
+
+  ## Highlights
+
+  - Visual coding agent
+  - Open-source agent
+
+  ## Company facts
+
+  - **Website:** [stagewise.io](https://stagewise.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

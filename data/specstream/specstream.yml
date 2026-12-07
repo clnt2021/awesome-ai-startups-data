@@ -1,0 +1,35 @@
+name: SpecStream
+description: "SpecStream is a live web data platform for teams and AI agents: build datasets, search the web, pull out and enrich information, map it and watch for changes."
+source_url: https://specstream.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+  - Europe
+  - France
+featured: false
+location:
+  city: Narbonne
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It has developer docs and integrations, and users can get started free.
+
+  ## Highlights
+
+  - Web search
+  - Data extraction
+  - Data enrichment
+  - Monitoring
+
+  ## Company facts
+
+  - **Website:** [specstream.ai](https://specstream.ai)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Narbonne, France
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

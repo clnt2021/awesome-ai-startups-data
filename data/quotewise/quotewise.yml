@@ -1,0 +1,31 @@
+name: Quotewise
+description: Quotewise is a meaning-based quote search for finding quotes by meaning and checking their sources, authors and context.
+source_url: https://quotewise.io
+category: AI Search & Research
+tags:
+  - Consumer
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Users can browse by tags, emotions and themes, browse related ideas and save favorites into collections. It also has a daily puzzle.
+
+  ## Highlights
+
+  - Semantic quote search
+  - Source checking
+  - Curated collections
+
+  ## Company facts
+
+  - **Website:** [quotewise.io](https://quotewise.io)
+  - **Sector:** AI Search & Research
+  - **Headquarters:** United States
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

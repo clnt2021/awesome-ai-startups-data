@@ -1,0 +1,24 @@
+name: Vespa
+description: Vespa is an AI search platform for retrieval, recommendations, personalization and AI agents.
+source_url: https://vespa.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It is positioned against Elasticsearch, Solr, OpenSearch and Weaviate, with docs and case studies.
+
+  ## Highlights
+
+  - AI search
+  - Recommendations
+  - Retrieval
+
+  ## Company facts
+
+  - **Website:** [vespa.ai](https://vespa.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

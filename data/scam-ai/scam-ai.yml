@@ -1,0 +1,25 @@
+name: Scam AI
+description: Scam AI checks pasted messages, links, phone numbers and email addresses and says whether they look like scams, why, and the next step to take.
+source_url: https://www.scam.ai
+category: AI Security, Safety & Governance
+tags:
+  - API
+  - Consumer
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It also has a database of published scam warnings, and detects deepfakes and forged documents. A business API is available.
+
+  ## Highlights
+
+  - Scam check
+  - Scam database
+  - Deepfake detection
+
+  ## Company facts
+
+  - **Website:** [scam.ai](https://www.scam.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

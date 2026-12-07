@@ -1,0 +1,35 @@
+name: Notta
+description: Notta transcribes meetings, interviews and recordings with AI, summarizes them and generates action plans.
+source_url: https://www.notta.ai
+category: AI Productivity & Workplace
+tags:
+  - Free Plan
+  - Mobile App
+  - B2B
+  - Asia
+  - Japan
+featured: false
+location:
+  city: Chiyoda
+  country: Japan
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  It records through a bot that joins calls or on the user's own device with no bot, and transcribes uploaded audio, video files or links. It supports 104 languages and has a free plan.
+
+  ## Highlights
+
+  - Meeting transcription
+  - Summaries
+  - Bot-free recording
+  - 104 languages
+
+  ## Company facts
+
+  - **Website:** [notta.ai](https://www.notta.ai)
+  - **Sector:** AI Productivity & Workplace
+  - **Headquarters:** Chiyoda, Japan
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

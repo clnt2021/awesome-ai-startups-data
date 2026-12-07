@@ -1,0 +1,22 @@
+name: Synthara
+description: Synthara develops in-memory computing chips for AI, built around its ComputeRAM technology.
+source_url: https://synthara.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+featured: false
+markdown: |
+  ## Overview
+
+  The company designs memory that also performs computation, targeting AI workloads on chips.
+
+  ## Highlights
+
+  - ComputeRAM
+  - In-memory computing
+
+  ## Company facts
+
+  - **Website:** [synthara.ai](https://synthara.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

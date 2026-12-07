@@ -1,0 +1,27 @@
+name: Handy
+description: Handy is a free, open-source desktop app that transcribes speech offline into any text field on Windows, macOS and Linux.
+source_url: https://handy.computer
+category: AI Voice & Speech
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users speak and the text appears wherever the cursor is.
+
+  ## Highlights
+
+  - Offline speech-to-text
+  - Dictation into any text field
+  - Cross-platform
+
+  ## Company facts
+
+  - **Website:** [handy.computer](https://handy.computer)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

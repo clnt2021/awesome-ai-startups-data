@@ -1,0 +1,28 @@
+name: Kept
+description: Kept keeps a local archive of AI chats, saving conversations from several assistants as plain markdown files on the user's computer.
+source_url: https://kept.work
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Self-Hosted
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports chats from the big chat assistants, adds full-text search, recall by meaning and linked notes, and exposes it all through an MCP server, with no cloud needed. It is open source under the MIT license.
+
+  ## Highlights
+
+  - Chat archive
+  - Full-text and semantic search
+  - Knowledge graph
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [kept.work](https://kept.work)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

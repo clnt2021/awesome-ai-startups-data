@@ -1,0 +1,25 @@
+name: Pi
+description: Pi is an open-source, minimal terminal coding agent built by Earendil Inc.
+source_url: https://pi.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs in the terminal with support for many models and a package system. Pi 1.0 shipped with a durable mode, and documentation and a changelog are public.
+
+  ## Highlights
+
+  - Terminal coding agent
+  - Model support
+  - Packages
+
+  ## Company facts
+
+  - **Website:** [pi.dev](https://pi.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

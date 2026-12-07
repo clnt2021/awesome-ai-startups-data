@@ -1,0 +1,27 @@
+name: Ollama
+description: Ollama runs open AI models on a user's own computer or remotely, with apps for macOS, Windows and Linux and a simple command-line tool for developers.
+source_url: https://ollama.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports models such as Llama and Mistral, with full privacy when run locally, and offers a cloud option with paid plans.
+
+  ## Highlights
+
+  - Local model runner
+  - Model library
+  - Cloud models
+
+  ## Company facts
+
+  - **Website:** [ollama.com](https://ollama.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

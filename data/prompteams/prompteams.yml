@@ -1,0 +1,24 @@
+name: Prompteams
+description: Prompteams is a prompt management system for teams, with versioning, testing and auto-generated APIs for retrieving prompts.
+source_url: https://www.prompteams.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It works like GitHub, with repos, branches and commit history, and has a testing suite for CI/CD pipelines.
+
+  ## Highlights
+
+  - Prompt versioning
+  - Prompt testing
+  - Prompt APIs
+
+  ## Company facts
+
+  - **Website:** [prompteams.com](https://www.prompteams.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

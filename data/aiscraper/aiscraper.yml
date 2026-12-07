@@ -1,0 +1,23 @@
+name: AIScraper
+description: AIScraper is a no-code web scraping tool that uses AI to pull data from websites such as job boards, marketplaces and real estate listings.
+source_url: https://aiscraper.co
+category: AI Data & Analytics
+tags:
+  - Browser Extension
+featured: false
+markdown: |
+  ## Overview
+
+  It comes as a browser extension and as a custom AI scraper service, with example cases for job boards, real estate and marketplaces.
+
+  ## Highlights
+
+  - No-code scraping
+  - Browser extension
+  - Custom scrapers
+
+  ## Company facts
+
+  - **Website:** [aiscraper.co](https://aiscraper.co)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

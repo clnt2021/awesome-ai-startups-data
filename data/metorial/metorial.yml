@@ -1,0 +1,28 @@
+name: Metorial
+description: Metorial is an open-source gateway for MCP and skills that puts AI tool access behind a company's single sign-on.
+source_url: https://metorial.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It connects more than 1,000 integrations and adds audit logs, shared skills and tool access by role, working in Claude, ChatGPT and Cursor.
+
+  ## Highlights
+
+  - MCP gateway
+  - Role-based access
+  - Audit logs
+  - Shared skills
+
+  ## Company facts
+
+  - **Website:** [metorial.com](https://metorial.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

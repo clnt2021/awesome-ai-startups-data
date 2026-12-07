@@ -1,0 +1,34 @@
+name: AdiOS
+description: AdiOS is an operating system built for institutions that need AI while keeping their data away from a foreign cloud.
+source_url: https://www.adiosplat.io
+category: AI Infrastructure & Compute
+tags:
+  - Self-Hosted
+  - Enterprise
+  - Asia
+  - India
+featured: false
+location:
+  city: Hyderabad
+  country: India
+collections:
+  - asian-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Learning builds up inside the institution's own perimeter, in line with a sovereign AI approach.
+
+  ## Highlights
+
+  - Sovereign AI
+  - On-perimeter data
+  - Institutional OS
+
+  ## Company facts
+
+  - **Website:** [adiosplat.io](https://www.adiosplat.io)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Hyderabad, India
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

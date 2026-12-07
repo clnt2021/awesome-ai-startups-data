@@ -1,0 +1,32 @@
+name: ARADIA
+description: ARADIA supplies ready-to-run private AI infrastructure on NVIDIA DGX machines installed on the customer's premises, with pre-installed AI agents.
+source_url: https://aradia.com
+category: AI Infrastructure & Compute
+tags:
+  - Self-Hosted
+  - Hardware
+  - Enterprise
+  - North America
+  - United States
+featured: false
+location:
+  city: Seattle
+  country: United States
+markdown: |
+  ## Overview
+
+  The pitch is sovereign compute, no cloud lock-in and unmetered tokens, installed on physical servers.
+
+  ## Highlights
+
+  - On-premise DGX appliances
+  - Pre-installed agents
+  - Sovereign compute
+
+  ## Company facts
+
+  - **Website:** [aradia.com](https://aradia.com)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Seattle, United States
+  - **Founded:** 1991
+updated_at: 2026-12-07 17:45

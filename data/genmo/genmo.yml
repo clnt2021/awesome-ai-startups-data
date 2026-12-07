@@ -1,0 +1,26 @@
+name: Genmo
+description: Genmo is a research lab building generalist world models and an open video model called Mochi for generating high-quality video.
+source_url: https://www.genmo.ai
+category: AI Video
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users create videos in a web playground. The lab aims to build models that understand the physical world.
+
+  ## Highlights
+
+  - Mochi video model
+  - World models
+  - Playground
+
+  ## Company facts
+
+  - **Website:** [genmo.ai](https://www.genmo.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

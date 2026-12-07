@@ -1,0 +1,25 @@
+name: Speakeasy
+description: Speakeasy is an enterprise control plane for AI that finds, secures and governs a company's agents, MCP servers and applications built on AI.
+source_url: https://www.speakeasy.com
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It gives agents permissioned identities, detects shadow AI and enforces access policy with audit trails.
+
+  ## Highlights
+
+  - Agent identity
+  - Shadow AI detection
+  - Policy enforcement
+  - Audit trails
+
+  ## Company facts
+
+  - **Website:** [speakeasy.com](https://www.speakeasy.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

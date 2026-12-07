@@ -1,0 +1,24 @@
+name: Topview
+description: Topview is an AI video agent that creates ads, marketing videos and short films starting from a script, reference material or a product link.
+source_url: https://topview.ai
+category: AI Video
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It plans and builds every scene on a single canvas, and offers an API and an MCP and skill plugin.
+
+  ## Highlights
+
+  - AI video agent
+  - Product URL to ad
+  - Scene canvas
+
+  ## Company facts
+
+  - **Website:** [topview.ai](https://topview.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

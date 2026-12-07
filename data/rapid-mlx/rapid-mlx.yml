@@ -1,0 +1,27 @@
+name: Rapid-MLX
+description: Rapid-MLX runs open language models locally on Apple Silicon Macs, claiming faster speeds than Apple's MLX, and exposes local APIs compatible with OpenAI and Anthropic.
+source_url: https://rapidmlx.com
+category: AI Infrastructure & Compute
+tags:
+  - Open Source
+  - API
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports tool calling so coding agents such as Claude Code, Codex and Cursor can use a local model. Docs, benchmarks and downloads are available, and the code is on GitHub.
+
+  ## Highlights
+
+  - Local LLM serving
+  - Compatible local APIs
+  - Tool calling
+
+  ## Company facts
+
+  - **Website:** [rapidmlx.com](https://rapidmlx.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: Gladys Assistant
+description: Gladys Assistant is a privacy-first, open-source smart home assistant with AI that runs on a Raspberry Pi.
+source_url: https://gladysassistant.com
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Self-Hosted
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is self-hosted, so household data stays at home. It has integrations, and a paid Gladys Plus offering.
+
+  ## Highlights
+
+  - Smart home control
+  - AI features
+  - Integrations
+
+  ## Company facts
+
+  - **Website:** [gladysassistant.com](https://gladysassistant.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

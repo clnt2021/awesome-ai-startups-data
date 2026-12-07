@@ -1,0 +1,27 @@
+name: SereneDB
+description: SereneDB is an open-source real-time search and analytics database that combines full-text, vector and hybrid search with SQL.
+source_url: https://serenedb.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It has a PostgreSQL-compatible frontend and runs BM25 keyword search and embedding nearest-neighbor search in one engine, which suits retrieval and analytics workloads.
+
+  ## Highlights
+
+  - Full-text search
+  - Vector search
+  - Hybrid search
+  - PostgreSQL-compatible SQL
+
+  ## Company facts
+
+  - **Website:** [serenedb.com](https://serenedb.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

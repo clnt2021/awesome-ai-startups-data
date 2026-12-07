@@ -1,0 +1,25 @@
+name: Ticketdesk AI
+description: Ticketdesk AI provides AI agents which respond to support tickets over email and chat around the clock, trained on a company's own docs.
+source_url: https://ticketdesk.ai
+category: AI Customer Support & CX
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The product includes a help desk, agent inboxes, a chatbot widget, analytics, an API and an MCP server.
+
+  ## Highlights
+
+  - AI ticket agents
+  - Help desk
+  - Chatbot widget
+  - Analytics
+
+  ## Company facts
+
+  - **Website:** [ticketdesk.ai](https://ticketdesk.ai)
+  - **Sector:** AI Customer Support & CX
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,30 @@
+name: LatticeFlow
+description: LatticeFlow helps organizations build and deploy AI that people can understand and trust, with tooling for AI trust and governance.
+source_url: https://latticeflow.ai
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Switzerland
+featured: false
+location:
+  country: Switzerland
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It is a spin-off from a Swiss technical university and serves enterprises that need reliable models.
+
+  ## Highlights
+
+  - AI trust
+  - Model governance
+
+  ## Company facts
+
+  - **Website:** [latticeflow.ai](https://latticeflow.ai)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Switzerland
+updated_at: 2026-12-07 17:45

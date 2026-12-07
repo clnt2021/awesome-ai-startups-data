@@ -1,0 +1,23 @@
+name: AnySearch
+description: AnySearch is a search service for AI agents that keeps users private, with anonymous access, smart routing and structured output.
+source_url: https://www.anysearch.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Agents connect through an API, an MCP server or a skill. Pricing and enterprise plans are listed, along with documentation.
+
+  ## Highlights
+
+  - Agent search API
+  - MCP integration
+  - Structured output
+
+  ## Company facts
+
+  - **Website:** [anysearch.com](https://www.anysearch.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

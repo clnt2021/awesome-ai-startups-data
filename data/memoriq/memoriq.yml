@@ -1,0 +1,26 @@
+name: Memoriq
+description: Memoriq is an encrypted vault that archives and searches conversations saved from Grok, Gemini, Claude and ChatGPT.
+source_url: https://memoriq.me
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works as private AI memory with end-to-end encryption. It is open source and a free account is offered.
+
+  ## Highlights
+
+  - Encrypted chat archive
+  - Cross-assistant search
+
+  ## Company facts
+
+  - **Website:** [memoriq.me](https://memoriq.me)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

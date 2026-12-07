@@ -1,0 +1,32 @@
+name: Patronus AI
+description: Patronus AI is a research lab studying where AI models fail, and it creates datasets and simulated settings that help fix those weaknesses.
+source_url: https://www.patronus.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The company works on model behavior, producing datasets and simulated environments that AI teams can use to train and test their systems.
+
+  ## Highlights
+
+  - Training data
+  - Simulated environments
+  - Model failure research
+
+  ## Company facts
+
+  - **Website:** [patronus.ai](https://www.patronus.ai)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

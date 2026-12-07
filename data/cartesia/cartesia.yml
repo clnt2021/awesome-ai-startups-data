@@ -1,0 +1,24 @@
+name: Cartesia
+description: "Cartesia develops voice AI that works in real time: speech synthesis, speech recognition and managed voice agents for production."
+source_url: https://cartesia.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Sonic does text-to-speech with low latency, Ink transcribes speech in 49 languages, and managed agents hold voice conversations. It is delivered through an API.
+
+  ## Highlights
+
+  - Sonic text-to-speech
+  - Ink speech-to-text
+  - Managed voice agents
+
+  ## Company facts
+
+  - **Website:** [cartesia.ai](https://cartesia.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

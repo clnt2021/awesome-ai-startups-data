@@ -1,0 +1,26 @@
+name: LibreChat
+description: LibreChat is a free, open-source chat interface that gathers conversations with many AI models in one customizable place.
+source_url: https://librechat.ai
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works as an assistant platform for individuals and teams, with docs, a changelog and an active GitHub project. The project has announced it is joining ClickHouse.
+
+  ## Highlights
+
+  - Unified chat interface
+  - Multi-model conversations
+  - Customization
+
+  ## Company facts
+
+  - **Website:** [librechat.ai](https://librechat.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: AstraCode
+description: AstraCode is an AI-native code editor with agents that plan and build features, run tests and review results themselves, picking the model automatically.
+source_url: https://astracode.io
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It keeps the user's existing extensions, keybindings and settings, and a command-line edition covers terminals, CI, JetBrains and Zed. It is free to start.
+
+  ## Highlights
+
+  - Agentic code editor
+  - Automatic model choice
+  - CLI
+  - Self-checking tests
+
+  ## Company facts
+
+  - **Website:** [astracode.io](https://astracode.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

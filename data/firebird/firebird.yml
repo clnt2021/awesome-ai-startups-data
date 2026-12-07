@@ -1,0 +1,32 @@
+name: Firebird
+description: Firebird builds AI infrastructure, including data centers described as AI factories and a GPU fleet based on NVIDIA reference architecture.
+source_url: https://www.firebird.ai
+category: AI Infrastructure & Compute
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It targets companies that need compute for frontier-scale AI work and has run a build hackathon.
+
+  ## Highlights
+
+  - AI data centers
+  - GPU fleet
+  - NVIDIA reference architecture
+
+  ## Company facts
+
+  - **Website:** [firebird.ai](https://www.firebird.ai)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** United States
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

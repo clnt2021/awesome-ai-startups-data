@@ -1,0 +1,33 @@
+name: Musixmatch
+description: Musixmatch provides music data for royalty administration, catalog intelligence and lyrics, built with rights holders for platforms.
+source_url: https://www.musixmatch.com
+category: AI Music
+tags:
+  - B2B
+  - API
+  - Europe
+  - Italy
+featured: false
+location:
+  city: Bologna
+  country: Italy
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It maintains a large lyrics catalog and offers lyrics-based tools for discovering, recommending and searching music.
+
+  ## Highlights
+
+  - Lyrics catalog
+  - Royalty administration
+  - Catalog intelligence
+
+  ## Company facts
+
+  - **Website:** [musixmatch.com](https://www.musixmatch.com)
+  - **Sector:** AI Music
+  - **Headquarters:** Bologna, Italy
+  - **Founded:** 2010
+updated_at: 2026-12-07 17:45

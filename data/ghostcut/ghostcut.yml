@@ -1,0 +1,25 @@
+name: GhostCut
+description: GhostCut removes hard subtitles from videos, translates speech and dubs in more than 100 languages.
+source_url: https://jollytoday.com
+category: AI Video
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Tools include a video translator, a hardcoded subtitle translator, voice cloning, smart text removal and video repurposing. Batch processing suits short drama and ecommerce, and there is an API.
+
+  ## Highlights
+
+  - Subtitle removal
+  - Video translation
+  - Dubbing
+  - Voice cloning
+
+  ## Company facts
+
+  - **Website:** [jollytoday.com](https://jollytoday.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

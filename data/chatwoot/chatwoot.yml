@@ -1,0 +1,35 @@
+name: Chatwoot
+description: Chatwoot is an open-source customer support platform that combines website chat, email, WhatsApp and social messages in one inbox with AI assistance.
+source_url: https://www.chatwoot.com
+category: AI Customer Support & CX
+tags:
+  - Open Source
+  - Self-Hosted
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It includes an AI agent, a help center and voice calls. Teams can self-host it or use the cloud version.
+
+  ## Highlights
+
+  - Omnichannel inbox
+  - AI agent
+  - Help center
+  - Voice calls
+
+  ## Company facts
+
+  - **Website:** [chatwoot.com](https://www.chatwoot.com)
+  - **Sector:** AI Customer Support & CX
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

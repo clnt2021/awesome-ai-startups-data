@@ -1,0 +1,24 @@
+name: MemryX
+description: MemryX designs AI inference accelerators, from edge chips to data center cards, built for efficient, scalable acceleration.
+source_url: https://memryx.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its silicon includes the MX3, MX3+ and MX4, and it offers PCIe and M.2 accelerator modules.
+
+  ## Highlights
+
+  - MX3 edge accelerator
+  - MX4 data center accelerator
+  - PCIe and M.2 modules
+
+  ## Company facts
+
+  - **Website:** [memryx.ai](https://memryx.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

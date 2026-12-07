@@ -1,0 +1,22 @@
+name: Catenary
+description: Catenary is an IDE for coding agents that puts the editor, terminals and agents in one window where they can communicate.
+source_url: https://thecatenary.app
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  It offers a spatial canvas and terminal map, and is available for Windows with documentation and a changelog.
+
+  ## Highlights
+
+  - Agent IDE
+  - Canvas
+  - Terminal map
+
+  ## Company facts
+
+  - **Website:** [thecatenary.app](https://thecatenary.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

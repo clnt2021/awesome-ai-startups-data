@@ -1,0 +1,37 @@
+name: Xinity AI
+description: Xinity AI is infrastructure software that runs open-weight AI models on a company's own servers, for European enterprises that need GDPR compliance.
+source_url: https://xinity.ai
+category: AI Infrastructure & Compute
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+  - B2B
+  - Europe
+  - Austria
+featured: false
+location:
+  city: Vienna
+  country: Austria
+collections:
+  - open-source-ai-companies
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The software deploys validated models on-premise without cloud services, and setup takes days. It has an open source component and is aimed at organizations that need data sovereignty.
+
+  ## Highlights
+
+  - On-premise model hosting
+  - Open-weight models
+  - GDPR-compliant deployment
+
+  ## Company facts
+
+  - **Website:** [xinity.ai](https://xinity.ai)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Vienna, Austria
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

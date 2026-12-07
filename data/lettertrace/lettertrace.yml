@@ -1,0 +1,27 @@
+name: Lettertrace
+description: Lettertrace is an open-source tool that measures how often AI assistants such as Claude, ChatGPT and Gemini mention a brand.
+source_url: https://lettertrace.com
+category: AI for Marketing & SEO
+tags:
+  - Open Source
+  - API
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users bring their own API keys, track topics and trends, and benchmark competitors. AI agents can also query it through a web request.
+
+  ## Highlights
+
+  - Brand mention tracking
+  - Trend monitoring
+  - Competitor benchmarking
+
+  ## Company facts
+
+  - **Website:** [lettertrace.com](https://lettertrace.com)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

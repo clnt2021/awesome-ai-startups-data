@@ -1,0 +1,24 @@
+name: Soniox
+description: Soniox offers one speech AI API for live speech recognition, speech synthesis and translation across more than 60 languages.
+source_url: https://soniox.com
+category: AI Voice & Speech
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It supports streaming and asynchronous use, tells speakers apart, identifies languages, detects when a speaker stops and offers one-way or two-way live translation.
+
+  ## Highlights
+
+  - Real-time speech-to-text
+  - Text-to-speech
+  - Speech translation
+  - Speaker diarization
+
+  ## Company facts
+
+  - **Website:** [soniox.com](https://soniox.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Dadabots
+description: Dadabots is a band and research duo that trains neural networks to generate music, often as endless live streams.
+source_url: https://dadabots.com
+category: AI Music
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  They build open source tools with PyTorch and Ableton, perform live and sell merch.
+
+  ## Highlights
+
+  - Neural music generation
+  - Live performances
+
+  ## Company facts
+
+  - **Website:** [dadabots.com](https://dadabots.com)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

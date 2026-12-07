@@ -1,0 +1,25 @@
+name: Aide
+description: Aide is an open-source AI-native IDE built on VS Code, with proactive agents for software engineering.
+source_url: https://aide.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The team works on scaling at inference time and on agentic systems for writing, debugging and maintaining software.
+
+  ## Highlights
+
+  - AI-native IDE
+  - Proactive agents
+  - VS Code base
+
+  ## Company facts
+
+  - **Website:** [aide.dev](https://aide.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

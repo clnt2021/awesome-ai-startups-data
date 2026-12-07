@@ -1,0 +1,35 @@
+name: CAI Technology
+description: CAI Technology builds auditable AI systems for law, public procurement and document workflows, with citations grounding each answer.
+source_url: https://caitech.eu
+category: AI for Legal
+tags:
+  - Enterprise
+  - Self-Hosted
+  - B2B
+  - Europe
+  - Romania
+featured: false
+location:
+  city: Bucharest
+  country: Romania
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The systems run on the client's own infrastructure in the EU. Its products include Leta, an AI legal assistant trained on Romanian legislation and case law.
+
+  ## Highlights
+
+  - Leta legal assistant
+  - Procurement automation
+  - Cited answers
+
+  ## Company facts
+
+  - **Website:** [caitech.eu](https://caitech.eu)
+  - **Sector:** AI for Legal
+  - **Headquarters:** Bucharest, Romania
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

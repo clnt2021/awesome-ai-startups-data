@@ -1,0 +1,24 @@
+name: Router
+description: Router is an AI gateway from Ramp that reaches models from many labs, including OpenAI, Anthropic, Google, Meta and xAI, plus open-weight providers, through one API.
+source_url: https://router.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Teams set guardrails and can see cost and speed for each request. Routing is free for now.
+
+  ## Highlights
+
+  - Model gateway
+  - Guardrails
+  - Cost and latency tracking
+
+  ## Company facts
+
+  - **Website:** [router.com](https://router.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: AgentMicro
+description: AgentMicro is a macOS menu-bar companion, built local-first, that shows the live status of Codex tasks.
+source_url: https://agentmicro.cc
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It follows Codex Desktop and CLI tasks running in parallel, with their projects and outcomes, so users need not reopen Codex.
+
+  ## Highlights
+
+  - Task status
+  - Menu-bar app
+
+  ## Company facts
+
+  - **Website:** [agentmicro.cc](https://agentmicro.cc)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

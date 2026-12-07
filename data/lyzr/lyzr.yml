@@ -1,0 +1,25 @@
+name: Lyzr
+description: Lyzr is a private AI agent infrastructure platform for enterprises, deployable fully air-gapped, on-premises or in a VPC.
+source_url: https://www.lyzr.ai
+category: AI Agents & Automation
+tags:
+  - Enterprise
+  - Self-Hosted
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It gives companies one layer to build and govern AI agents spread across clouds, SaaS tools and devices.
+
+  ## Highlights
+
+  - Private agent infrastructure
+  - Air-gapped deployment
+  - Agent governance
+
+  ## Company facts
+
+  - **Website:** [lyzr.ai](https://www.lyzr.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

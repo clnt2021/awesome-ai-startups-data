@@ -1,0 +1,23 @@
+name: localskills.sh
+description: localskills.sh helps teams write, share and install agent skills and rules that can be reused in Windsurf, Claude Code, Cursor and other tools.
+source_url: https://localskills.sh
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  One install command delivers the shared skills to each supported coding tool.
+
+  ## Highlights
+
+  - Shared agent skills
+  - Rules sharing
+  - Multi-tool install
+
+  ## Company facts
+
+  - **Website:** [localskills.sh](https://localskills.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

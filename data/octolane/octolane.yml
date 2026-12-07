@@ -1,0 +1,25 @@
+name: Octolane
+description: Octolane is a chat-first AI CRM that finds deals, updates the pipeline and drafts follow-ups for teams and agents.
+source_url: https://octolane.com
+category: AI for Sales & Revenue
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Users give instructions such as following up with a contact or showing stuck deals, and the agent does the work. It supports API and MCP access.
+
+  ## Highlights
+
+  - Deal finding
+  - Pipeline updates
+  - Follow-up drafts
+  - API and MCP
+
+  ## Company facts
+
+  - **Website:** [octolane.com](https://octolane.com)
+  - **Sector:** AI for Sales & Revenue
+updated_at: 2026-12-07 17:45

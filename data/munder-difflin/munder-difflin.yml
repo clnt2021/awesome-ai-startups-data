@@ -1,0 +1,26 @@
+name: Munder Difflin
+description: Munder Difflin is an open-source workspace that wraps coding agents such as Claude Code and Codex, so a team of agents can keep working around the clock.
+source_url: https://munderdiffl.in
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs locally and lets individuals and teams get more from the AI subscriptions they already pay for. The project offers desktop downloads, remote and cloud office options and team plans.
+
+  ## Highlights
+
+  - Multi-agent harness
+  - Local-first workspace
+  - Cloud office
+
+  ## Company facts
+
+  - **Website:** [munderdiffl.in](https://munderdiffl.in)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

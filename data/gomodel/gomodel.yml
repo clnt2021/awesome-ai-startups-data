@@ -1,0 +1,28 @@
+name: GoModel
+description: GoModel is an AI gateway in Go, open source, exposing one endpoint compatible with OpenAI and Anthropic across 41 providers.
+source_url: https://gomodel.enterpilot.io
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Features include model aliases, scoped workflows, response caching, automatic failover, spending budgets, audit trails and usage metrics, and it doubles as an MCP proxy. A Pro tier exists.
+
+  ## Highlights
+
+  - Multi-provider gateway
+  - Failover and caching
+  - Budgets and audit logs
+  - MCP proxy
+
+  ## Company facts
+
+  - **Website:** [gomodel.enterpilot.io](https://gomodel.enterpilot.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

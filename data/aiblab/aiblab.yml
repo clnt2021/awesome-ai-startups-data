@@ -1,0 +1,33 @@
+name: AIBlab
+description: AIBlab builds AI beings that belong to their owners instead of a platform, starting with AIBEVA, which runs on the user's PC.
+source_url: https://aiblab.info
+category: AI Assistants & Chatbots
+tags:
+  - Free Plan
+  - Consumer
+  - Europe
+  - Czech Republic
+featured: false
+location:
+  city: Ostrava
+  country: Czech Republic
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  AIBEVA keeps its memory with the user, shows no ads, needs no subscription and can hold a public identity in a registry. A free trial is offered.
+
+  ## Highlights
+
+  - AIBEVA
+  - Local memory
+  - Public identity registry
+
+  ## Company facts
+
+  - **Website:** [aiblab.info](https://aiblab.info)
+  - **Sector:** AI Assistants & Chatbots
+  - **Headquarters:** Ostrava, Czech Republic
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

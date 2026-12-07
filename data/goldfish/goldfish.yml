@@ -1,0 +1,23 @@
+name: Goldfish
+description: Goldfish remembers a user's work and writes replies in their tone wherever they type, on macOS and Windows.
+source_url: https://goldfish.sh
+category: AI Writing & Content
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  A small memory lives on the device, so people do not have to explain the context each time. It is private by design.
+
+  ## Highlights
+
+  - Tone-matched replies
+  - On-device memory
+  - Works in any app
+
+  ## Company facts
+
+  - **Website:** [goldfish.sh](https://goldfish.sh)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Heard
+description: Heard is a voice layer for macOS that reads out the work of coding agents such as Claude Code and Codex and lets developers answer by speaking.
+source_url: https://heardlabs.ai
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its product Parrot gives spoken updates and lets users choose how much they hear. The engine is open source with local voices, and the Mac app is paid with a 14-day trial.
+
+  ## Highlights
+
+  - Spoken agent updates
+  - Voice replies
+  - Local voices
+
+  ## Company facts
+
+  - **Website:** [heardlabs.ai](https://heardlabs.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

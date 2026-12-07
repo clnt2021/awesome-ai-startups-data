@@ -1,0 +1,34 @@
+name: True Aim
+description: True Aim is a Swiss insurtech that assesses claims against the policy, benchmarks invoices and prepares damage reports with AI.
+source_url: https://trueaim.ai
+category: AI for Finance & Insurance
+tags:
+  - B2B
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Zug
+  country: Switzerland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Outcomes are explainable and arrive in minutes, with the claims team keeping the final decision.
+
+  ## Highlights
+
+  - Coverage check
+  - Invoice benchmarking
+  - Damage reports
+  - Data extraction
+
+  ## Company facts
+
+  - **Website:** [trueaim.ai](https://trueaim.ai)
+  - **Sector:** AI for Finance & Insurance
+  - **Headquarters:** Zug, Switzerland
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

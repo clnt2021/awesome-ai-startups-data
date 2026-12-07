@@ -1,0 +1,24 @@
+name: Vibe Buddy
+description: Vibe Buddy is a tiny desk robot that displays the task status and remaining usage limits of Codex, Claude Code and Cursor.
+source_url: https://vibebuddy.sh
+category: AI Coding & Software Development
+tags:
+  - Hardware
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It sits on the desk so developers can see how much AI usage they have left while they work.
+
+  ## Highlights
+
+  - Usage limit display
+  - Task status
+  - Desk robot
+
+  ## Company facts
+
+  - **Website:** [vibebuddy.sh](https://vibebuddy.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

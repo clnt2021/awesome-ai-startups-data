@@ -1,0 +1,24 @@
+name: TalorData
+description: TalorData offers a search results API covering Google, Bing, Yandex and DuckDuckGo, whether feeding AI agents or RAG pipelines, tracking SEO or analyzing competitors.
+source_url: https://www.talordata.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It returns structured search data, with video data as an additional product. A free trial with sample responses is offered after signup.
+
+  ## Highlights
+
+  - Multi-engine SERP API
+  - Video data
+  - Structured search data
+
+  ## Company facts
+
+  - **Website:** [talordata.com](https://www.talordata.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

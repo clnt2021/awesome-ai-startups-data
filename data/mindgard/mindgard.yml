@@ -1,0 +1,27 @@
+name: Mindgard
+description: Mindgard provides AI red teaming and security tools to discover, assess and attack-test AI models, agents and applications.
+source_url: https://mindgard.ai
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The platform surfaces what an AI is able to do before an attacker finds out, and shows defensive gaps.
+
+  ## Highlights
+
+  - AI red teaming
+  - AI discovery
+  - Risk visibility
+
+  ## Company facts
+
+  - **Website:** [mindgard.ai](https://mindgard.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

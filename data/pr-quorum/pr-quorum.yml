@@ -1,0 +1,24 @@
+name: PR Quorum
+description: PR Quorum is a GitHub App that reviews every pull request with a group of AI reviewers, each focused on one area, and posts a single advisory review.
+source_url: https://prquorum.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Reviewers cover areas such as correctness, security and architecture. Duplicate and low-confidence findings are filtered out, and the model used can be routed by configuration. Users sign in with GitHub and can start free.
+
+  ## Highlights
+
+  - Specialist AI reviewers
+  - Noise filtering
+  - Model routing
+  - Advisory review
+
+  ## Company facts
+
+  - **Website:** [prquorum.com](https://prquorum.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

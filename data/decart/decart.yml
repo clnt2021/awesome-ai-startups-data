@@ -1,0 +1,32 @@
+name: Decart
+description: Decart is an AI lab building real-time world models and live video models that respond with millisecond latency.
+source_url: https://www.decart.ai
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - Middle East
+  - Israel
+featured: false
+location:
+  city: Tel Aviv
+  country: Israel
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its Lucy model changes live video with style transfer, character swaps and environment changes, and Oasis is its world model. Docs and research are published.
+
+  ## Highlights
+
+  - Real-time world models
+  - Lucy live video
+  - Oasis
+
+  ## Company facts
+
+  - **Website:** [decart.ai](https://www.decart.ai)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Tel Aviv, Israel
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

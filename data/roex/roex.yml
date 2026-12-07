@@ -1,0 +1,34 @@
+name: RoEx
+description: RoEx mixes and masters music with AI from uploaded stems, aimed at independent artists, producers and content creators.
+source_url: https://www.roexaudio.com
+category: AI Music
+tags:
+  - Free Plan
+  - API
+  - Enterprise
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: London
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Users can try it free and pay when they download. Enterprise and developer options exist.
+
+  ## Highlights
+
+  - Automated mixing
+  - Mastering
+  - Stem upload
+
+  ## Company facts
+
+  - **Website:** [roexaudio.com](https://www.roexaudio.com)
+  - **Sector:** AI Music
+  - **Headquarters:** London, United Kingdom
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

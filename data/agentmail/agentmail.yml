@@ -1,0 +1,25 @@
+name: AgentMail
+description: AgentMail is email infrastructure that gives each AI agent its own inbox for sending, receiving and acting on email at scale.
+source_url: https://agentmail.to
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Developers use an API to create inboxes, with a free start and enterprise options.
+
+  ## Highlights
+
+  - Agent inboxes
+  - Email API
+  - Send and receive
+
+  ## Company facts
+
+  - **Website:** [agentmail.to](https://agentmail.to)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: lean-ctx
+description: lean-ctx is a context gateway and MCP server that cuts the token cost of AI coding agents by controlling what reaches the model.
+source_url: https://leanctx.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It selects relevant context, compresses code with syntax-tree awareness, caches sessions and shortens shell output. Developers plug it into their coding agents. The project is open source.
+
+  ## Highlights
+
+  - Session caching
+  - Syntax-aware compression
+  - Shell output patterns
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [leanctx.com](https://leanctx.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

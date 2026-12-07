@@ -1,0 +1,31 @@
+name: LlamaIndex
+description: LlamaIndex makes a framework for connecting LLM apps to external data, and LlamaParse, a platform that parses and extracts data from documents.
+source_url: https://www.llamaindex.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  LlamaParse converts PDFs, spreadsheets and other complicated files into context that AI can use. The open source framework supports retrieval-augmented generation.
+
+  ## Highlights
+
+  - LlamaParse
+  - Document extraction
+  - RAG framework
+
+  ## Company facts
+
+  - **Website:** [llamaindex.ai](https://www.llamaindex.ai)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** United States
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,35 @@
+name: Flappie
+description: Flappie makes a cat flap with AI prey detection that keeps mice and other prey out of the home and shows owners what their cat is up to.
+source_url: https://www.flappiedoors.com
+category: AI for Science, Industry & Climate
+tags:
+  - Hardware
+  - Mobile App
+  - Consumer
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Freienbach
+  country: Switzerland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It comes with an app, cat identification and accessories.
+
+  ## Highlights
+
+  - Prey detection
+  - Cat ID
+  - Companion app
+
+  ## Company facts
+
+  - **Website:** [flappiedoors.com](https://www.flappiedoors.com)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Freienbach, Switzerland
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

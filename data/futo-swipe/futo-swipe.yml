@@ -1,0 +1,26 @@
+name: FUTO Swipe
+description: FUTO Swipe is a set of small open models that interpret swipe typing on a touch keyboard.
+source_url: https://swipe.futo.tech
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Mobile App
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The models run on-device in FUTO Keyboard, an offline Android keyboard, and can be downloaded for use in other projects. A web demo runs them on a server.
+
+  ## Highlights
+
+  - Swipe typing models
+  - On-device inference
+  - Downloadable models
+
+  ## Company facts
+
+  - **Website:** [swipe.futo.tech](https://swipe.futo.tech)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

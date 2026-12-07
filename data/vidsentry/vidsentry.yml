@@ -1,0 +1,29 @@
+name: VidSentry
+description: VidSentry is a South African AI video moderation platform that flags harmful content, slurs and hate speech live.
+source_url: https://vidsentry.com
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+  - Africa
+  - South Africa
+featured: false
+location:
+  city: Cape Town
+  country: South Africa
+markdown: |
+  ## Overview
+
+  It is built to handle regional and cultural nuance in speech.
+
+  ## Highlights
+
+  - Video moderation
+  - Hate speech detection
+  - Real-time detection
+
+  ## Company facts
+
+  - **Website:** [vidsentry.com](https://vidsentry.com)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Cape Town, South Africa
+updated_at: 2026-12-07 17:45

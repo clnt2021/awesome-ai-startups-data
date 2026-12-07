@@ -1,0 +1,26 @@
+name: Octomind
+description: Octomind is an open-source AI coding agent and agent runtime packaged as one binary that works with any model from the terminal to CI to the cloud.
+source_url: https://octomind.run
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Agents are files the user owns, with guardrails in place of approval popups. A cloud product runs agents on a chosen machine while the laptop is closed.
+
+  ## Highlights
+
+  - Coding agent
+  - Portable agents
+  - Cloud agents
+  - Guardrails
+
+  ## Company facts
+
+  - **Website:** [octomind.run](https://octomind.run)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

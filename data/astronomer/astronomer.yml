@@ -1,0 +1,31 @@
+name: Astronomer
+description: Astronomer runs Apache Airflow, the workflow orchestrator for data, machine learning and AI pipelines, through its managed Astro platform.
+source_url: https://www.astronomer.io
+category: AI Developer Platforms & APIs
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+markdown: |
+  ## Overview
+
+  Astro helps teams build, run and observe pipelines at scale, with several deployment choices.
+
+  ## Highlights
+
+  - Managed Airflow
+  - Pipeline observability
+  - AI orchestration
+
+  ## Company facts
+
+  - **Website:** [astronomer.io](https://www.astronomer.io)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2015
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: cloro
+description: cloro is an API that returns answers from AI engines such as ChatGPT, Gemini, Meta AI and the AI modes of Google and Bing, plus regular Google and Bing results.
+source_url: https://cloro.dev
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Answers arrive in markdown along with their sources and citations.
+
+  ## Highlights
+
+  - AI answer API
+  - Search API
+  - Citations
+
+  ## Company facts
+
+  - **Website:** [cloro.dev](https://cloro.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

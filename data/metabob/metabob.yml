@@ -1,0 +1,23 @@
+name: Metabob
+description: Metabob is a real-time code analysis engine that runs alongside generative AI coding tools to find hidden errors before code is merged.
+source_url: https://metabob.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Coding agents can connect to its intelligence layer for proactive debugging and standards enforcement. It has docs and pricing plans.
+
+  ## Highlights
+
+  - Code analysis
+  - Proactive debugging
+  - Coding agent integration
+
+  ## Company facts
+
+  - **Website:** [metabob.com](https://metabob.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,28 @@
+name: twinny
+description: twinny is a VS Code extension, free and open source, providing code completion, chat, inline edits and code review on models the user runs.
+source_url: https://twinny.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It connects to LM Studio, Ollama, llama.cpp or any server compatible with the OpenAI API, and has a team gateway. It sends no telemetry.
+
+  ## Highlights
+
+  - Code completion
+  - Chat
+  - Code review
+  - Local models
+
+  ## Company facts
+
+  - **Website:** [twinny.dev](https://twinny.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

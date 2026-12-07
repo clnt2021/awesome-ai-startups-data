@@ -1,0 +1,25 @@
+name: Hyperbrowser
+description: Hyperbrowser gives AI agents remote Chrome sessions, isolated microVM sandboxes and APIs that return web data.
+source_url: https://hyperbrowser.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers launch a browser or sandbox in a single call and attach their own automation or agent, including Playwright and Puppeteer. Extras include proxy support, solving captchas and replaying sessions. Pricing and documentation are public.
+
+  ## Highlights
+
+  - Cloud browsers
+  - Sandboxes
+  - Web data APIs
+  - Session recording
+
+  ## Company facts
+
+  - **Website:** [hyperbrowser.ai](https://hyperbrowser.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

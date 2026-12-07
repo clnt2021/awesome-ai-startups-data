@@ -1,0 +1,26 @@
+name: Autobound
+description: Autobound is a B2B signal intelligence provider with hundreds of buying signals, used to find and personalize outreach to prospects.
+source_url: https://www.autobound.ai
+category: AI for Sales & Revenue
+tags:
+  - API
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Data comes through a REST API, file delivery or licensing. It also generates personalized sales emails and openers from news, job changes and shared experiences.
+
+  ## Highlights
+
+  - Signal database
+  - Alerts
+  - REST API
+  - Personalized emails
+
+  ## Company facts
+
+  - **Website:** [autobound.ai](https://www.autobound.ai)
+  - **Sector:** AI for Sales & Revenue
+updated_at: 2026-12-07 17:45

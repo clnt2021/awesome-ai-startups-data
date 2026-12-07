@@ -1,0 +1,28 @@
+name: Langfuse
+description: Langfuse is an open source platform for tracing, evaluating and improving AI agents and LLM apps.
+source_url: https://langfuse.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It offers observability, prompt management, metrics, datasets and a playground, plus an AI gateway. It integrates with LangChain, LlamaIndex and the OpenAI SDK.
+
+  ## Highlights
+
+  - Observability
+  - Evaluation
+  - Prompt management
+  - AI gateway
+
+  ## Company facts
+
+  - **Website:** [langfuse.com](https://langfuse.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

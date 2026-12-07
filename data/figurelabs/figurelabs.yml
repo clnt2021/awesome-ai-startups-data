@@ -1,0 +1,25 @@
+name: FigureLabs
+description: FigureLabs lets researchers turn a text description or a sketch into a vector scientific figure ready for a paper.
+source_url: https://www.figurelabs.ai
+category: AI Image Generation & Editing
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Tools cover turning text or an image into a figure, and vectorizing existing artwork, on the web and through an API and MCP. A free start is offered.
+
+  ## Highlights
+
+  - Text-to-figure
+  - Image-to-figure
+  - Vectorization
+  - API and MCP
+
+  ## Company facts
+
+  - **Website:** [figurelabs.ai](https://www.figurelabs.ai)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

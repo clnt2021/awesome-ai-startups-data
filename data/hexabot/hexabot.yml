@@ -1,0 +1,27 @@
+name: Hexabot
+description: Hexabot is a self-hostable, open-source platform for building AI agents and workflows that converse, act and keep memory across channels.
+source_url: https://hexabot.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports MCP tools, several languages and custom extensions, and keeps data under the user's control.
+
+  ## Highlights
+
+  - Agent and workflow builder
+  - MCP tools
+  - Multi-channel chat
+  - Custom extensions
+
+  ## Company facts
+
+  - **Website:** [hexabot.ai](https://hexabot.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

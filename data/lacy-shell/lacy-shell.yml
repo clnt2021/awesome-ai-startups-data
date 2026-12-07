@@ -1,0 +1,25 @@
+name: Lacy Shell
+description: Lacy Shell is an open source plugin for ZSH and Bash that tells shell commands from plain language and sends questions to an AI agent such as Claude Code or Gemini CLI.
+source_url: https://lacy.sh
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Commands run normally in the terminal, while questions route to the user's chosen AI.
+
+  ## Highlights
+
+  - Command detection
+  - Natural language routing
+  - Agent integration
+
+  ## Company facts
+
+  - **Website:** [lacy.sh](https://lacy.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,22 @@
+name: Rapidpages
+description: Rapidpages generates landing pages and interface code in React and Tailwind CSS from a text description.
+source_url: https://rapidpages.com
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  Developers and designers describe the page they need and get editable front-end code to use in their own projects.
+
+  ## Highlights
+
+  - React code generation
+  - Tailwind CSS output
+  - Landing pages
+
+  ## Company facts
+
+  - **Website:** [rapidpages.com](https://rapidpages.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: TextRazor
+description: TextRazor is a natural language processing API that analyzes text, with client libraries for Python, PHP and Java.
+source_url: https://www.textrazor.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers extract meaning from text through a REST API, a custom logic engine and an online demo.
+
+  ## Highlights
+
+  - Text analysis API
+  - Custom logic engine
+  - Client libraries
+
+  ## Company facts
+
+  - **Website:** [textrazor.com](https://www.textrazor.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

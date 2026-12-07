@@ -1,0 +1,24 @@
+name: AgentOps
+description: AgentOps is a developer platform for tracing, debugging and deploying AI agents and LLM apps.
+source_url: https://www.agentops.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It provides agent observability that works with OpenAI, CrewAI, Autogen and many other models and frameworks.
+
+  ## Highlights
+
+  - Agent tracing
+  - Debugging
+  - Observability dashboard
+
+  ## Company facts
+
+  - **Website:** [agentops.ai](https://www.agentops.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

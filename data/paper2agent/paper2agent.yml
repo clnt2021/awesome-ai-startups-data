@@ -1,0 +1,24 @@
+name: Paper2Agent
+description: Paper2Agent converts research papers and their code into tested MCP servers and AI agents people can interact with.
+source_url: https://paper2agent.ai
+category: AI Search & Research
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Researchers can turn published methods into agents that others can query and run. The project is open source.
+
+  ## Highlights
+
+  - Paper-to-agent conversion
+  - MCP servers
+
+  ## Company facts
+
+  - **Website:** [paper2agent.ai](https://paper2agent.ai)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

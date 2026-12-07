@@ -1,0 +1,30 @@
+name: Hailo
+description: Hailo makes AI processors for edge devices, including the Hailo-8 and Hailo-8L accelerators and M.2 and PCIe modules.
+source_url: https://hailo.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Middle East
+  - Israel
+featured: false
+location:
+  city: Tel Aviv
+  country: Israel
+markdown: |
+  ## Overview
+
+  The chips run AI workloads on devices instead of in the cloud.
+
+  ## Highlights
+
+  - Hailo-8 accelerator
+  - Hailo-8L
+  - M.2 modules
+
+  ## Company facts
+
+  - **Website:** [hailo.ai](https://hailo.ai)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Tel Aviv, Israel
+  - **Founded:** 2017
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: fal
+description: fal is a developer platform to access and run generation models for images, video, audio and 3D through APIs and serverless GPUs.
+source_url: https://fal.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It hosts more than a thousand models for generative media and offers serverless compute and enterprise plans.
+
+  ## Highlights
+
+  - Model APIs
+  - Serverless GPUs
+  - Generative media models
+
+  ## Company facts
+
+  - **Website:** [fal.ai](https://fal.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

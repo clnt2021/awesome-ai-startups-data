@@ -1,0 +1,25 @@
+name: Context Data
+description: Context Data is a research lab that develops open source infrastructure so AI systems can work with real data.
+source_url: https://contextdata.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its focus is controlled data access, careful evaluation and complete traceability. The first release is called InterLock.
+
+  ## Highlights
+
+  - Governed data access
+  - Evaluation
+  - Traceability
+
+  ## Company facts
+
+  - **Website:** [contextdata.ai](https://contextdata.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Elentaria
+description: Elentaria is an AI automation system for commercial operations, covering order handling, procurement and quote-to-cash around a company's own rules and approvals.
+source_url: https://elentaria.ai
+category: AI Agents & Automation
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It turns orders and purchase orders arriving by email or PDF into ERP entries and tracks supplier confirmations and late orders. It is aimed at business-to-business companies.
+
+  ## Highlights
+
+  - Order handling
+  - Procurement
+  - Quote-to-cash
+
+  ## Company facts
+
+  - **Website:** [elentaria.ai](https://elentaria.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: space ocr
+description: space ocr is an API that reads document photos, such as receipts, invoices and forms, and returns typed JSON, with built-in checks that flag which values need review.
+source_url: https://space-ocr.com
+category: AI Data & Analytics
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  A single request that names the fields wanted returns the values, each with the coordinates where it was read. No training or processor setup is needed.
+
+  ## Highlights
+
+  - Field extraction
+  - Built-in verification
+  - JSON output
+
+  ## Company facts
+
+  - **Website:** [space-ocr.com](https://space-ocr.com)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

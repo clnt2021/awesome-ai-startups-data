@@ -1,0 +1,29 @@
+name: VoiceStudio
+description: VoiceStudio, formerly OmniVoice Studio, is an open-source local studio for voice cloning, voice design and video dubbing in up to 646 languages.
+source_url: https://voicestudio.sh
+category: AI Voice & Speech
+tags:
+  - Open Source
+  - Free Plan
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Everything runs on the user's machine with no account. It also offers dictation, narration and transcription, with a local API and MCP, plus a cloud tier.
+
+  ## Highlights
+
+  - Voice cloning
+  - Video dubbing
+  - Dictation
+  - Local API
+
+  ## Company facts
+
+  - **Website:** [voicestudio.sh](https://voicestudio.sh)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

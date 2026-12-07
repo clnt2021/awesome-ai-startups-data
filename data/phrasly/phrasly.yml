@@ -1,0 +1,30 @@
+name: Phrasly
+description: Phrasly is an AI tool that rewrites text so it reads as human-written.
+source_url: https://phrasly.ai
+category: AI Writing & Content
+tags:
+  - Consumer
+  - North America
+  - United States
+featured: false
+location:
+  city: San Diego
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Writers paste in text and get a humanized version back in the browser.
+
+  ## Highlights
+
+  - Text humanizer
+
+  ## Company facts
+
+  - **Website:** [phrasly.ai](https://phrasly.ai)
+  - **Sector:** AI Writing & Content
+  - **Headquarters:** San Diego, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

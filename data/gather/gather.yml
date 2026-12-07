@@ -1,0 +1,23 @@
+name: Gather
+description: Gather is a visual reference manager for designers that stores screenshots, images and links, tags them automatically and finds them from a natural description.
+source_url: https://gatherit.app
+category: AI Design & 3D
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It hands the right reference to AI tools such as Claude, v0 or Cursor. The library is private to each user.
+
+  ## Highlights
+
+  - Automatic tagging
+  - Search by description
+  - AI tool handoff
+
+  ## Company facts
+
+  - **Website:** [gatherit.app](https://gatherit.app)
+  - **Sector:** AI Design & 3D
+updated_at: 2026-12-07 17:45

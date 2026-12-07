@@ -1,0 +1,29 @@
+name: Andi
+description: Andi is an AI search engine that answers questions directly in a chat style instead of returning only a list of links.
+source_url: https://andisearch.com
+category: AI Search & Research
+tags:
+  - Consumer
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  Users type a query and get a conversational answer, as if asking a knowledgeable friend. It is a consumer search product run through the web.
+
+  ## Highlights
+
+  - AI answers
+  - Chat-style search
+
+  ## Company facts
+
+  - **Website:** [andisearch.com](https://andisearch.com)
+  - **Sector:** AI Search & Research
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

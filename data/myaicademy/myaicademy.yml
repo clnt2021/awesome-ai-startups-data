@@ -1,0 +1,24 @@
+name: myAIcademy
+description: myAIcademy is an enterprise AI training platform that gives each employee a personal learning path based on their role, tools and goals.
+source_url: https://www.myaicademy.com
+category: AI for Education
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Paths are refreshed every 72 hours, and managers track progress in an admin dashboard.
+
+  ## Highlights
+
+  - Personalized AI learning paths
+  - Admin dashboard
+  - Role-based training
+
+  ## Company facts
+
+  - **Website:** [myaicademy.com](https://www.myaicademy.com)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

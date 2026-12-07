@@ -1,0 +1,27 @@
+name: Kiln
+description: Kiln is an AI workbench for building, testing and tuning AI systems, with tools for evaluation, retrieval, agents, synthetic data and fine-tuning.
+source_url: https://kiln.app
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is a free desktop app paired with an open-source library. Generating synthetic data needs no code, and teams can share datasets and optimize prompts.
+
+  ## Highlights
+
+  - Evals
+  - Synthetic data generation
+  - Fine-tuning
+  - Prompt optimization
+
+  ## Company facts
+
+  - **Website:** [kiln.app](https://kiln.app)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

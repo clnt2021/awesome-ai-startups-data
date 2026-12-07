@@ -1,0 +1,25 @@
+name: Opposable
+description: "Opposable gives AI agents control of a real phone: they open apps, view the screen, press and type while signed in as the user."
+source_url: https://getopposable.com
+category: AI Agents & Automation
+tags:
+  - Free Plan
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Agents such as Claude, ChatGPT and Codex connect over MCP, on Android and on iPhone via a Mac. It is free on Android.
+
+  ## Highlights
+
+  - Phone control for agents
+  - Screen reading
+  - Tap and type
+  - MCP support
+
+  ## Company facts
+
+  - **Website:** [getopposable.com](https://getopposable.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

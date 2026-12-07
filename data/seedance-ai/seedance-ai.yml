@@ -1,0 +1,23 @@
+name: Seedance AI
+description: Seedance AI is a toolkit for generating AI video, images and voiceovers, with image editing and region edit tools.
+source_url: https://seedance.ai
+category: AI Video
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Its video model takes several kinds of input and supports lip sync and 2K output.
+
+  ## Highlights
+
+  - AI video generation
+  - Image generator and editor
+  - Voiceovers
+
+  ## Company facts
+
+  - **Website:** [seedance.ai](https://seedance.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

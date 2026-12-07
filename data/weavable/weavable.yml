@@ -1,0 +1,23 @@
+name: Weavable
+description: Weavable supplies AI agents with lasting, current work context drawn from the tools a company already runs on.
+source_url: https://weavable.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is infrastructure for agents that need up-to-date company information.
+
+  ## Highlights
+
+  - Persistent agent context
+  - Tool integrations
+
+  ## Company facts
+
+  - **Website:** [weavable.ai](https://weavable.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,21 @@
+name: Fourier
+description: Fourier is a Chinese robotics company known for its GR-1 humanoid robot.
+source_url: https://www.fftai.com
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+featured: false
+markdown: |
+  ## Overview
+
+  The company builds robots intended to improve daily life, including humanoids.
+
+  ## Highlights
+
+  - GR-1 humanoid robot
+
+  ## Company facts
+
+  - **Website:** [fftai.com](https://www.fftai.com)
+  - **Sector:** AI Robotics & Autonomous Systems
+updated_at: 2026-12-07 17:45

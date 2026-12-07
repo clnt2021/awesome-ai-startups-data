@@ -1,0 +1,33 @@
+name: Alva Labs
+description: Alva Labs makes hiring software and validated assessments, covering sourcing, screening, testing and interviews in one system with an agent for repeat tasks.
+source_url: https://www.alvalabs.io
+category: AI for HR & Recruiting
+tags:
+  - B2B
+  - Europe
+  - Sweden
+featured: false
+location:
+  city: Stockholm
+  country: Sweden
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Assessments include logic and personality tests, and the system includes an applicant tracking layer and communication follow-up.
+
+  ## Highlights
+
+  - Candidate assessments
+  - Agentic hiring
+  - Applicant tracking
+  - Interviews
+
+  ## Company facts
+
+  - **Website:** [alvalabs.io](https://www.alvalabs.io)
+  - **Sector:** AI for HR & Recruiting
+  - **Headquarters:** Stockholm, Sweden
+  - **Founded:** 2017
+updated_at: 2026-12-07 17:45

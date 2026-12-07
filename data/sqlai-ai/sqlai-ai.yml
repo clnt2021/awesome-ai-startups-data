@@ -1,0 +1,24 @@
+name: SQLAI.ai
+description: SQLAI.ai generates, optimizes, validates and explains SQL queries with schema-aware AI.
+source_url: https://sqlai.ai
+category: AI Data & Analytics
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Users can begin from an everyday question, an underperforming query or SQL they want checked. The product was formerly known as AIHelperBot and has a free start.
+
+  ## Highlights
+
+  - SQL generation
+  - Query optimization
+  - SQL validation
+  - Explanations
+
+  ## Company facts
+
+  - **Website:** [sqlai.ai](https://sqlai.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

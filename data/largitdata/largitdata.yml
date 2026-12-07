@@ -1,0 +1,35 @@
+name: LargitData
+description: LargitData offers enterprise intelligence and risk AI, with InfoMiner for monitoring, social data APIs, the RAGi agent platform and AIMochi notes.
+source_url: https://www.largitdata.com
+category: AI Data & Analytics
+tags:
+  - Enterprise
+  - B2B
+  - API
+  - Asia
+  - Taiwan
+featured: false
+location:
+  city: Taipei
+  country: Taiwan
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  The social data API covers platforms such as Weibo, Xiaohongshu, Douyin and Threads. It also offers OCR, speech to text, on-premise deployment and AI video analysis.
+
+  ## Highlights
+
+  - InfoMiner
+  - Social media API
+  - RAGi agent platform
+  - OCR and ASR
+
+  ## Company facts
+
+  - **Website:** [largitdata.com](https://www.largitdata.com)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** Taipei, Taiwan
+  - **Founded:** 2014
+updated_at: 2026-12-07 17:45

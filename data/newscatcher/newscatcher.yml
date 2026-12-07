@@ -1,0 +1,25 @@
+name: NewsCatcher
+description: NewsCatcher provides search APIs over the web and news, for enterprise teams and AI agents, including CatchAll, which compiles structured data collections from public web pages.
+source_url: https://newscatcherapi.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its Agent API and News API return enriched news data and search results. A free start is available.
+
+  ## Highlights
+
+  - Agent API
+  - News API
+  - Structured web datasets
+
+  ## Company facts
+
+  - **Website:** [newscatcherapi.com](https://newscatcherapi.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

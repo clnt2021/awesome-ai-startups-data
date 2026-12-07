@@ -1,0 +1,32 @@
+name: IntelliSemantic
+description: IntelliSemantic is an R&D company in AI and natural language processing whose product MyIntelliPatent analyzes patents.
+source_url: https://intellisemantic.com
+category: AI Search & Research
+tags:
+  - B2B
+  - Europe
+  - Italy
+featured: false
+location:
+  city: Rivoli
+  country: Italy
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It provides semantic solutions for text and data analysis and shares results through teaching and publishing.
+
+  ## Highlights
+
+  - MyIntelliPatent
+  - Patent analysis
+  - Semantic text analysis
+
+  ## Company facts
+
+  - **Website:** [intellisemantic.com](https://intellisemantic.com)
+  - **Sector:** AI Search & Research
+  - **Headquarters:** Rivoli, Italy
+  - **Founded:** 2005
+updated_at: 2026-12-07 17:45

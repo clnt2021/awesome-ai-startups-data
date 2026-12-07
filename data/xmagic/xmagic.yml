@@ -1,0 +1,25 @@
+name: xMagic
+description: xMagic is a private conversational AI for enterprises that lets staff ask questions over company documents and share the answers.
+source_url: https://www.xmagic.ai
+category: AI Assistants & Chatbots
+tags:
+  - Enterprise
+  - Self-Hosted
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is built around on-premise deployment and a knowledge base, with document question answering as the main use. It is aimed at organizations that want AI access to internal information while keeping it private.
+
+  ## Highlights
+
+  - Document Q&A
+  - Private conversational AI
+  - Knowledge base
+
+  ## Company facts
+
+  - **Website:** [xmagic.ai](https://www.xmagic.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

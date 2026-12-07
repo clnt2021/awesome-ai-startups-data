@@ -1,0 +1,27 @@
+name: Superagent
+description: Superagent is a Mac app for running Claude Code, Codex and Antigravity that costs nothing and is open source, with an embedded browser, iOS Simulator access and isolated git branches.
+source_url: https://superagent.computer
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It also comes with an iPhone app and needs no API key.
+
+  ## Highlights
+
+  - Coding agent workspace
+  - Built-in browser
+  - IOS Simulator
+  - Git worktrees
+
+  ## Company facts
+
+  - **Website:** [superagent.computer](https://superagent.computer)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

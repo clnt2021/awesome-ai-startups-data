@@ -1,0 +1,23 @@
+name: Skyvern
+description: Skyvern uses AI to automate browser workflows, covering logins, form filling and data extraction on any website.
+source_url: https://www.skyvern.com
+category: AI Agents & Automation
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It avoids brittle selectors, so workflows need little maintenance. Developers can build workflows through its product and API.
+
+  ## Highlights
+
+  - Browser automation
+  - Form filling
+  - Data extraction
+
+  ## Company facts
+
+  - **Website:** [skyvern.com](https://www.skyvern.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

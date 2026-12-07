@@ -1,0 +1,24 @@
+name: Synthesized
+description: Synthesized provides test data management and production-faithful test environments for SAP, for banks and for checking AI agents.
+source_url: https://www.synthesized.io
+category: AI Developer Platforms & APIs
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its platform generates safe test data and integrates with tools such as Tricentis Tosca and UiPath. Use cases include upgrade testing for enterprise applications.
+
+  ## Highlights
+
+  - Test data management
+  - SAP testing
+  - AI agent validation
+
+  ## Company facts
+
+  - **Website:** [synthesized.io](https://www.synthesized.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

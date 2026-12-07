@@ -1,0 +1,24 @@
+name: AMiner
+description: AMiner is an AI research assistant built on the GLM model, offering paper search, academic search, deep research, AI reading and scholar profiles.
+source_url: https://www.aminer.cn
+category: AI Search & Research
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It helps produce literature reviews and research reports with real citations. It also provides patent search, literature tracking, a scholar database and an academic API.
+
+  ## Highlights
+
+  - Paper search
+  - AI reading
+  - Deep research
+  - Scholar profiles
+
+  ## Company facts
+
+  - **Website:** [aminer.cn](https://www.aminer.cn)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

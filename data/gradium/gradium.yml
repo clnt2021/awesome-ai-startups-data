@@ -1,0 +1,25 @@
+name: Gradium
+description: Gradium is a voice API for real-time voice agents covering speech synthesis, transcription, voice cloning and voice design.
+source_url: https://gradium.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Streaming transcription includes semantic turn detection that signals when a speaker is done. A free start is offered.
+
+  ## Highlights
+
+  - Text-to-speech
+  - Streaming speech-to-text
+  - Voice cloning
+  - Turn detection
+
+  ## Company facts
+
+  - **Website:** [gradium.ai](https://gradium.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Izlo
+description: "Izlo is a shared workspace for managing AI prompts: teams keep them, refine them, test them and ship them from one place."
+source_url: https://getizlo.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It gathers prompts scattered across code, documents and spreadsheets. A prompt database and blog sit alongside the app.
+
+  ## Highlights
+
+  - Prompt storage
+  - Prompt testing
+  - Prompt deployment
+
+  ## Company facts
+
+  - **Website:** [getizlo.com](https://getizlo.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,29 @@
+name: CHAI
+description: CHAI is an AI platform for characters and stories, with research in conversational generative AI.
+source_url: https://chai-research.com
+category: AI Companions & Characters
+tags:
+  - Consumer
+  - North America
+  - United States
+featured: false
+location:
+  city: Palo Alto
+  country: United States
+markdown: |
+  ## Overview
+
+  It runs its own compute cluster for training and serving its models.
+
+  ## Highlights
+
+  - AI characters
+  - AI stories
+  - Conversational research
+
+  ## Company facts
+
+  - **Website:** [chai-research.com](https://chai-research.com)
+  - **Sector:** AI Companions & Characters
+  - **Headquarters:** Palo Alto, United States
+updated_at: 2026-12-07 17:45

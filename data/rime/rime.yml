@@ -1,0 +1,24 @@
+name: Rime
+description: Rime makes voice models for real-time conversation, with more than 600 voices in over 50 languages.
+source_url: https://www.rime.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Products include text-to-speech models and a speech-to-speech model called Prism, aimed at enterprise voice agents with low latency.
+
+  ## Highlights
+
+  - Text-to-speech
+  - Speech-to-speech
+  - 600+ voices
+
+  ## Company facts
+
+  - **Website:** [rime.ai](https://www.rime.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

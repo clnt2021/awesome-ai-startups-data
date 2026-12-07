@@ -1,0 +1,24 @@
+name: Zero
+description: Zero is a command line tool and plugin for Claude Code that lets AI agents use many outside tools, APIs and services, paid per use, straight from a prompt.
+source_url: https://zero.xyz
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Agents discover services themselves without API keys or configuration. It is free to start.
+
+  ## Highlights
+
+  - Service discovery for agents
+  - Pay per use
+  - CLI and plugin
+
+  ## Company facts
+
+  - **Website:** [zero.xyz](https://zero.xyz)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

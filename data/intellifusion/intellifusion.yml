@@ -1,0 +1,24 @@
+name: Intellifusion
+description: Intellifusion designs AI inference chips and its own neural network processor core IP, focused on running large models efficiently.
+source_url: https://www.intellif.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its GPNPU architecture combines general programmability with dedicated efficiency across several generations. It also offers chip products, solutions and an ecosystem for customers.
+
+  ## Highlights
+
+  - GPNPU architecture
+  - AI inference chips
+  - Neural processor IP
+
+  ## Company facts
+
+  - **Website:** [intellif.com](https://www.intellif.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

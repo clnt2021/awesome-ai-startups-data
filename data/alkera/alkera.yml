@@ -1,0 +1,27 @@
+name: Alkera
+description: Alkera is an agentic data platform that gathers data engineering, analysis and data science in shared workspaces for people and AI agents.
+source_url: https://alkera.ai
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its open-source workspace, Databench, covers notebooks, dashboards, a knowledge base and column-level lineage, with automated maintenance. Paid and enterprise options exist.
+
+  ## Highlights
+
+  - Shared data workspaces
+  - Notebooks and dashboards
+  - Column-level lineage
+  - Knowledge base
+
+  ## Company facts
+
+  - **Website:** [alkera.ai](https://alkera.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

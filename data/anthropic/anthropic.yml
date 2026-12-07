@@ -1,0 +1,30 @@
+name: Anthropic
+description: Anthropic is a safety-focused AI research company that builds the Claude family of models, aiming for dependable, interpretable and steerable systems.
+source_url: https://www.anthropic.com
+category: Foundation Models & AI Labs
+tags:
+  - Consumer
+  - API
+  - North America
+  - United States
+featured: true
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  It is a public benefit corporation that publishes research and policy work next to its products. Users can try Claude directly from its site.
+
+  ## Highlights
+
+  - Claude AI assistant
+  - AI safety research
+
+  ## Company facts
+
+  - **Website:** [anthropic.com](https://www.anthropic.com)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

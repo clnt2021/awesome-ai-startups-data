@@ -1,0 +1,26 @@
+name: Venice
+description: Venice is a private AI service for generating text, images, characters and video without the usual content filters.
+source_url: https://venice.ai
+category: AI Assistants & Chatbots
+tags:
+  - API
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It can be tried free, has an API with docs, and publishes a pricing page. It also has its own token.
+
+  ## Highlights
+
+  - Private chat
+  - Image generation
+  - Video generation
+  - Characters
+
+  ## Company facts
+
+  - **Website:** [venice.ai](https://venice.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

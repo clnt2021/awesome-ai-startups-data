@@ -1,0 +1,26 @@
+name: gstack Meeting
+description: gstack Meeting puts AI specialists, such as a CEO, CSO and QA lead, into a Google Meet call, each speaking and shown as a 3D avatar.
+source_url: https://gstack-meeting.com
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It builds on the open-sourced gstack specialist agents. It is MIT licensed and free.
+
+  ## Highlights
+
+  - Voice agents in Google Meet
+  - 3D avatars
+  - Role-based specialists
+
+  ## Company facts
+
+  - **Website:** [gstack-meeting.com](https://gstack-meeting.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

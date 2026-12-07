@@ -1,0 +1,34 @@
+name: Olares
+description: Olares is a personal cloud operating system, released as open source, for running AI agents and language models locally on hardware the user owns.
+source_url: https://www.olares.com
+category: AI Infrastructure & Compute
+tags:
+  - Open Source
+  - Self-Hosted
+  - Hardware
+  - Asia
+  - Singapore
+featured: false
+location:
+  country: Singapore
+collections:
+  - open-source-ai-companies
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  It is controlled in plain language. The company also sells Olares One, a personal AI cloud device for local models and always-on agents.
+
+  ## Highlights
+
+  - Personal cloud OS
+  - Local LLM hosting
+  - Olares One device
+
+  ## Company facts
+
+  - **Website:** [olares.com](https://www.olares.com)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Singapore
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

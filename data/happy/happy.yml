@@ -1,0 +1,28 @@
+name: Happy
+description: Happy is an open-source workspace that runs several coding agents, among them Claude and Codex, on subscriptions users already hold, with iOS and Android apps.
+source_url: https://happy.engineering
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+  - Mobile App
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs on the user's own machine, with encryption, realtime voice and a shared server for teams. It is free.
+
+  ## Highlights
+
+  - Multi-agent workspace
+  - Mobile apps
+  - Team server
+  - Realtime voice
+
+  ## Company facts
+
+  - **Website:** [happy.engineering](https://happy.engineering)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

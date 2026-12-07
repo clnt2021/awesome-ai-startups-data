@@ -1,0 +1,23 @@
+name: SONOTELLER
+description: SONOTELLER analyzes songs with AI, summarizing lyrics and themes and tagging musical features.
+source_url: https://sonoteller.ai
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload or enter a song and get a summary of what it is about, along with music autotagging.
+
+  ## Highlights
+
+  - Lyrics summaries
+  - Theme extraction
+  - Music autotagging
+
+  ## Company facts
+
+  - **Website:** [sonoteller.ai](https://sonoteller.ai)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

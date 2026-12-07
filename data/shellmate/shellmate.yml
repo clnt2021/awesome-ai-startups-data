@@ -1,0 +1,24 @@
+name: ShellMate
+description: ShellMate is an AI-assisted desktop app for managing SSH hosts and AWS sessions and troubleshooting infrastructure, built for developers, DevOps and SRE teams.
+source_url: https://shellmate.net
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It includes an encrypted vault with cross-device sync and team workspaces. The AI helps investigate infrastructure problems.
+
+  ## Highlights
+
+  - SSH client
+  - Encrypted vault
+  - AWS sessions
+  - AI troubleshooting
+
+  ## Company facts
+
+  - **Website:** [shellmate.net](https://shellmate.net)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

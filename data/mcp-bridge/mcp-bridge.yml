@@ -1,0 +1,24 @@
+name: MCP Bridge
+description: MCP Bridge by AppFactor connects REST, GraphQL, SOAP and gRPC APIs to AI agents by generating Model Context Protocol servers.
+source_url: https://mcp-bridge.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It makes existing enterprise APIs usable by agents without building each integration by hand. A free trial is offered.
+
+  ## Highlights
+
+  - MCP server generation
+  - Multi-protocol API support
+
+  ## Company facts
+
+  - **Website:** [mcp-bridge.ai](https://mcp-bridge.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

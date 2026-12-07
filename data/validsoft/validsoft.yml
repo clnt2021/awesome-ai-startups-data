@@ -1,0 +1,32 @@
+name: ValidSoft
+description: ValidSoft provides voice biometrics, deepfake detection and agentic identity checks for enterprise authentication.
+source_url: https://www.validsoft.com
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Products include Voice Verity for detecting synthetic voices, Voice ID to confirm the right person and VoiceMFA for multi-factor authentication. Solutions cover contact centers.
+
+  ## Highlights
+
+  - Voice biometrics
+  - Deepfake detection
+  - Voice multi-factor authentication
+
+  ## Company facts
+
+  - **Website:** [validsoft.com](https://www.validsoft.com)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** United Kingdom
+  - **Founded:** 2003
+updated_at: 2026-12-07 17:45

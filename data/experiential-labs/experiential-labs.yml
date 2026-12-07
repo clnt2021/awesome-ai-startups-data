@@ -1,0 +1,28 @@
+name: Experiential Labs
+description: Experiential Labs offers an open-source gateway with one OpenAI-compatible API to many models, with failover built in.
+source_url: https://www.experientiallabs.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports bring-your-own-key and self-hosted setups and a marketplace of more than a thousand models. The company also runs fine-tuning and a startup program.
+
+  ## Highlights
+
+  - OpenAI-compatible gateway
+  - Model failover
+  - Fine-tuning
+  - Self-hosted option
+
+  ## Company facts
+
+  - **Website:** [experientiallabs.ai](https://www.experientiallabs.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,33 @@
+name: Labterna
+description: Labterna makes Lena, an AI phone assistant that answers calls for vet clinics and animal hospitals during the hours they choose.
+source_url: https://labterna.com
+category: AI Voice & Speech
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Lena asks questions from the clinic's triage protocol, puts emergencies through to the on-call team and gives other callers advice and a next step.
+
+  ## Highlights
+
+  - AI phone assistant
+  - Triage protocol
+  - Emergency routing
+
+  ## Company facts
+
+  - **Website:** [labterna.com](https://labterna.com)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** Paris, France
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

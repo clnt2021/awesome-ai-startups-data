@@ -1,0 +1,24 @@
+name: Doforu
+description: Doforu is a local-first desktop app that takes a goal, breaks it into subtasks and runs AI sub-agents on them in parallel.
+source_url: https://doforu.ai
+category: AI Agents & Automation
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It supports more than 15 models, skills and MCP, and can use offline local models through Ollama or vLLM.
+
+  ## Highlights
+
+  - Parallel sub-agents
+  - 15+ models
+  - Local models
+  - MCP support
+
+  ## Company facts
+
+  - **Website:** [doforu.ai](https://doforu.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

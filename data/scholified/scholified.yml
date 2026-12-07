@@ -1,0 +1,33 @@
+name: Scholified
+description: Scholified matches students with scholarships, tracks applications and offers mentorship from past winners, free for students.
+source_url: https://www.scholified.com
+category: AI for Education
+tags:
+  - Free Plan
+  - Consumer
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Students build a profile once and see eligible scholarships. It also has a provider side for scholarship organizations.
+
+  ## Highlights
+
+  - Scholarship matching
+  - Application tracking
+  - Winner mentorship
+
+  ## Company facts
+
+  - **Website:** [scholified.com](https://www.scholified.com)
+  - **Sector:** AI for Education
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

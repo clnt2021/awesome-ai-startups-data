@@ -1,0 +1,23 @@
+name: Neutone
+description: Neutone makes AI audio plugins that bring neural audio models into a music production program and play them in real time.
+source_url: https://neutone.jp
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Products include Neutone Morpho and Terra, plus effects such as neu.grains. It is also a community linking AI research and artists.
+
+  ## Highlights
+
+  - Neural audio plugins
+  - Real-time sound morphing
+  - Artist community
+
+  ## Company facts
+
+  - **Website:** [neutone.jp](https://neutone.jp)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

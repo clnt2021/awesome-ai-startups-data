@@ -1,0 +1,25 @@
+name: Ponytail
+description: Ponytail is an open-source plugin and ruleset that pushes AI coding agents to write as little code as will work.
+source_url: https://ponytail.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It installs into coding agents and also adds a review step. Test coverage of risky logic is part of the ruleset.
+
+  ## Highlights
+
+  - Coding agent ruleset
+  - Less code output
+  - Review band
+
+  ## Company facts
+
+  - **Website:** [ponytail.dev](https://ponytail.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

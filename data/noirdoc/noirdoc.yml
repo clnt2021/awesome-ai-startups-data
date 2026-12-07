@@ -1,0 +1,25 @@
+name: Noirdoc
+description: "Noirdoc is a sovereign AI gateway: one API endpoint to many AI models run in Europe, with usage-based billing."
+source_url: https://www.noirdoc.de
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Providers include Azure, Google Vertex and several European hosts. Data processing agreements, confidentiality terms and zero data retention are standard. It also has a beta for chaining models in one call.
+
+  ## Highlights
+
+  - One API for many models
+  - European hosting
+  - Zero data retention
+  - Workflows beta
+
+  ## Company facts
+
+  - **Website:** [noirdoc.de](https://www.noirdoc.de)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

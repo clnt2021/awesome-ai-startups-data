@@ -1,0 +1,25 @@
+name: Picovoice
+description: Picovoice makes AI SDKs that run on the device for voice, language and vision, including speech-to-text, wake word, text-to-speech, translation and OCR.
+source_url: https://picovoice.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Everything runs locally, from phones and browsers to desktops and embedded hardware, so voice data stays private and responses are fast.
+
+  ## Highlights
+
+  - Speech recognition
+  - Wake word
+  - Text-to-speech
+  - OCR
+
+  ## Company facts
+
+  - **Website:** [picovoice.ai](https://picovoice.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

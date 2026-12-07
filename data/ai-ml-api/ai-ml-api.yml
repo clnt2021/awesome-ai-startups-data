@@ -1,0 +1,23 @@
+name: AI/ML API
+description: AI/ML API gives developers hundreds of text, image, video and audio models through a single API, billed together.
+source_url: https://aimlapi.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It also offers agent tools over MCP, and a router that sends easier tasks to cheaper models.
+
+  ## Highlights
+
+  - Model gateway
+  - MCP tools
+  - Model router
+
+  ## Company facts
+
+  - **Website:** [aimlapi.com](https://aimlapi.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

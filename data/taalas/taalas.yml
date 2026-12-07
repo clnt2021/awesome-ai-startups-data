@@ -1,0 +1,22 @@
+name: Taalas
+description: Taalas is building a platform for turning a trained deep learning model into a custom chip fast.
+source_url: https://taalas.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+featured: false
+markdown: |
+  ## Overview
+
+  The idea is to bake a trained model directly into a chip, so the model itself acts as the computer.
+
+  ## Highlights
+
+  - Model-to-silicon platform
+  - Custom AI chips
+
+  ## Company facts
+
+  - **Website:** [taalas.com](https://taalas.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

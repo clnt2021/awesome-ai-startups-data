@@ -1,0 +1,22 @@
+name: Buzzpot
+description: Buzzpot is a macOS app that shows agents from Claude Code, Codex and Grok together on one canvas, with a card per task.
+source_url: https://buzzpot.app
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  Workflows run in order and agents work in parallel in isolated Git branches, across all of a developer's projects.
+
+  ## Highlights
+
+  - Agent canvas
+  - Ordered workflows
+  - Parallel Git branches
+
+  ## Company facts
+
+  - **Website:** [buzzpot.app](https://buzzpot.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

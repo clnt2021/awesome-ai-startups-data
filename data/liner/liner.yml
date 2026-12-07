@@ -1,0 +1,23 @@
+name: Liner
+description: Liner offers AI agents for professionals that search with sources, read academic papers and help write.
+source_url: https://liner.com
+category: AI Search & Research
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Search, research and writing sit in one workflow. It also provides an API and MCP access for developers.
+
+  ## Highlights
+
+  - Sourced search
+  - Academic paper research
+  - Writing assistance
+
+  ## Company facts
+
+  - **Website:** [liner.com](https://liner.com)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

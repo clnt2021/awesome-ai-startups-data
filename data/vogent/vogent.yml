@@ -1,0 +1,23 @@
+name: Vogent
+description: Vogent is one platform for building, testing and deploying AI voice agents, with no-code and developer paths.
+source_url: https://www.vogent.ai
+category: AI Voice & Speech
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It also includes Voicelab for realistic text-to-speech. Docs, pricing and a community Discord are available.
+
+  ## Highlights
+
+  - Voice agent builder
+  - Testing
+  - Text to speech
+
+  ## Company facts
+
+  - **Website:** [vogent.ai](https://www.vogent.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

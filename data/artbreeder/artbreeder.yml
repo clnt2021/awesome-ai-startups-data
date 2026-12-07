@@ -1,0 +1,22 @@
+name: Artbreeder
+description: Artbreeder is a collaborative web tool that makes images with AI by blending and evolving existing pictures.
+source_url: https://www.artbreeder.com
+category: AI Image Generation & Editing
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users browse and combine images together in the browser.
+
+  ## Highlights
+
+  - Image blending
+  - Collaborative creation
+
+  ## Company facts
+
+  - **Website:** [artbreeder.com](https://www.artbreeder.com)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

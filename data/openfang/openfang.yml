@@ -1,0 +1,27 @@
+name: OpenFang
+description: OpenFang is an open-source agent operating system written in Rust, shipped as a single binary.
+source_url: https://openfang.sh
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs autonomous agents called Hands on schedules, with a WASM sandbox, audit trail and taint tracking, and supports many tools, channels and model providers.
+
+  ## Highlights
+
+  - Autonomous Hands
+  - WASM sandbox
+  - Audit trail
+  - Multi-provider models
+
+  ## Company facts
+
+  - **Website:** [openfang.sh](https://openfang.sh)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

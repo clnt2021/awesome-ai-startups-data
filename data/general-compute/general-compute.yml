@@ -1,0 +1,24 @@
+name: General Compute
+description: General Compute runs an inference cloud on alternative chips, aimed at very fast token generation.
+source_url: https://generalcompute.com
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It argues that GPUs are built for training rather than inference, and offers hardware partnerships and models through its cloud.
+
+  ## Highlights
+
+  - Inference cloud
+  - Alternative chips
+  - Fast tokens
+
+  ## Company facts
+
+  - **Website:** [generalcompute.com](https://generalcompute.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

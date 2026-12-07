@@ -1,0 +1,25 @@
+name: Buildermark
+description: Buildermark measures how much of a codebase was written by AI coding agents.
+source_url: https://buildermark.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is open source and local-first. The same studio also makes tools for coding agents, such as a visualizer and a sandbox.
+
+  ## Highlights
+
+  - AI-generated code measurement
+  - Local-first
+
+  ## Company facts
+
+  - **Website:** [buildermark.dev](https://buildermark.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

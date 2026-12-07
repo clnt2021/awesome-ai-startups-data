@@ -1,0 +1,27 @@
+name: Dust
+description: Dust links a company's knowledge, tools and teams so people can create, share and run AI agents across real workflows.
+source_url: https://dust.tt
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Browser Extension
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams pick the model that suits each task, with people in control. It offers a Chrome extension, integrations and department-specific solutions.
+
+  ## Highlights
+
+  - Custom agents
+  - Integrations
+  - Chrome extension
+
+  ## Company facts
+
+  - **Website:** [dust.tt](https://dust.tt)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

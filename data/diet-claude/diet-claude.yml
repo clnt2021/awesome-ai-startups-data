@@ -1,0 +1,24 @@
+name: Diet Claude
+description: Diet Claude is a free Chrome extension that shows a usage meter for Claude, draining as you work and refilling when the session resets.
+source_url: https://www.dietclaude.com
+category: AI Productivity & Workplace
+tags:
+  - Browser Extension
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It helps people who hit Claude's usage limits mid-task see how much allowance is left.
+
+  ## Highlights
+
+  - Usage meter
+  - Session reset tracking
+
+  ## Company facts
+
+  - **Website:** [dietclaude.com](https://www.dietclaude.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

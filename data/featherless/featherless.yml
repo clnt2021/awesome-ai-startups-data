@@ -1,0 +1,23 @@
+name: Featherless
+description: Featherless offers serverless hosting for open large language models, so developers can deploy them without managing servers.
+source_url: https://featherless.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It lists tens of thousands of models for chat, code, reasoning, agents, image reading, text-to-speech and moderation.
+
+  ## Highlights
+
+  - Serverless LLM hosting
+  - Open models
+  - Many model types
+
+  ## Company facts
+
+  - **Website:** [featherless.ai](https://featherless.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

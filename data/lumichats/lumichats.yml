@@ -1,0 +1,23 @@
+name: LumiChats
+description: LumiChats runs AI models entirely offline, with no internet connection, GPU or cloud needed.
+source_url: https://lumichats.com
+category: AI Assistants & Chatbots
+tags:
+  - Self-Hosted
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is a chat app for using language models locally on ordinary hardware.
+
+  ## Highlights
+
+  - Offline chat
+  - No GPU required
+
+  ## Company facts
+
+  - **Website:** [lumichats.com](https://lumichats.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

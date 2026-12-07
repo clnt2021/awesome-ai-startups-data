@@ -1,0 +1,24 @@
+name: CiteMe
+description: CiteMe is a free citation generator that looks up metadata from a DOI, ISBN, link or title and formats it in over 40 styles.
+source_url: https://citeme.app
+category: AI Writing & Content
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It searches academic databases including OpenAlex, PubMed and Semantic Scholar and offers a reference checker. No sign-up is needed.
+
+  ## Highlights
+
+  - Citation generation
+  - Reference checker
+  - Academic database search
+
+  ## Company facts
+
+  - **Website:** [citeme.app](https://citeme.app)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

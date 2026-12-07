@@ -1,0 +1,26 @@
+name: OpenBot
+description: OpenBot is a free, open-source desktop app that lets a group of AI agents work together on the user's machine, using the Grok, Gemini, Claude or ChatGPT plan they already have or their own model.
+source_url: https://openbot.run
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works as a shared workspace for AI teammates, and agents can pay with crypto through an integration.
+
+  ## Highlights
+
+  - Agent team workspace
+  - Bring your own plan
+  - Crypto payments for agents
+
+  ## Company facts
+
+  - **Website:** [openbot.run](https://openbot.run)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

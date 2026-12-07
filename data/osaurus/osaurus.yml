@@ -1,0 +1,28 @@
+name: Osaurus
+description: Osaurus runs AI agents with memory, tools and workflows on a Mac or Windows PC, using local models or connecting to cloud ones.
+source_url: https://osaurus.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Mobile App
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is a native app for macOS and Windows with an iPhone beta. Users keep their own data and choose which models to run.
+
+  ## Highlights
+
+  - AI agents
+  - Memory
+  - Local models
+  - Workflows
+
+  ## Company facts
+
+  - **Website:** [osaurus.ai](https://osaurus.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

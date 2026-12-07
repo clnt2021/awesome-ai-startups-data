@@ -1,0 +1,31 @@
+name: Boston Dynamics
+description: Boston Dynamics builds mobile robots such as Spot, an agile quadruped used for inspection and industrial automation.
+source_url: https://www.bostondynamics.com
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+  - Enterprise
+  - North America
+  - United States
+featured: false
+location:
+  city: Waltham
+  country: United States
+markdown: |
+  ## Overview
+
+  Its line also includes the Atlas humanoid, plus arm and payload add-ons for mobile manipulation. Customers are industrial and security operators.
+
+  ## Highlights
+
+  - Spot quadruped
+  - Atlas humanoid
+  - Mobile manipulation arm
+
+  ## Company facts
+
+  - **Website:** [bostondynamics.com](https://www.bostondynamics.com)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** Waltham, United States
+  - **Founded:** 1992
+updated_at: 2026-12-07 17:45

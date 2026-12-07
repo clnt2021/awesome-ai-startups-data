@@ -1,0 +1,25 @@
+name: HyperAccel
+description: HyperAccel designs the LPU, an AI chip built for running large language models, plus accelerator cards and servers for data centers and enterprises.
+source_url: https://hyperaccel.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its products include the Bertha accelerators, the Forte 55X and the HX-F55X server, along with LPU IP and a developer guide. The aim is more tokens per second at lower power and cost.
+
+  ## Highlights
+
+  - LPU inference chip
+  - Accelerator cards
+  - LLM servers
+
+  ## Company facts
+
+  - **Website:** [hyperaccel.ai](https://hyperaccel.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

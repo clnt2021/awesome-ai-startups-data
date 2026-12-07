@@ -1,0 +1,24 @@
+name: AceTagGen
+description: AceTagGen is a free prompt builder for the Suno AI music generator, with a guided tag builder and a prompt scorer.
+source_url: https://acetaggen.com
+category: AI Music
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It offers structured choices for mood, genre and instruments, a library of verified tags and a research blog, with no signup needed.
+
+  ## Highlights
+
+  - Tag builder
+  - Prompt scorer
+  - Tag library
+
+  ## Company facts
+
+  - **Website:** [acetaggen.com](https://acetaggen.com)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

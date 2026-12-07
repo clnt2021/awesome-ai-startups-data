@@ -1,0 +1,22 @@
+name: SciSpace
+description: SciSpace is an AI research assistant that helps people read and understand scientific papers, including chat with PDFs.
+source_url: https://scispace.com
+category: AI Search & Research
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Researchers and students use it to read and ask questions about scientific literature on the web.
+
+  ## Highlights
+
+  - Paper search
+  - Chat with PDFs
+
+  ## Company facts
+
+  - **Website:** [scispace.com](https://scispace.com)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

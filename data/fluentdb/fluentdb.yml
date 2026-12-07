@@ -1,0 +1,23 @@
+name: FluentDB
+description: FluentDB is a Mac-native client for databases with an AI assistant that turns questions in plain English into SQL for PostgreSQL, MySQL, SQLite and SQL Server.
+source_url: https://fluentdb.ai
+category: AI Data & Analytics
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It targets people who browse and query databases daily and runs natively on Apple Silicon.
+
+  ## Highlights
+
+  - AI SQL generation
+  - Multi-database support
+  - Native Mac app
+
+  ## Company facts
+
+  - **Website:** [fluentdb.ai](https://fluentdb.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

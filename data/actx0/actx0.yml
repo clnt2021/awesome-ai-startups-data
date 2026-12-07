@@ -1,0 +1,23 @@
+name: Actx0
+description: Actx0 is managed memory infrastructure that lets AI agents and apps keep memories across sessions.
+source_url: https://actx0.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It stores session memories and workspace knowledge and retrieves them in milliseconds for production use.
+
+  ## Highlights
+
+  - Session memory
+  - Workspace knowledge
+  - Fast retrieval
+
+  ## Company facts
+
+  - **Website:** [actx0.com](https://actx0.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

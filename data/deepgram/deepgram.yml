@@ -1,0 +1,34 @@
+name: Deepgram
+description: Deepgram offers transcription, voice synthesis and voice agent APIs for developers building enterprise voice applications.
+source_url: https://deepgram.com
+category: AI Voice & Speech
+tags:
+  - API
+  - Enterprise
+  - Open Source
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The platform also includes audio intelligence and transcription tools. It is designed to be easy to integrate and to scale.
+
+  ## Highlights
+
+  - Speech-to-text
+  - Text-to-speech
+  - Voice agent API
+  - Audio intelligence
+
+  ## Company facts
+
+  - **Website:** [deepgram.com](https://deepgram.com)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** San Francisco, United States
+updated_at: 2026-12-07 17:45

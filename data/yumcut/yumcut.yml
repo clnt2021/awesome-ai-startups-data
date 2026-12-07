@@ -1,0 +1,25 @@
+name: YumCut
+description: YumCut generates faceless short videos from a single prompt, adding script, voice, visuals, captions and call-to-action overlays.
+source_url: https://yumcut.com
+category: AI Video
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Videos export in several languages for YouTube Shorts, TikTok, Reels, Snapchat and LinkedIn. An automation API is available.
+
+  ## Highlights
+
+  - Prompt to short video
+  - Captions and CTA overlays
+  - Multi-language export
+  - Automation API
+
+  ## Company facts
+
+  - **Website:** [yumcut.com](https://yumcut.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: CreateOS
+description: CreateOS is a governed layer for taking AI agents into production, with deployment, isolation, monitoring and audit.
+source_url: https://createos.sh
+category: AI Infrastructure & Compute
+tags:
+  - Enterprise
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It runs in the vendor's cloud, the customer's VPC or on premises. Its Sandbox product gives agent builders hardware-isolated sandboxes that start in about 30 milliseconds.
+
+  ## Highlights
+
+  - Agent deployment
+  - Hardware-isolated sandbox
+  - Monitoring and audit
+
+  ## Company facts
+
+  - **Website:** [createos.sh](https://createos.sh)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

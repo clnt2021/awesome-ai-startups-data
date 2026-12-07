@@ -1,0 +1,24 @@
+name: Singlebase
+description: Singlebase is a database and backend platform for AI agents and builders, with scoped data access for agents, MCP connections and OCR that converts documents to Markdown or JSON.
+source_url: https://singlebase.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Formerly SinglebaseCloud, it includes a vector database, document database and authentication to speed up app development.
+
+  ## Highlights
+
+  - Vector database
+  - MCP access
+  - Document OCR
+  - Authentication
+
+  ## Company facts
+
+  - **Website:** [singlebase.io](https://singlebase.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

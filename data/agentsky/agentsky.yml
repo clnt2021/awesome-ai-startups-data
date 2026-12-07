@@ -1,0 +1,24 @@
+name: AgentSky
+description: AgentSky puts a company's coding agents in one place, running tools like Claude Code and Codex on plans the team already has.
+source_url: https://agentsky.dev
+category: AI Agents & Automation
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It adds shared chats and a single API for code, and runs on Mac, in a browser tab or inside Slack. Managed cloud agents are optional.
+
+  ## Highlights
+
+  - Shared agent workspace
+  - Managed agents
+  - API
+
+  ## Company facts
+
+  - **Website:** [agentsky.dev](https://agentsky.dev)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

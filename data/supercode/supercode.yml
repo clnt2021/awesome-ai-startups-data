@@ -1,0 +1,24 @@
+name: Supercode
+description: Supercode is an add-on that cuts token use in Claude, Codex and Cursor and brings a catalog of selected agent skills, repeatable workflows and project context.
+source_url: https://supercode.sh
+category: AI Coding & Software Development
+tags:
+  - Browser Extension
+featured: false
+markdown: |
+  ## Overview
+
+  For Cursor it also adds an Architect Mode, dictation and a prompt improver.
+
+  ## Highlights
+
+  - Token optimization
+  - Agent skills
+  - Reusable workflows
+  - Prompt enhancement
+
+  ## Company facts
+
+  - **Website:** [supercode.sh](https://supercode.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

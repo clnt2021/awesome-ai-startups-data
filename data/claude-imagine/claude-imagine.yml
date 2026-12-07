@@ -1,0 +1,24 @@
+name: Claude Imagine
+description: Claude Imagine is a web application that makes AI images, editing and video creation that can also be added to Claude through MCP.
+source_url: https://claudeimagine.com
+category: AI Image Generation & Editing
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It makes product shots, posters, book covers and video thumbnails, using models such as Nano Banana and GPT Image. It is an independent product with no link to Anthropic.
+
+  ## Highlights
+
+  - Image generation
+  - Image editing
+  - Video creation
+  - MCP integration
+
+  ## Company facts
+
+  - **Website:** [claudeimagine.com](https://claudeimagine.com)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

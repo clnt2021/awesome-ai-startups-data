@@ -1,0 +1,24 @@
+name: Motion
+description: Motion is a video agent from Mosaic that creates and edits videos from a brief, existing footage or a reference.
+source_url: https://motion.so
+category: AI Video
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It focuses on motion design and is offered through a studio, an enterprise plan and an API with MCP support.
+
+  ## Highlights
+
+  - Video creation from a brief
+  - Footage editing
+  - API and MCP
+
+  ## Company facts
+
+  - **Website:** [motion.so](https://motion.so)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

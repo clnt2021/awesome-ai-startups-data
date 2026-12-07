@@ -1,0 +1,23 @@
+name: Splitter.ai
+description: Splitter.ai is an AI audio processing service that separates music into stems.
+source_url: https://splitter.ai
+category: AI Music
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It offers free and paid services, plus an API for developers.
+
+  ## Highlights
+
+  - Stem separation
+  - AI audio processing
+
+  ## Company facts
+
+  - **Website:** [splitter.ai](https://splitter.ai)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

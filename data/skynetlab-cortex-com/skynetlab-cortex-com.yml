@@ -1,0 +1,23 @@
+name: Cortex
+description: Cortex is a hosted semantic memory layer that gives AI models persistent, model-independent context, connected over MCP and available as a ChatGPT connector.
+source_url: https://skynetlab-cortex.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It comes in vertical editions for teams, notes, medicine and law. The memory approach is patent-pending.
+
+  ## Highlights
+
+  - Semantic memory
+  - MCP connection
+  - ChatGPT connector
+
+  ## Company facts
+
+  - **Website:** [skynetlab-cortex.com](https://skynetlab-cortex.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Task Monki
+description: Task Monki is a desktop application, released as open source, for managing coding agents from the first task through to a pull request.
+source_url: https://www.monki.work
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers hand tasks to coding agents, then follow progress, check changes in a local preview, review the code, ask for fixes and publish to GitHub, all in one place.
+
+  ## Highlights
+
+  - Coding agent task management
+  - Local previews
+  - Code review
+  - GitHub publishing
+
+  ## Company facts
+
+  - **Website:** [monki.work](https://www.monki.work)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,29 @@
+name: LiteLLM
+description: LiteLLM is an open-source AI gateway and LLM proxy that sends requests to many model providers behind one OpenAI-compatible interface.
+source_url: https://www.litellm.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It tracks and caps spend, handles authentication and load balancing, and applies guardrails. Teams can self-host it, even in air-gapped setups. It comes from BerriAI.
+
+  ## Highlights
+
+  - Unified LLM API
+  - Spend tracking
+  - Load balancing
+  - Guardrails
+
+  ## Company facts
+
+  - **Website:** [litellm.ai](https://www.litellm.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

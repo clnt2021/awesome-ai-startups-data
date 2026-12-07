@@ -1,0 +1,24 @@
+name: Chat.sh
+description: Chat.sh answers customer questions with an AI chatbot trained on a company's docs, with a help center on its own domain and a shared inbox.
+source_url: https://chat.sh
+category: AI Customer Support & CX
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  When the AI cannot answer, the team steps in from the inbox. A free 7-day trial is offered, and an MCP option exists.
+
+  ## Highlights
+
+  - Docs-based chatbot
+  - Help center
+  - Shared inbox
+
+  ## Company facts
+
+  - **Website:** [chat.sh](https://chat.sh)
+  - **Sector:** AI Customer Support & CX
+updated_at: 2026-12-07 17:45

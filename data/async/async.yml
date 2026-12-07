@@ -1,0 +1,26 @@
+name: Async
+description: Async offers a text-to-speech API with fast response and instant voice cloning, built for voice apps and agents.
+source_url: https://async.com
+category: AI Voice & Speech
+tags:
+  - API
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It supports 15 languages and integrations such as Pipecat, n8n and LiveKit, with a service level guarantee and a free tier. The domain now redirects to async.com.
+
+  ## Highlights
+
+  - Text-to-speech API
+  - Voice cloning
+  - 15 languages
+  - Agent integrations
+
+  ## Company facts
+
+  - **Website:** [async.com](https://async.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

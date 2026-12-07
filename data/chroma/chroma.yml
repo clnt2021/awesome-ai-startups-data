@@ -1,0 +1,26 @@
+name: Chroma
+description: Chroma is an open-source embedding database that developers use as search infrastructure for AI retrieval.
+source_url: https://www.trychroma.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Products include a database, sync and an agent, with docs, a changelog and a community on Discord and GitHub.
+
+  ## Highlights
+
+  - Embedding database
+  - Open-source
+  - Sync
+
+  ## Company facts
+
+  - **Website:** [trychroma.com](https://www.trychroma.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

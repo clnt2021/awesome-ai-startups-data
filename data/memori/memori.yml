@@ -1,0 +1,27 @@
+name: Memori
+description: Memori is agent-native memory infrastructure that turns agent traces into memory so the next run starts with what the last one learned.
+source_url: https://memorilabs.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It targets long-running, tool-heavy agents that repeat the same errors, with governance for the enterprise. It has a benchmark, a trust center and a quality engineering section.
+
+  ## Highlights
+
+  - Agent memory
+  - Trace-to-memory
+  - Enterprise governance
+
+  ## Company facts
+
+  - **Website:** [memorilabs.ai](https://memorilabs.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

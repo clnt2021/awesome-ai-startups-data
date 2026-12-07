@@ -1,0 +1,33 @@
+name: GC AI
+description: GC AI helps in-house legal teams write, check and analyze legal documents using AI.
+source_url: https://gc.ai
+category: AI for Legal
+tags:
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Features include contract intelligence, playbooks, a skill library, automations, a Microsoft Word agent and connectors.
+
+  ## Highlights
+
+  - Contract review
+  - Playbooks
+  - Word agent
+  - Automations
+
+  ## Company facts
+
+  - **Website:** [gc.ai](https://gc.ai)
+  - **Sector:** AI for Legal
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

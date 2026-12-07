@@ -1,0 +1,33 @@
+name: Resseti
+description: Resseti's Setura goes through GCSE maths and physics students' working and compares it with the mark scheme, then shows teachers why each mark was lost.
+source_url: https://resseti.com
+category: AI for Education
+tags:
+  - B2B
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: Cambridge
+  country: United Kingdom
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It separates process errors from knowledge gaps. Schools can book a free pilot.
+
+  ## Highlights
+
+  - Working analysis
+  - Mark scheme comparison
+  - Error diagnosis
+
+  ## Company facts
+
+  - **Website:** [resseti.com](https://resseti.com)
+  - **Sector:** AI for Education
+  - **Headquarters:** Cambridge, United Kingdom
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

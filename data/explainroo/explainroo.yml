@@ -1,0 +1,26 @@
+name: explainroo
+description: explainroo is free and open source, and lets a coding agent such as Claude Code or Codex produce explainer videos and product demos with narration.
+source_url: https://www.explainroo.com
+category: AI Video
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Running it locally needs no API key, and optional outside services use the user's own key or login. It can also record a real app for demos.
+
+  ## Highlights
+
+  - Videos from coding agents
+  - Voiceover
+  - App recording
+
+  ## Company facts
+
+  - **Website:** [explainroo.com](https://www.explainroo.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

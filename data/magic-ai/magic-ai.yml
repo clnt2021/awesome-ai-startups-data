@@ -1,0 +1,24 @@
+name: Magic AI
+description: Magic AI lets teams build chatbots on their own documents and web pages, acting as an AI teammate that knows their projects and company.
+source_url: https://magicai.ai
+category: AI Assistants & Chatbots
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload files or point it at a web page, then chat right away; no coding is needed. A developer API and docs are available.
+
+  ## Highlights
+
+  - Chatbot from own data
+  - File and web page upload
+  - API
+
+  ## Company facts
+
+  - **Website:** [magicai.ai](https://magicai.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

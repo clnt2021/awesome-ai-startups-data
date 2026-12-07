@@ -1,0 +1,22 @@
+name: uithub
+description: uithub converts GitHub repositories into Markdown context that developers can feed to LLMs for coding questions.
+source_url: https://uithub.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Changing one letter in a repo URL returns the text. It offers an API and plans a GitHub dashboard powered by agents.
+
+  ## Highlights
+
+  - Repo to Markdown
+  - LLM context
+
+  ## Company facts
+
+  - **Website:** [uithub.com](https://uithub.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

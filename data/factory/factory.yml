@@ -1,0 +1,26 @@
+name: Factory
+description: Factory makes AI coding agents called Droids that handle coding, testing and shipping for startups and enterprises.
+source_url: https://factory.com
+category: AI Coding & Software Development
+tags:
+  - Enterprise
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  The platform automates repetitive software tasks at scale and is offered with a desktop download and enterprise plans.
+
+  ## Highlights
+
+  - Droids coding agents
+  - Testing automation
+  - Deployment automation
+
+  ## Company facts
+
+  - **Website:** [factory.com](https://factory.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Wingsemitech
+description: Wingsemitech (隼瞻科技) licenses processor IP built on RISC-V and domain-specific architecture, including customizable NPU modules for AI models.
+source_url: https://www.wingsemitech.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its solutions combine its own RISC-V cores, an agile DSA development platform and NPU modules.
+
+  ## Highlights
+
+  - RISC-V processor cores
+  - NPU modules
+  - Processor IP
+
+  ## Company facts
+
+  - **Website:** [wingsemitech.com](https://www.wingsemitech.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

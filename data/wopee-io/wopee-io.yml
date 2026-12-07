@@ -1,0 +1,24 @@
+name: Wopee.io
+description: Wopee.io uses AI agents that crawl a web app from a URL, write test cases, run them in several browsers and repair themselves when the UI changes.
+source_url: https://wopee.io
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It also offers managed testing and visual testing with Playwright and Cypress integration. Free to start.
+
+  ## Highlights
+
+  - AI testing agents
+  - Self-healing tests
+  - Visual regression testing
+
+  ## Company facts
+
+  - **Website:** [wopee.io](https://wopee.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

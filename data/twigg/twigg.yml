@@ -1,0 +1,23 @@
+name: Twigg
+description: Twigg is an API that keeps state for language model conversations. Developers just supply the next message, and Twigg takes care of everything else.
+source_url: https://twigg.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It offers no lock-in and publishes docs and an OpenAPI spec, including a version written for agents.
+
+  ## Highlights
+
+  - Stateful LLM API
+  - OpenAPI spec
+  - No lock-in
+
+  ## Company facts
+
+  - **Website:** [twigg.ai](https://twigg.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

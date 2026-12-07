@@ -1,0 +1,24 @@
+name: Prelint
+description: Prelint checks product specs on every pull request to catch drift, inconsistencies and misalignment before code ships.
+source_url: https://prelint.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It gives each pull request a short decision review and records approved decisions as context for later AI-written code. A free try is offered.
+
+  ## Highlights
+
+  - Pull request decision review
+  - Spec drift detection
+  - Decision records
+
+  ## Company facts
+
+  - **Website:** [prelint.com](https://prelint.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

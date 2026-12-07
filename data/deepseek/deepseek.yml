@@ -1,0 +1,37 @@
+name: DeepSeek
+description: DeepSeek is a Chinese AI lab researching general-purpose foundation models and releasing open models such as DeepSeek-V4 and DeepSeek-R1.
+source_url: https://www.deepseek.com
+category: Foundation Models & AI Labs
+tags:
+  - Open Source
+  - API
+  - Mobile App
+  - Consumer
+  - Asia
+  - China
+featured: true
+location:
+  city: Hangzhou
+  country: China
+collections:
+  - open-source-ai-companies
+  - asian-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  People can chat with it on the web or in a mobile app, and developers connect through an open API platform with docs.
+
+  ## Highlights
+
+  - Open language models
+  - Chat app
+  - API platform
+
+  ## Company facts
+
+  - **Website:** [deepseek.com](https://www.deepseek.com)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Hangzhou, China
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

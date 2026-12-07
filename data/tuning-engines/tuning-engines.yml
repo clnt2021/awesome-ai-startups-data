@@ -1,0 +1,26 @@
+name: Tuning Engines
+description: Tuning Engines is a management system for AI agents and robots that tracks outcomes and cost, enforces policy and routes model calls through a single OpenAI-compatible API.
+source_url: https://www.tuningengines.com
+category: AI Developer Platforms & APIs
+tags:
+  - Enterprise
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It works in proxy or sidecar mode, adds RBAC, approvals, traces and usage inspection, and also serves coding agents as an MCP server.
+
+  ## Highlights
+
+  - Agent cost tracking
+  - Policy enforcement
+  - Model routing
+  - Traces
+
+  ## Company facts
+
+  - **Website:** [tuningengines.com](https://www.tuningengines.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

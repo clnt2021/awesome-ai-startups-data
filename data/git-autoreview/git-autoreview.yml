@@ -1,0 +1,25 @@
+name: Git AutoReview
+description: Git AutoReview is a VS Code extension that reviews pull requests with AI across GitHub, GitLab and Bitbucket, self-hosted editions included.
+source_url: https://gitautoreview.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Users choose Claude, Gemini or GPT and approve every suggestion before it is posted. It supports bring-your-own API keys, security scanning and review profiles, and installs free.
+
+  ## Highlights
+
+  - AI pull request review
+  - Human approval before posting
+  - Bring-your-own API keys
+  - Security scanning
+
+  ## Company facts
+
+  - **Website:** [gitautoreview.com](https://gitautoreview.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

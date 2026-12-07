@@ -1,0 +1,27 @@
+name: goodbye.bg
+description: goodbye.bg is an open-source background remover that cuts out photos in the browser, so images never leave the device.
+source_url: https://goodbye.bg
+category: AI Image Generation & Editing
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It uses on-device models running on WebGPU or WebAssembly, and gives high-resolution transparent PNGs. It needs no account and adds no watermark. It is free.
+
+  ## Highlights
+
+  - In-browser background removal
+  - Transparent PNG export
+  - Batch download
+
+  ## Company facts
+
+  - **Website:** [goodbye.bg](https://goodbye.bg)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

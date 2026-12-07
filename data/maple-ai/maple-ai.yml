@@ -1,0 +1,28 @@
+name: Maple AI
+description: Maple AI, from Maple Privacy Labs, is a private AI chat with encrypted chat, voice and documents.
+source_url: https://maple.ai
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Mobile App
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It has apps for iPhone and Android, a desktop work product and a sovereign version for teams. The project is open source.
+
+  ## Highlights
+
+  - Encrypted chat
+  - Voice and documents
+  - Desktop work agent
+  - Team version
+
+  ## Company facts
+
+  - **Website:** [maple.ai](https://maple.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

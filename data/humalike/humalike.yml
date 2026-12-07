@@ -1,0 +1,23 @@
+name: Humalike
+description: Humalike provides behavioral components for humanlike AI that developers add to their agents with a single API.
+source_url: https://www.humalike.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Use cases include AI NPCs, and the company publishes research on group-chat facilitation and social norms.
+
+  ## Highlights
+
+  - Behavioral components
+  - Single API
+  - AI NPC support
+
+  ## Company facts
+
+  - **Website:** [humalike.ai](https://www.humalike.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

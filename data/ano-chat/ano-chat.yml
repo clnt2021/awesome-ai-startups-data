@@ -1,0 +1,23 @@
+name: Ano.chat
+description: Ano.chat is a Slack alternative for teams that work with AI, running Claude Code in a shell beneath each channel.
+source_url: https://ano.chat
+category: AI Productivity & Workplace
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Anyone can start the agent inside a thread and it shares that thread's context.
+
+  ## Highlights
+
+  - Team chat
+  - Claude Code in threads
+  - Shared context
+
+  ## Company facts
+
+  - **Website:** [ano.chat](https://ano.chat)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

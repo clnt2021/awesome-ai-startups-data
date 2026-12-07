@@ -1,0 +1,32 @@
+name: Jina AI
+description: "Jina AI provides search AI for text and media in many languages: embeddings, rerankers, a web reader, deep search and small language models."
+source_url: https://jina.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Europe
+  - Germany
+featured: false
+location:
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Developers use its APIs and models to build search and retrieval applications.
+
+  ## Highlights
+
+  - Embeddings
+  - Rerankers
+  - Web reader
+  - Deep search
+
+  ## Company facts
+
+  - **Website:** [jina.ai](https://jina.ai)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Germany
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

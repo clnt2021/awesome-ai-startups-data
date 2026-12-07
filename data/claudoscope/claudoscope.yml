@@ -1,0 +1,26 @@
+name: Claudoscope
+description: Claudoscope is a free, open-source macOS viewer for Claude Code sessions with per-message cost and a replay timeline.
+source_url: https://claudoscope.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It catches leaked secrets and runs fully locally, with a menu bar app and a fleet view.
+
+  ## Highlights
+
+  - Session viewer
+  - Cost per message
+  - Secret detection
+
+  ## Company facts
+
+  - **Website:** [claudoscope.com](https://claudoscope.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

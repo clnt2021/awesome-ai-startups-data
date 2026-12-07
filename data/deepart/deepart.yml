@@ -1,0 +1,22 @@
+name: DeepArt
+description: DeepArt is an online tool that uses AI style transfer to turn photos into artworks.
+source_url: https://deepart.io
+category: AI Image Generation & Editing
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users upload a picture and apply an artistic style in the browser.
+
+  ## Highlights
+
+  - Style transfer
+  - Photo to artwork
+
+  ## Company facts
+
+  - **Website:** [deepart.io](https://deepart.io)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

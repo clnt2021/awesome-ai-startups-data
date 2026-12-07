@@ -1,0 +1,24 @@
+name: Grok Video Generator
+description: Grok Video Generator is an independent web app that makes video from a prompt or a reference picture through the Grok Imagine API.
+source_url: https://grokvideogenerator.dev
+category: AI Video
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users pick video settings, and new accounts get trial credits. It also offers image generation and paid plans.
+
+  ## Highlights
+
+  - Text-to-video
+  - Image-to-video
+  - Image generation
+
+  ## Company facts
+
+  - **Website:** [grokvideogenerator.dev](https://grokvideogenerator.dev)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

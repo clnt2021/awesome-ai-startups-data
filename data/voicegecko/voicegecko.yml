@@ -1,0 +1,28 @@
+name: VoiceGecko
+description: VoiceGecko is a free, open-source desktop dictation app that processes speech locally, so transcripts never leave the device.
+source_url: https://www.voicegecko.dev
+category: AI Voice & Speech
+tags:
+  - Open Source
+  - Free Plan
+  - Self-Hosted
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Press a shortcut and speak, and the text lands on the clipboard.
+
+  ## Highlights
+
+  - Local dictation
+  - Clipboard output
+  - Privacy-first
+
+  ## Company facts
+
+  - **Website:** [voicegecko.dev](https://www.voicegecko.dev)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

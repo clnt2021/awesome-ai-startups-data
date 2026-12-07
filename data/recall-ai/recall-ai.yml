@@ -1,0 +1,25 @@
+name: Recall.ai
+description: Recall.ai provides an API for meeting recording, returning transcripts, recordings and metadata taken from Zoom, Google Meet, Microsoft Teams and other platforms.
+source_url: https://recall.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Products include a Meeting Bot API, a Desktop SDK and a Calendar API, with a free start for developers.
+
+  ## Highlights
+
+  - Meeting Bot API
+  - Desktop SDK
+  - Calendar API
+
+  ## Company facts
+
+  - **Website:** [recall.ai](https://recall.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

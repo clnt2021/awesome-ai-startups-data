@@ -1,0 +1,23 @@
+name: Handle
+description: Handle is a visual design tool for web apps that lets developers refine a UI in the browser and land the changes directly in code through their coding agent.
+source_url: https://gethandle.ai
+category: AI Coding & Software Development
+tags:
+  - Browser Extension
+featured: false
+markdown: |
+  ## Overview
+
+  It ships as a Chrome extension and a macOS app and works alongside coding agents such as Claude Code, Codex and Cursor. Point-and-fix editing replaces repeated re-prompting.
+
+  ## Highlights
+
+  - Visual UI editing
+  - Chrome extension
+  - Coding agent integration
+
+  ## Company facts
+
+  - **Website:** [gethandle.ai](https://gethandle.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

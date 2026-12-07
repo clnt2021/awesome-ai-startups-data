@@ -1,0 +1,26 @@
+name: Memmy
+description: Memmy is an AI agent that works local-first and serves as a personal memory hub, so the desktop app, CLI and other agents share long-term context.
+source_url: https://memmy.bot
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It links tools such as Codex, Claude Code, OpenClaw and Hermes to one memory that evolves over time. Desktop downloads exist for Mac and Windows, and the project is open source.
+
+  ## Highlights
+
+  - Shared long-term memory
+  - Local-first agent
+  - CLI and desktop app
+
+  ## Company facts
+
+  - **Website:** [memmy.bot](https://memmy.bot)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

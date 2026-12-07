@@ -1,0 +1,24 @@
+name: Gaisler
+description: Gaisler designs space-grade, radiation-hardened processors and embedded computer systems for critical, harsh-environment use.
+source_url: https://www.gaisler.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its range includes RISC-V and SPARC microprocessors, plus the GRAIN neuromorphic AI engine combined with a RISC-V core.
+
+  ## Highlights
+
+  - Rad-hard microprocessors
+  - Neuromorphic AI engine
+  - RISC-V and SPARC
+
+  ## Company facts
+
+  - **Website:** [gaisler.com](https://www.gaisler.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,32 @@
+name: Rezi
+description: Rezi is an AI résumé builder with a résumé checker and an AI résumé agent that help job seekers write applications.
+source_url: https://www.rezi.ai
+category: AI for HR & Recruiting
+tags:
+  - Consumer
+  - Asia
+  - South Korea
+featured: false
+location:
+  city: Seoul
+  country: South Korea
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Tools give instant feedback on a résumé and generate content for it.
+
+  ## Highlights
+
+  - AI résumé builder
+  - Résumé checker
+  - AI résumé agent
+
+  ## Company facts
+
+  - **Website:** [rezi.ai](https://www.rezi.ai)
+  - **Sector:** AI for HR & Recruiting
+  - **Headquarters:** Seoul, South Korea
+  - **Founded:** 2015
+updated_at: 2026-12-07 17:45

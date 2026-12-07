@@ -1,0 +1,23 @@
+name: Cito
+description: Cito is a self-hosted academic search engine that finds papers by meaning as well as by exact terms.
+source_url: https://cito.fim.ai
+category: AI Search & Research
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It combines semantic and keyword retrieval across the Semantic Scholar corpus of hundreds of millions of papers, using SPECTER2 embeddings and a reranker.
+
+  ## Highlights
+
+  - Semantic paper search
+  - Keyword search
+  - Reranking
+
+  ## Company facts
+
+  - **Website:** [cito.fim.ai](https://cito.fim.ai)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

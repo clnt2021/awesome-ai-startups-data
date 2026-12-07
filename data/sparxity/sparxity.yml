@@ -1,0 +1,22 @@
+name: Sparxity
+description: Sparxity designs compute for AI that exploits sparsity, using a dynamic sparsity inference engine so only the calculations that matter are run.
+source_url: https://sparxity.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+featured: false
+markdown: |
+  ## Overview
+
+  The company targets the cost of running large models by skipping work that does not affect the output.
+
+  ## Highlights
+
+  - Sparse compute
+  - Inference engine
+
+  ## Company facts
+
+  - **Website:** [sparxity.ai](https://sparxity.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Mispher
+description: Mispher is a Mac app for on-device dictation that transcribes speech, cleans up the text, rewrites it in place and translates it, with an on-device agent included.
+source_url: https://mispher.com
+category: AI Voice & Speech
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Everything runs locally on Apple Silicon, with no cloud processing and no account needed. It suits people who dictate often and want their audio to stay on their own machine.
+
+  ## Highlights
+
+  - On-device transcription
+  - Dictation cleanup
+  - Rewrite in place
+  - Translation
+
+  ## Company facts
+
+  - **Website:** [mispher.com](https://mispher.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

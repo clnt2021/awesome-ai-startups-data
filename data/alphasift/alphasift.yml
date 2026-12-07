@@ -1,0 +1,27 @@
+name: AlphaSift
+description: AlphaSift is an open-source stock screening engine that runs strategies across several national markets and checks results against later real prices.
+source_url: https://alphasift.zhulinsen.tech
+category: AI for Finance & Insurance
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It ships as a command-line tool and an MCP server, with a dashboard of strategy rankings, announcement screening and AI attribution. Results are tracked over 5, 10 and 20 trading days.
+
+  ## Highlights
+
+  - Multi-market stock screening
+  - Strategy backtests
+  - AI attribution
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [alphasift.zhulinsen.tech](https://alphasift.zhulinsen.tech)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

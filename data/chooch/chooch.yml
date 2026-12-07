@@ -1,0 +1,24 @@
+name: Chooch
+description: Chooch is hospital inventory software that uses computer vision to keep supply room counts correct in real time.
+source_url: https://www.chooch.com
+category: AI for Healthcare & Life Sciences
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It removes scanning and counting and handles replenishment automatically. It also offers a general AI vision platform for detecting visual elements.
+
+  ## Highlights
+
+  - Vision AI inventory
+  - Automatic replenishment
+  - AI vision platform
+
+  ## Company facts
+
+  - **Website:** [chooch.com](https://www.chooch.com)
+  - **Sector:** AI for Healthcare & Life Sciences
+updated_at: 2026-12-07 17:45

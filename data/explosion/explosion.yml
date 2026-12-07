@@ -1,0 +1,27 @@
+name: Explosion
+description: Explosion is a software company that builds developer tools and custom solutions for AI and natural language processing, and makes the open-source spaCy library.
+source_url: https://explosion.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its products include spaCy, the Prodigy annotation tool and the Thinc machine learning library. It also takes on consulting projects.
+
+  ## Highlights
+
+  - SpaCy NLP library
+  - Prodigy annotation
+  - Thinc
+  - Consulting
+
+  ## Company facts
+
+  - **Website:** [explosion.ai](https://explosion.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

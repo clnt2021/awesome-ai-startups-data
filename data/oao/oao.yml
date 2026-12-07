@@ -1,0 +1,31 @@
+name: OAO
+description: OAO is a German company that helps large organizations carry out AI transformation across the whole organization.
+source_url: https://www.oao.co
+category: AI Agents & Automation
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Grünwald
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It describes itself as the connecting layer for AI change. It shows a customer story and talks to clients on request.
+
+  ## Highlights
+
+  - AI transformation
+  - Organization-wide rollout
+
+  ## Company facts
+
+  - **Website:** [oao.co](https://www.oao.co)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Grünwald, Germany
+updated_at: 2026-12-07 17:45

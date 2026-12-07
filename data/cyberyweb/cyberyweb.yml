@@ -1,0 +1,33 @@
+name: CyberyWeb
+description: CyberyWeb is a French agency that automates tasks for small businesses with AI assistants and workflows.
+source_url: https://cyberyweb.fr
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Montpellier
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The Montpellier-based team also offers website creation and shares methods and examples on its blog.
+
+  ## Highlights
+
+  - AI automation
+  - AI assistant
+  - Website creation
+
+  ## Company facts
+
+  - **Website:** [cyberyweb.fr](https://cyberyweb.fr)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Montpellier, France
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

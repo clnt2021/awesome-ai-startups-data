@@ -1,0 +1,27 @@
+name: PentAGI
+description: PentAGI is an open-source, self-hosted system of autonomous AI agents that plan and run penetration tests against a target in an isolated sandbox.
+source_url: https://pentagi.com
+category: AI Security, Safety & Governance
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Given a target and a goal, the agents use more than twenty professional security tools such as nmap, Metasploit and sqlmap inside Docker. It is aimed at security teams, with an enterprise edition.
+
+  ## Highlights
+
+  - Autonomous penetration testing
+  - Isolated Docker sandbox
+  - 20+ security tools
+
+  ## Company facts
+
+  - **Website:** [pentagi.com](https://pentagi.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

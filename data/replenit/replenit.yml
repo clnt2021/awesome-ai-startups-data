@@ -1,0 +1,33 @@
+name: Replenit
+description: Replenit is an AI CRM manager for retailers that predicts when each customer will need to reorder from individual consumption patterns.
+source_url: https://replen.it
+category: AI for Sales & Revenue
+tags:
+  - B2B
+  - Europe
+  - Poland
+featured: false
+location:
+  city: Warsaw
+  country: Poland
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its decision engine supports segments, campaigns, loyalty and recommendation work, aiming to raise repeat purchase revenue.
+
+  ## Highlights
+
+  - Reorder prediction
+  - Customer segmentation
+  - Campaign automation
+
+  ## Company facts
+
+  - **Website:** [replen.it](https://replen.it)
+  - **Sector:** AI for Sales & Revenue
+  - **Headquarters:** Warsaw, Poland
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

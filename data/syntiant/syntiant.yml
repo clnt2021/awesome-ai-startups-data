@@ -1,0 +1,23 @@
+name: Syntiant
+description: Syntiant makes low-power AI processors and models that run neural networks directly on edge devices.
+source_url: https://syntiant.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its neuromorphic designs keep AI processing on the device itself instead of sending data to the cloud.
+
+  ## Highlights
+
+  - Edge AI processors
+  - Low-power neural network inference
+
+  ## Company facts
+
+  - **Website:** [syntiant.com](https://syntiant.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

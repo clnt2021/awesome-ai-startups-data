@@ -1,0 +1,24 @@
+name: Type
+description: Type is an agent orchestrator that runs Codex and Claude Code across a fleet of cloud machines, started by events, with team approval of what ships.
+source_url: https://type.com
+category: AI Agents & Automation
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It doubles as a shared workspace for a team's best AI work. A free start is offered.
+
+  ## Highlights
+
+  - Agent orchestration
+  - Event triggers
+  - Team approvals
+
+  ## Company facts
+
+  - **Website:** [type.com](https://type.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

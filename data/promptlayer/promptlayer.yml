@@ -1,0 +1,23 @@
+name: PromptLayer
+description: PromptLayer is a platform where AI teams version prompts, run model evaluations and monitor agents in production through tracing, logs and regression sets.
+source_url: https://www.promptlayer.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Domain experts can collaborate on prompts without touching the code.
+
+  ## Highlights
+
+  - Prompt management
+  - Evals
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [promptlayer.com](https://www.promptlayer.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

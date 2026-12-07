@@ -1,0 +1,23 @@
+name: Loova
+description: Loova is an agentic creative studio where agents plan, direct and generate videos, images and animations from a plain-language idea.
+source_url: https://loova.ai
+category: AI Video
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It brings several third-party video and image models into one workspace, with an AI video generator and a prompt-based editor.
+
+  ## Highlights
+
+  - Video generator
+  - Prompt-based editor
+  - Multi-model access
+
+  ## Company facts
+
+  - **Website:** [loova.ai](https://loova.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

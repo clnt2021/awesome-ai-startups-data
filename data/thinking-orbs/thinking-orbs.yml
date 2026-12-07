@@ -1,0 +1,24 @@
+name: Thinking Orbs
+description: Thinking Orbs is a free, open-source library of animated status indicators for AI interfaces for React, plain JS, SwiftUI and Jetpack Compose.
+source_url: https://www.thinkingorbs.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Orbs show states such as thinking, searching and compacting.
+
+  ## Highlights
+
+  - Animated orbs
+  - React and mobile components
+
+  ## Company facts
+
+  - **Website:** [thinkingorbs.com](https://www.thinkingorbs.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

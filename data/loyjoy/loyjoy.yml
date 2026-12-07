@@ -1,0 +1,34 @@
+name: LoyJoy
+description: LoyJoy builds AI agents that resolve customer requests by chat and phone, with a no-code platform hosted in the EU.
+source_url: https://www.loyjoy.com
+category: AI Customer Support & CX
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Münster
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It runs its chat language model on its own hardware in Germany. A headless option lets users create agents from Claude, ChatGPT or Copilot.
+
+  ## Highlights
+
+  - Chat agents
+  - Voice agents
+  - No-code builder
+  - EU hosting
+
+  ## Company facts
+
+  - **Website:** [loyjoy.com](https://www.loyjoy.com)
+  - **Sector:** AI Customer Support & CX
+  - **Headquarters:** Münster, Germany
+  - **Founded:** 2018
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: Runtime
+description: Runtime is a harness for AI agents aimed at payment teams, letting staff build and run agents for payment ops, risk, compliance and support in their own cloud.
+source_url: https://runtm.com
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - B2B
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Agents are triggered from Slack, Teams, email, text message or voice, and coding agents become teammates anyone can use.
+
+  ## Highlights
+
+  - Agent harness
+  - Slack and Teams access
+  - Runs in your cloud
+
+  ## Company facts
+
+  - **Website:** [runtm.com](https://runtm.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

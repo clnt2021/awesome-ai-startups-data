@@ -1,0 +1,33 @@
+name: OpenRouter
+description: OpenRouter is a unified API for many language models, letting developers pick the best model and price for each prompt.
+source_url: https://openrouter.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Open Source
+  - Free Plan
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It also publishes model rankings and has a chat interface. The goal is one neutral platform for multi-model AI workloads.
+
+  ## Highlights
+
+  - Unified model API
+  - Model rankings
+  - Chat
+
+  ## Company facts
+
+  - **Website:** [openrouter.ai](https://openrouter.ai)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** New York City, United States
+updated_at: 2026-12-07 17:45

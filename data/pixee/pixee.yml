@@ -1,0 +1,24 @@
+name: Pixee
+description: Pixee is a security layer for code written by AI that finds risk at design time, sorts scanner results and ships fixes that merge.
+source_url: https://pixee.ai
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its Pixeebot opens merge-ready pull requests for security and code quality issues. It targets teams building software with AI.
+
+  ## Highlights
+
+  - Finding triage
+  - Automatic fix pull requests
+  - Design-stage risk checks
+
+  ## Company facts
+
+  - **Website:** [pixee.ai](https://pixee.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

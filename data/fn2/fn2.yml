@@ -1,0 +1,24 @@
+name: FN2
+description: FN2 is an AI market analyst for investors that researches stocks using regulatory filings, earnings and market data, and delivers briefings with citations.
+source_url: https://fn2.ai
+category: AI for Finance & Insurance
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Scheduled agents watch a user's watchlist and earnings and send a briefing each market morning. A free tier is available.
+
+  ## Highlights
+
+  - Stock research
+  - Daily briefings
+  - Watchlist agents
+
+  ## Company facts
+
+  - **Website:** [fn2.ai](https://fn2.ai)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

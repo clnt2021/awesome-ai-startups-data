@@ -1,0 +1,27 @@
+name: Milvus
+description: Milvus is a vector database, open source, built for generative AI apps, with fast search that scales to billions of vectors.
+source_url: https://milvus.io
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It installs with pip and has docs and tutorials. A fully managed version runs as Zilliz Cloud.
+
+  ## Highlights
+
+  - Vector search
+  - Scalable storage
+  - Managed cloud option
+
+  ## Company facts
+
+  - **Website:** [milvus.io](https://milvus.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,32 @@
+name: MVST
+description: MVST is a digital product agency that does UX and UI design, builds websites and apps and advises on AI strategy.
+source_url: https://www.mvst.co
+category: AI Coding & Software Development
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Munich
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It covers digital product development, e-commerce and AI work across industries.
+
+  ## Highlights
+
+  - UX/UI design
+  - App development
+  - AI strategy
+
+  ## Company facts
+
+  - **Website:** [mvst.co](https://www.mvst.co)
+  - **Sector:** AI Coding & Software Development
+  - **Headquarters:** Munich, Germany
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

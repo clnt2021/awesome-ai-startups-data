@@ -1,0 +1,23 @@
+name: Brethof AI
+description: Brethof AI makes Keel, a long-term memory tool for AI coding agents such as Claude Code, Codex, Gemini CLI and Cline.
+source_url: https://brethof.ai
+category: AI Coding & Software Development
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  Keel runs locally or hosted and searches on its own with each prompt, handing the agent the matching records. The company also makes Voice Pro and publishes tool reviews and advice.
+
+  ## Highlights
+
+  - Agent long-term memory
+  - Automatic prompt search
+  - Local or hosted
+
+  ## Company facts
+
+  - **Website:** [brethof.ai](https://brethof.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

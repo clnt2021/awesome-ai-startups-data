@@ -1,0 +1,24 @@
+name: Harden
+description: Harden inspects each action taken by AI coding agents such as Claude Code, Codex and Cursor, on the developer's computer, and lets it through, masks it or stops it first.
+source_url: https://harden.run
+category: AI Security, Safety & Governance
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its security models run on the device. A free local tool is available.
+
+  ## Highlights
+
+  - Agent action checks
+  - Local security models
+  - Allow, redact or block
+
+  ## Company facts
+
+  - **Website:** [harden.run](https://harden.run)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

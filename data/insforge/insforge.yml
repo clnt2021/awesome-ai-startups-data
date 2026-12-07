@@ -1,0 +1,27 @@
+name: InsForge
+description: InsForge is a cloud backend platform built for AI coding agents, with a model gateway, compute, database, authentication and deployment.
+source_url: https://insforge.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Agents operate every service end to end through a CLI and skills. Products include Postgres, storage, edge functions and a model gateway, positioned as an agent-native alternative to AWS.
+
+  ## Highlights
+
+  - Model gateway
+  - Postgres database
+  - Edge functions
+  - Authentication
+
+  ## Company facts
+
+  - **Website:** [insforge.dev](https://insforge.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

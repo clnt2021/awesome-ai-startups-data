@@ -1,0 +1,24 @@
+name: Asteroid
+description: Asteroid lets teams build computer-use AI agents, with a connector for health records, payer portals and desktop apps that lack a usable API.
+source_url: https://asteroid.ai
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Workflows include extracting and writing back clinical data to electronic health records. It states HIPAA compliance and quick setup.
+
+  ## Highlights
+
+  - Computer-use agents
+  - EHR extraction and write-back
+  - Payer portal integration
+
+  ## Company facts
+
+  - **Website:** [asteroid.ai](https://asteroid.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

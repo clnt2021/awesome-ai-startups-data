@@ -1,0 +1,24 @@
+name: Piris Labs
+description: Piris Labs develops light-based chip components, optical links between chips and the software that runs on them for AI infrastructure.
+source_url: https://pirislabs.io
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It is working on an optical inference engine that moves data between AI chips with light.
+
+  ## Highlights
+
+  - Photonic components
+  - Optical interconnect
+  - Execution software
+
+  ## Company facts
+
+  - **Website:** [pirislabs.io](https://pirislabs.io)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

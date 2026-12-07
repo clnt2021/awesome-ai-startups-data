@@ -1,0 +1,33 @@
+name: STEAV
+description: STEAV is a sovereign AI platform where firms train models on their own data and automate workflows with agents, staying in full control.
+source_url: https://www.steav.io
+category: AI Infrastructure & Compute
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: Delaware
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its STEAV CID product centralizes intelligence delivery, with solutions for sectors such as healthcare and financial services. Amplify and Monolith are coming soon.
+
+  ## Highlights
+
+  - Models on own data
+  - Workflow agents
+  - Centralized delivery
+
+  ## Company facts
+
+  - **Website:** [steav.io](https://www.steav.io)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Delaware, United States
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

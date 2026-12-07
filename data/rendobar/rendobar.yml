@@ -1,0 +1,23 @@
+name: Rendobar
+description: Rendobar is a serverless API for media processing and AI generation for developers and AI agents, with one endpoint for FFmpeg, captions and transcoding.
+source_url: https://rendobar.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Products include an FFmpeg API that runs commands in the cloud and a Compose API that builds video from a JSON timeline. It also handles watermarking and metadata extraction.
+
+  ## Highlights
+
+  - FFmpeg API
+  - Compose API
+  - Captions and watermarking
+
+  ## Company facts
+
+  - **Website:** [rendobar.com](https://rendobar.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

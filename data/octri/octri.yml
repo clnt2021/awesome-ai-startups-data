@@ -1,0 +1,25 @@
+name: Octri
+description: Octri turns an API spec into an MCP server that it hosts for AI agents, a documentation site and client SDKs in ten languages, and then monitors the API and SDKs.
+source_url: https://octri.dev
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams upload an OpenAPI spec. Tools cover API docs and guides, SDK generation, and error monitoring for both the API and installed SDKs.
+
+  ## Highlights
+
+  - Hosted MCP server
+  - API documentation
+  - SDK generation
+  - Monitoring
+
+  ## Company facts
+
+  - **Website:** [octri.dev](https://octri.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: AI Apps That Work
+description: AI Apps That Work sells a Next.js starter template that steers Claude Code or Codex while building AI apps and testing fixes after launch.
+source_url: https://aiappsthatwork.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  The template stores results, costs and customer feedback. The company also offers free tools for AI app builders and a remote MCP server.
+
+  ## Highlights
+
+  - Next.js template
+  - Cost tracking
+  - Feedback capture
+
+  ## Company facts
+
+  - **Website:** [aiappsthatwork.com](https://aiappsthatwork.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

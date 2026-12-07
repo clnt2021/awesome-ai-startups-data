@@ -1,0 +1,32 @@
+name: Insilico Medicine
+description: Insilico Medicine develops generative AI platforms for drug development, aimed at cancer and age-related diseases.
+source_url: https://insilico.com
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+  - Asia
+  - China
+featured: false
+location:
+  city: Hong Kong
+  country: China
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Products include PandaOmics, Chemistry42, generative biologics and inClinico, along with models for ADMET and retrosynthesis.
+
+  ## Highlights
+
+  - PandaOmics
+  - Chemistry42
+  - InClinico
+
+  ## Company facts
+
+  - **Website:** [insilico.com](https://insilico.com)
+  - **Sector:** AI for Healthcare & Life Sciences
+  - **Headquarters:** Hong Kong, China
+  - **Founded:** 2014
+updated_at: 2026-12-07 17:45

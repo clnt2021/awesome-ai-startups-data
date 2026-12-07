@@ -1,0 +1,32 @@
+name: SeedForge
+description: SeedForge is a fundraising data room in which AI turns a startup's deck and documents into a profile that investors can follow.
+source_url: https://seedforge.com
+category: AI for Finance & Insurance
+tags:
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: Dover
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Founders share one link, and investors see updates as the startup progresses. It also offers outreach and feedback tools.
+
+  ## Highlights
+
+  - AI startup profile
+  - Investor following
+  - Fundraising data room
+
+  ## Company facts
+
+  - **Website:** [seedforge.com](https://seedforge.com)
+  - **Sector:** AI for Finance & Insurance
+  - **Headquarters:** Dover, United States
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

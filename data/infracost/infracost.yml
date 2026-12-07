@@ -1,0 +1,23 @@
+name: Infracost
+description: Infracost estimates cloud costs in pull requests for Terraform and Pulumi so teams catch cloud and AI waste before it ships.
+source_url: https://www.infracost.io
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The product moves FinOps checks earlier into the development workflow and lets agents handle follow-up work. It is aimed at engineering and finance operations teams, with a demo and sign-up available.
+
+  ## Highlights
+
+  - Cloud cost estimates in pull requests
+  - Terraform and Pulumi support
+  - FinOps agents
+
+  ## Company facts
+
+  - **Website:** [infracost.io](https://www.infracost.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

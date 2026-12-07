@@ -1,0 +1,32 @@
+name: NataSquad
+description: NataSquad is a French company that provides AI consulting and training and develops AI solutions, including the StoryFace product.
+source_url: https://www.natasquad.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Paris
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It works with organizations on integrating AI into their operations.
+
+  ## Highlights
+
+  - AI consulting
+  - AI training
+  - Solution development
+
+  ## Company facts
+
+  - **Website:** [natasquad.com](https://www.natasquad.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Paris, France
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

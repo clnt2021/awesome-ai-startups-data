@@ -1,0 +1,33 @@
+name: WeRide
+description: WeRide develops autonomous driving technology covering Levels 2 through 4, with robotaxis, robobuses, robovans and robosweepers.
+source_url: https://www.weride.ai
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+  - Enterprise
+  - Asia
+  - China
+featured: false
+location:
+  city: Guangzhou
+  country: China
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  It describes itself as a commercial-stage global company with its own driving stack.
+
+  ## Highlights
+
+  - Robotaxi
+  - Robobus
+  - Robosweeper
+  - ADAS
+
+  ## Company facts
+
+  - **Website:** [weride.ai](https://www.weride.ai)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** Guangzhou, China
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,34 @@
+name: Tatwansh
+description: Tatwansh is a creative studio whose services range from 3D animation and generative AI video to motion graphics, AR and VR, branding and visual design.
+source_url: https://tatwansh.com
+category: AI Video
+tags:
+  - B2B
+  - Asia
+  - India
+featured: false
+location:
+  city: Jaipur
+  country: India
+collections:
+  - asian-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  A studio serving brands that want animated and visual content, working with generative AI for video.
+
+  ## Highlights
+
+  - Generative AI video
+  - 3D animation
+  - Motion graphics
+  - AR-VR
+
+  ## Company facts
+
+  - **Website:** [tatwansh.com](https://tatwansh.com)
+  - **Sector:** AI Video
+  - **Headquarters:** Jaipur, India
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,33 @@
+name: upfall
+description: upfall is a South Korean AI consultancy and software firm that creates custom AI agents for large organizations.
+source_url: https://upfall.co.kr
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Enterprise
+  - Asia
+  - South Korea
+featured: false
+location:
+  city: Gangnam District
+  country: South Korea
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Its products are voidX AI and MentionUp. It is also preparing an AI device meant to sense a room and respond before being asked.
+
+  ## Highlights
+
+  - Custom AI agents
+  - VoidX AI
+  - MentionUp
+
+  ## Company facts
+
+  - **Website:** [upfall.co.kr](https://upfall.co.kr)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Gangnam District, South Korea
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

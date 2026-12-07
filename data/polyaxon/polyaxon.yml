@@ -1,0 +1,26 @@
+name: Polyaxon
+description: Polyaxon is an open-source control plane for AI on Kubernetes that schedules, runs, debugs and observes AI and ML jobs, agents and sandboxes on a team's own infrastructure.
+source_url: https://polyaxon.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It began as a platform for reproducible, scalable machine learning and now covers GPU training through agents. Version 3 is announced.
+
+  ## Highlights
+
+  - Workload scheduling
+  - Observability
+  - Automation
+
+  ## Company facts
+
+  - **Website:** [polyaxon.com](https://polyaxon.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

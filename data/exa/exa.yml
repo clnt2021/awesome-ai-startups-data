@@ -1,0 +1,24 @@
+name: Exa
+description: Exa provides a search API built for AI agents that need live web results, in-depth research and structured content through one endpoint.
+source_url: https://exa.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It is a language-model-powered search engine with a website crawler and a deep research API. A free trial of the API is offered.
+
+  ## Highlights
+
+  - Search API
+  - Web crawler
+  - Deep research API
+
+  ## Company facts
+
+  - **Website:** [exa.ai](https://exa.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

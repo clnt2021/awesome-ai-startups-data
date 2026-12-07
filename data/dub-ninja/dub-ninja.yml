@@ -1,0 +1,23 @@
+name: Dub Ninja
+description: Dub Ninja is an autonomous AI DJ that plays electronic music live, mixing each record and explaining it in real time.
+source_url: https://dub.ninja
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Listeners tune in to a live stream with charts and a schedule, or build a personal mix they shape themselves. It is a web app with sign-in.
+
+  ## Highlights
+
+  - Live AI DJ
+  - Personal mix
+  - Track explanations
+
+  ## Company facts
+
+  - **Website:** [dub.ninja](https://dub.ninja)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

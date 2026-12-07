@@ -1,0 +1,24 @@
+name: Exabase
+description: Exabase supplies context infrastructure for AI agents, including memory, cloud filesystems, advanced search and data extraction APIs.
+source_url: https://exabase.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Developers use it to give agents precise context and lower token spending. A free start and demos are offered.
+
+  ## Highlights
+
+  - Agent memory
+  - Cloud filesystems
+  - Search and extraction APIs
+
+  ## Company facts
+
+  - **Website:** [exabase.io](https://exabase.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Stable Audio
+description: Stable Audio, from Stability AI, generates full-length music tracks and sound effects from text prompts, with models offered under a commercial license.
+source_url: https://www.stableaudio.com
+category: AI Music
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It is built for an iterative creative process with professional control over the results.
+
+  ## Highlights
+
+  - Text-to-music
+  - Sound effects
+  - Commercially-safe models
+
+  ## Company facts
+
+  - **Website:** [stableaudio.com](https://www.stableaudio.com)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

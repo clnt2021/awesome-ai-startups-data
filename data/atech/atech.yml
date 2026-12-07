@@ -1,0 +1,25 @@
+name: Atech
+description: Atech lets people describe a device and then picks plug-in modules, shows where they go on an ESP32 board and writes working firmware.
+source_url: https://atech.dev
+category: AI Coding & Software Development
+tags:
+  - Hardware
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  The aim is custom electronics with no soldering. The shop sells starter kits, modules, boards and sensors, with workshops and a community.
+
+  ## Highlights
+
+  - AI device design
+  - Firmware generation
+  - Plug-in modules
+  - Starter kits
+
+  ## Company facts
+
+  - **Website:** [atech.dev](https://atech.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

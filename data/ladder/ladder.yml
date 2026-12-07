@@ -1,0 +1,27 @@
+name: Ladder
+description: Ladder is a free, open source macOS workspace for driving several coding agents, such as Claude Code and Codex, across many repositories.
+source_url: https://itsladder.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  One window handles approvals, git worktrees, plan limits and executable plans for the agents.
+
+  ## Highlights
+
+  - Multi-repo agent workspace
+  - Approvals
+  - Git worktrees
+  - Executable plans
+
+  ## Company facts
+
+  - **Website:** [itsladder.dev](https://itsladder.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Powabase
+description: Powabase is a backend service for AI-native apps, combining per-project Postgres, auth, storage, RAG, agents, memory and workflows.
+source_url: https://powabase.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Documents are indexed for RAG as soon as they are uploaded, and agents are built in. It works with AI coding tools such as Claude Code, Codex and Lovable.
+
+  ## Highlights
+
+  - Postgres and auth
+  - Built-in RAG
+  - Agents and memory
+
+  ## Company facts
+
+  - **Website:** [powabase.ai](https://powabase.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

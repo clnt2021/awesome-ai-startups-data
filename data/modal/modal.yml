@@ -1,0 +1,24 @@
+name: Modal
+description: Modal is cloud infrastructure for training models, building agents and serving AI apps without managing servers.
+source_url: https://modal.com
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is a Python-first serverless GPU platform for model deployment, parallel jobs, task queues and web apps, with model APIs.
+
+  ## Highlights
+
+  - Serverless GPUs
+  - Python-first
+  - Model APIs
+
+  ## Company facts
+
+  - **Website:** [modal.com](https://modal.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: Compartment
+description: Compartment lets teams deploy and share internal apps, tools and automations built with AI, on infrastructure they run themselves, as open source.
+source_url: https://compartment.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams run it on infrastructure they control, so software built with AI assistants can be shared without handing it to a third-party host. An enterprise option and documentation are available.
+
+  ## Highlights
+
+  - Self-hosted runtime
+  - App sharing
+  - Automations
+
+  ## Company facts
+
+  - **Website:** [compartment.dev](https://compartment.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: SiteSpeakAI
+description: SiteSpeakAI is an AI agent for websites that learns the site's content, answers visitors in their own language, books meetings and looks up orders.
+source_url: https://sitespeak.ai
+category: AI Customer Support & CX
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Questions it cannot handle are passed to the human team. It is used to automate customer support.
+
+  ## Highlights
+
+  - Multilingual answers
+  - Meeting booking
+  - Order lookup
+  - Human handoff
+
+  ## Company facts
+
+  - **Website:** [sitespeak.ai](https://sitespeak.ai)
+  - **Sector:** AI Customer Support & CX
+updated_at: 2026-12-07 17:45

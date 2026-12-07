@@ -1,0 +1,33 @@
+name: Nebius
+description: Nebius is an AI cloud company that provides compute, tools and APIs for building and scaling AI, engineered from the hardware up.
+source_url: https://nebius.com
+category: AI Infrastructure & Compute
+tags:
+  - B2B
+  - Enterprise
+  - Europe
+  - Netherlands
+featured: false
+location:
+  city: Amsterdam
+  country: Netherlands
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Developers rent infrastructure and use platform services, with pricing and sales contact on offer. The company is listed on Nasdaq and operates worldwide.
+
+  ## Highlights
+
+  - AI cloud
+  - GPU infrastructure
+  - Developer platform
+
+  ## Company facts
+
+  - **Website:** [nebius.com](https://nebius.com)
+  - **Sector:** AI Infrastructure & Compute
+  - **Headquarters:** Amsterdam, Netherlands
+  - **Founded:** 2004
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Podway
+description: Podway hosts supported open-source apps in always-on cloud pods and gives users an AI admin in Claude to handle setup, backups and upgrades.
+source_url: https://podway.io
+category: AI Infrastructure & Compute
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also provides an always-on cloud computer where Claude Code sessions keep running when the laptop is closed. One small pod is free during early access.
+
+  ## Highlights
+
+  - Hosted open-source apps
+  - AI admin
+  - Persistent Claude Code sessions
+
+  ## Company facts
+
+  - **Website:** [podway.io](https://podway.io)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

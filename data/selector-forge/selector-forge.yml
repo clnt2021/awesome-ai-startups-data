@@ -1,0 +1,27 @@
+name: Selector Forge
+description: Selector Forge is a browser extension that uses AI to create CSS and XPath selectors and tests them against the page before showing them.
+source_url: https://selectorforge.ai
+category: AI Coding & Software Development
+tags:
+  - Browser Extension
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Only selectors that hold up are kept. It is free and open source.
+
+  ## Highlights
+
+  - AI selector generation
+  - Page stress testing
+  - CSS and XPath
+
+  ## Company facts
+
+  - **Website:** [selectorforge.ai](https://selectorforge.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

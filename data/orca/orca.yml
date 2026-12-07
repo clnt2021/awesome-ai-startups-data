@@ -1,0 +1,26 @@
+name: Orca
+description: Orca is an open-source agent development environment that runs several coding agents in parallel, including Claude Code and Codex, each working in a separate git worktree.
+source_url: https://orca.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works as a cross-platform IDE for fleets of coding agents and has bots, plugins and an enterprise offering.
+
+  ## Highlights
+
+  - Parallel coding agents
+  - Git worktrees
+  - Plugins
+
+  ## Company facts
+
+  - **Website:** [orca.dev](https://orca.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

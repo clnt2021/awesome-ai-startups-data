@@ -1,0 +1,24 @@
+name: Polylane
+description: Polylane finds production issues across code and infrastructure, traces what caused them and drafts fixes or approved production changes.
+source_url: https://polylane.com
+category: AI Coding & Software Development
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It works through a console, Slack, GitHub, MCP, a CLI and an API, aiming to keep engineers off call.
+
+  ## Highlights
+
+  - Issue detection
+  - Root cause investigation
+  - Automatic fixes
+
+  ## Company facts
+
+  - **Website:** [polylane.com](https://polylane.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

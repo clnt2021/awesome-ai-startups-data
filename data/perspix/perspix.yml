@@ -1,0 +1,31 @@
+name: Perspix
+description: Perspix builds agent-based software for review processes in which many documents meet many criteria, such as tender evaluation in procurement.
+source_url: https://www.perspix.ai
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Karlsruhe
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Agents do the checking and the team makes the decisions, with every supporting document available. The company is German.
+
+  ## Highlights
+
+  - Document review agents
+  - Tender evaluation
+  - Evidence links
+
+  ## Company facts
+
+  - **Website:** [perspix.ai](https://www.perspix.ai)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Karlsruhe, Germany
+updated_at: 2026-12-07 17:45

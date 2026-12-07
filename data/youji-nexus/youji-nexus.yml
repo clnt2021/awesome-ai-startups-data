@@ -1,0 +1,29 @@
+name: YouJi Nexus
+description: YouJi Nexus is a platform for finding embodied-AI use cases and matching them with deployments.
+source_url: https://app.youjinexus.com
+category: AI Robotics & Autonomous Systems
+tags:
+  - B2B
+  - Asia
+  - China
+featured: false
+location:
+  country: China
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  It connects people looking for robot and physical AI applications with places to deploy them.
+
+  ## Highlights
+
+  - Embodied AI scenarios
+  - Deployment matching
+
+  ## Company facts
+
+  - **Website:** [app.youjinexus.com](https://app.youjinexus.com)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** China
+updated_at: 2026-12-07 17:45

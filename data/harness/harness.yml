@@ -1,0 +1,31 @@
+name: Harness
+description: Harness is an AI software delivery platform that manages the development lifecycle through purpose-built AI agents.
+source_url: https://harness.io
+category: AI Coding & Software Development
+tags:
+  - B2B
+  - Enterprise
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  It covers CI/CD with smart deployments and automatic rollbacks.
+
+  ## Highlights
+
+  - AI-powered CI/CD
+  - Automated rollbacks
+  - AI agents for delivery
+
+  ## Company facts
+
+  - **Website:** [harness.io](https://harness.io)
+  - **Sector:** AI Coding & Software Development
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2017
+updated_at: 2026-12-07 17:45

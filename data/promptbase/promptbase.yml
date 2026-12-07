@@ -1,0 +1,22 @@
+name: PromptBase
+description: PromptBase is a marketplace where people buy and sell prompts for DALL-E, GPT, Midjourney and Stable Diffusion.
+source_url: https://promptbase.com
+category: AI Writing & Content
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Prompt creators list their work and buyers use it with the AI tools they already have.
+
+  ## Highlights
+
+  - Prompt marketplace
+  - Image and text prompts
+
+  ## Company facts
+
+  - **Website:** [promptbase.com](https://promptbase.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

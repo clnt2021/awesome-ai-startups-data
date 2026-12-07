@@ -1,0 +1,32 @@
+name: Evalmee
+description: Evalmee is an online exam platform for schools and universities that uses AI to create, monitor and grade exams faster.
+source_url: https://evalmee.com
+category: AI for Education
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Gif-sur-Yvette
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Teachers handle assessment from one web solution. The company is French.
+
+  ## Highlights
+
+  - Exam creation
+  - Exam monitoring
+  - AI grading
+
+  ## Company facts
+
+  - **Website:** [evalmee.com](https://evalmee.com)
+  - **Sector:** AI for Education
+  - **Headquarters:** Gif-sur-Yvette, France
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Delta AI
+description: Delta AI designs a scalable backend from a product description, then generates each service as a pull request in the customer's GitHub organization.
+source_url: https://delta-ai.dev
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It defines domains, service boundaries and contracts first, writes a spec for each service and builds from it, with no lock-in.
+
+  ## Highlights
+
+  - Architecture design
+  - Spec-driven services
+  - GitHub pull requests
+
+  ## Company facts
+
+  - **Website:** [delta-ai.dev](https://delta-ai.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: VoiceCap
+description: VoiceCap is a meeting note taker with AI that works at a table or on a call, producing summaries and decisions that teams, ChatGPT and Claude can use.
+source_url: https://voicecap.ai
+category: AI Productivity & Workplace
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It supports an MCP connection so AI tools can look up past meetings.
+
+  ## Highlights
+
+  - Meeting summaries
+  - Decision tracking
+  - In-person and online meetings
+  - MCP
+
+  ## Company facts
+
+  - **Website:** [voicecap.ai](https://voicecap.ai)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

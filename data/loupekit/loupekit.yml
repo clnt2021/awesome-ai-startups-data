@@ -1,0 +1,23 @@
+name: LoupeKit
+description: LoupeKit is a browser panel for developers that identifies a page's tech stack, extracts design tokens and estimates the share of the page written by AI.
+source_url: https://www.loupekit.com
+category: AI Coding & Software Development
+tags:
+  - Browser Extension
+featured: false
+markdown: |
+  ## Overview
+
+  It also measures the box model, and requests no host permissions.
+
+  ## Highlights
+
+  - Tech stack detection
+  - Design token extraction
+  - AI code scoring
+
+  ## Company facts
+
+  - **Website:** [loupekit.com](https://www.loupekit.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

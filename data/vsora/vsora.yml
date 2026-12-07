@@ -1,0 +1,24 @@
+name: VSORA
+description: VSORA designs AI chips made for inference, including Jotunn8, offering high throughput and low latency in cloud and data center AI.
+source_url: https://vsora.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  The European company aims for better unit economics for inference workloads.
+
+  ## Highlights
+
+  - AI inference chips
+  - Jotunn8
+  - Data center inference
+
+  ## Company facts
+
+  - **Website:** [vsora.com](https://vsora.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

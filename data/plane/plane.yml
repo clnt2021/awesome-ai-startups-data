@@ -1,0 +1,25 @@
+name: Plane
+description: Plane is project management software for teams and AI agents, combining projects, a wiki and AI in one workspace.
+source_url: https://plane.so
+category: AI Productivity & Workplace
+tags:
+  - Self-Hosted
+  - Free Plan
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  It runs in the cloud, can be self-hosted or run air-gapped. A free start is available.
+
+  ## Highlights
+
+  - Project tracking
+  - Wiki
+  - AI agents as teammates
+
+  ## Company facts
+
+  - **Website:** [plane.so](https://plane.so)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

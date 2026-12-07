@@ -1,0 +1,23 @@
+name: SuperHQ
+description: "SuperHQ gives every agent its own machine: long-lived agents, apps deployed straight from GitHub and Linux sandboxes reachable over an API, all in one workspace."
+source_url: https://superhq.ai
+category: AI Agents & Automation
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It orchestrates the Claude Code, Codex and Pi agents in isolated microVMs behind a secure authentication gateway, and bills by the second.
+
+  ## Highlights
+
+  - Agent microVMs
+  - Linux sandboxes API
+  - GitHub deploys
+
+  ## Company facts
+
+  - **Website:** [superhq.ai](https://superhq.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

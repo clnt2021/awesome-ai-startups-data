@@ -1,0 +1,24 @@
+name: Mithril
+description: Mithril, formerly Foundry, orchestrates GPUs across clouds and runs a marketplace of GPU virtual machines.
+source_url: https://mithril.ai
+category: AI Infrastructure & Compute
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Spot capacity follows live market rates, and reservations credit back unused time.
+
+  ## Highlights
+
+  - GPU marketplace
+  - Spot instances
+  - Reservations
+
+  ## Company facts
+
+  - **Website:** [mithril.ai](https://mithril.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

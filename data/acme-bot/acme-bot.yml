@@ -1,0 +1,24 @@
+name: ACME.BOT
+description: ACME.BOT is a blog agent that researches the web and a company's documents, interviews the author, then writes and publishes posts.
+source_url: https://acme.bot
+category: AI for Marketing & SEO
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It also refreshes existing articles, so the blog reflects the author's first-hand experience. It is aimed at SEO content.
+
+  ## Highlights
+
+  - Blog agent
+  - Author interviews
+  - Publishing
+  - Content refresh
+
+  ## Company facts
+
+  - **Website:** [acme.bot](https://acme.bot)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

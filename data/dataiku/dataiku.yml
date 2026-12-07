@@ -1,0 +1,31 @@
+name: Dataiku
+description: Dataiku is a collaborative data science and AI platform that brings together people, orchestration and oversight.
+source_url: https://www.dataiku.com
+category: AI Data & Analytics
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+markdown: |
+  ## Overview
+
+  Teams build, manage and govern analytics and AI agents through a visual interface. A trial and demos are available.
+
+  ## Highlights
+
+  - Data science platform
+  - Agent management
+  - Governance
+
+  ## Company facts
+
+  - **Website:** [dataiku.com](https://www.dataiku.com)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2013
+updated_at: 2026-12-07 17:45

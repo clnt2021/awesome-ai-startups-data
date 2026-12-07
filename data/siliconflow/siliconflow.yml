@@ -1,0 +1,25 @@
+name: SiliconFlow
+description: SiliconFlow provides APIs for many categories of AI models, reserved instances and an enterprise model-as-a-service platform, including managed inference for open-source video models.
+source_url: https://siliconflow.cn
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  The REST API is OpenAI-compatible. It also offers a model service gateway and AI compute operations for developers and companies.
+
+  ## Highlights
+
+  - Model API
+  - Reserved instances
+  - Model gateway
+  - OpenAI-compatible API
+
+  ## Company facts
+
+  - **Website:** [siliconflow.cn](https://siliconflow.cn)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: CanyonTechs AI
+description: CanyonTechs AI makes AMP, an LLM-powered tool that reads logs from live systems, spots incidents and submits a signed pull request containing the fix.
+source_url: https://canyontechs.ai
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It supports services written in Java, Python, JavaScript, TypeScript or Node.js and needs no prompting. Developers review the pull request before merging.
+
+  ## Highlights
+
+  - Log monitoring
+  - Incident detection
+  - Automated fix PRs
+
+  ## Company facts
+
+  - **Website:** [canyontechs.ai](https://canyontechs.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Social Fetch
+description: Social Fetch is an API that returns public data from 87 social platforms, including account profiles, posts, video transcripts and performance numbers, as JSON.
+source_url: https://www.socialfetch.dev
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It works with AI clients such as Claude and ChatGPT. The company runs the scrapers, and a free credit allowance is included without a card.
+
+  ## Highlights
+
+  - Social data API
+  - 1112 endpoints
+  - AI client support
+
+  ## Company facts
+
+  - **Website:** [socialfetch.dev](https://www.socialfetch.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

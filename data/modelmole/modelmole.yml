@@ -1,0 +1,32 @@
+name: ModelMole
+description: ModelMole is a UK drug discovery company that pairs physics-based methods and swarm AI to design new peptide and small-molecule drug candidates.
+source_url: https://modelmole.com
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+  - Europe
+  - Norway
+featured: false
+location:
+  country: Norway
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its platform works autonomously to find novel, patentable candidates. The company publishes its research and is aimed at drug developers and biotech partners.
+
+  ## Highlights
+
+  - Peptide design
+  - Small-molecule design
+  - Autonomous discovery platform
+
+  ## Company facts
+
+  - **Website:** [modelmole.com](https://modelmole.com)
+  - **Sector:** AI for Healthcare & Life Sciences
+  - **Headquarters:** Norway
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

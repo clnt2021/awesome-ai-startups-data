@@ -1,0 +1,35 @@
+name: AskEve
+description: AskEve offers custom AI solutions, process automation, apps and software, plus products such as an e-paper badge and a self-hostable business suite.
+source_url: https://askeve.at
+category: AI Agents & Automation
+tags:
+  - Self-Hosted
+  - B2B
+  - Europe
+  - Austria
+featured: false
+location:
+  city: Vienna
+  country: Austria
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The AskEve Business Suite covers CRM, sales, marketing, helpdesk, projects and automation, with a free alpha test.
+
+  ## Highlights
+
+  - Custom AI solutions
+  - Business suite
+  - E-paper badge
+  - Process automation
+
+  ## Company facts
+
+  - **Website:** [askeve.at](https://askeve.at)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Vienna, Austria
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

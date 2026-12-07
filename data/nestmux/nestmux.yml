@@ -1,0 +1,24 @@
+name: NestMux
+description: NestMux is a desktop workspace where AI coding agents from several vendors, among them Claude Code, Codex and Copilot, run next to each other in a resizable grid.
+source_url: https://nestmux.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It supports git worktrees with a pane for each branch, a built-in live browser and visibility for teams. Each pane can use its own account. It runs on Windows, macOS and Linux and is free.
+
+  ## Highlights
+
+  - Multi-agent pane grid
+  - Git worktrees
+  - Browser pane
+  - Team visibility
+
+  ## Company facts
+
+  - **Website:** [nestmux.com](https://nestmux.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

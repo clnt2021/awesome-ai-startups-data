@@ -1,0 +1,26 @@
+name: Base Compute
+description: Base Compute is an inference lab building engines and infrastructure so powerful models run privately on a user's own device.
+source_url: https://www.basecompute.co
+category: AI Infrastructure & Compute
+tags:
+  - Self-Hosted
+  - Consumer
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its Local app runs AI fully on a Mac with no metering, and a cluster option covers local deployment in an office. It also offers developer tools and research.
+
+  ## Highlights
+
+  - On-device inference
+  - Local macOS app
+  - Private AI
+  - Cluster deployment
+
+  ## Company facts
+
+  - **Website:** [basecompute.co](https://www.basecompute.co)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Prem
+description: "Prem provides sovereign AI: frontier models running on encrypted GPUs plus sovereign agents, so AI is owned rather than rented."
+source_url: https://premai.io
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Its Enclave API offers encrypted inference. It also does research and serves several industries, with demos on request.
+
+  ## Highlights
+
+  - Encrypted inference
+  - Enclave API
+  - Sovereign agents
+
+  ## Company facts
+
+  - **Website:** [premai.io](https://premai.io)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,22 @@
+name: ShioriCode
+description: ShioriCode is a desktop interface that wraps the coding-agent command-line tools developers already use, such as Codex, Claude Code, Cursor, Gemini and Kimi.
+source_url: https://shiori.ai
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  It also offers a hosted Shiori provider as another agent option, so one app can drive several coding agents.
+
+  ## Highlights
+
+  - Multi-agent desktop app
+  - Claude Code and Codex support
+  - Hosted provider
+
+  ## Company facts
+
+  - **Website:** [shiori.ai](https://shiori.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

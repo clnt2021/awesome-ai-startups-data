@@ -1,0 +1,24 @@
+name: Alai
+description: Alai is an AI design tool that creates and refines presentations, and also handles social posts, infographics and ads.
+source_url: https://getalai.com
+category: AI Design & 3D
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Users generate designed slides from a prompt and adjust them in the app. An API is available for developers, and paid plans are offered.
+
+  ## Highlights
+
+  - Presentation generation
+  - Social posts
+  - Infographics
+  - Ad designs
+
+  ## Company facts
+
+  - **Website:** [getalai.com](https://getalai.com)
+  - **Sector:** AI Design & 3D
+updated_at: 2026-12-07 17:45

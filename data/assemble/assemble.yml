@@ -1,0 +1,26 @@
+name: Assemble
+description: Assemble by Cohesium AI generates native configuration files that turn a developer's IDE into a structured team of 34 AI specialists.
+source_url: https://assemble.cohesium.ai
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It has no runtime or lock-in, supports 21 platforms and adds commands, memory and spec-driven workflows. It is open source.
+
+  ## Highlights
+
+  - 34 AI specialists
+  - Configuration generator
+  - Spec-driven workflows
+  - 21 platforms
+
+  ## Company facts
+
+  - **Website:** [assemble.cohesium.ai](https://assemble.cohesium.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

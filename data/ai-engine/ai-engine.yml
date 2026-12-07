@@ -1,0 +1,34 @@
+name: AI Engine
+description: AI Engine provides AI APIs for computer vision and text, including background removal, content moderation, face analysis and OCR.
+source_url: https://ai-engine.net
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+  - Europe
+  - France
+featured: false
+location:
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The APIs are available through RapidAPI, with a free plan.
+
+  ## Highlights
+
+  - Background removal API
+  - Face analysis
+  - OCR
+  - Content moderation
+
+  ## Company facts
+
+  - **Website:** [ai-engine.net](https://ai-engine.net)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** France
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

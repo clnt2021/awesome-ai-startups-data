@@ -1,0 +1,22 @@
+name: Spawning
+description: Spawning focuses on data governance for generative AI and runs Have I Been Trained?, a tool that checks whether an image was used to train AI art models.
+source_url: https://haveibeentrained.com
+category: AI Security, Safety & Governance
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It maintains a Do-Not-Train registry that AI trainers can respect. The site is currently under maintenance.
+
+  ## Highlights
+
+  - Training data lookup
+  - Do-Not-Train registry
+
+  ## Company facts
+
+  - **Website:** [haveibeentrained.com](https://haveibeentrained.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

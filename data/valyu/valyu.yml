@@ -1,0 +1,24 @@
+name: Valyu
+description: Valyu offers a single search API covering scientific sources, financial data and the open web, plus a DeepResearch agent that returns cited reports.
+source_url: https://www.valyu.ai
+category: AI Search & Research
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is built for AI agents doing knowledge work. Developers call the API or hand an investigation to DeepResearch. Docs and pricing are public.
+
+  ## Highlights
+
+  - Search API
+  - DeepResearch reports
+  - Financial and scientific sources
+
+  ## Company facts
+
+  - **Website:** [valyu.ai](https://www.valyu.ai)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

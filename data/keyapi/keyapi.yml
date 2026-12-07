@@ -1,0 +1,24 @@
+name: KeyAPI
+description: KeyAPI is a unified API giving one key access to social media and e-commerce data from TikTok, Instagram, YouTube, X, LinkedIn and Reddit, and more.
+source_url: https://www.keyapi.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  A command line tool, agent skills and MCP let AI agents call it, and it offers datasets and tools. A free start is available.
+
+  ## Highlights
+
+  - Unified social data API
+  - MCP and CLI support
+  - Datasets
+
+  ## Company facts
+
+  - **Website:** [keyapi.ai](https://www.keyapi.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

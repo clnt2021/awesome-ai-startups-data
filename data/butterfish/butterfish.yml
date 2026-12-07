@@ -1,0 +1,25 @@
+name: Butterfish
+description: Butterfish is a set of command-line tools that bring LLMs into the shell through natural language.
+source_url: https://butterfi.sh
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its shell has a goal mode that works toward a task, and there is a Neovim plugin. It is open source.
+
+  ## Highlights
+
+  - AI shell
+  - Goal mode
+  - Neovim plugin
+
+  ## Company facts
+
+  - **Website:** [butterfi.sh](https://butterfi.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

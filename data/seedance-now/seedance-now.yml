@@ -1,0 +1,25 @@
+name: Seedance Now
+description: Seedance Now is an independent browser studio for AI video and images using Seedance, Kling and GPT Image models.
+source_url: https://seedancenow.com
+category: AI Video
+tags:
+  - API
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is not affiliated with ByteDance. Users manage generated media in a private workspace, with free sign-up credits and an API.
+
+  ## Highlights
+
+  - Video generation
+  - Image generation
+  - Private workspace
+
+  ## Company facts
+
+  - **Website:** [seedancenow.com](https://seedancenow.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

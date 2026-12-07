@@ -1,0 +1,33 @@
+name: feld.ai
+description: feld.ai uses AI agents to read, check and hand over documents such as freight invoices and incoming invoices to ERP or document management systems.
+source_url: https://feld.ai
+category: AI Data & Analytics
+tags:
+  - Self-Hosted
+  - B2B
+  - Europe
+  - Austria
+featured: false
+location:
+  city: Dornbirn
+  country: Austria
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Solutions include freight cost auditing, invoice capture with e-invoices and an AI inbox. It can run in the vendor's hosting or on the customer's own systems.
+
+  ## Highlights
+
+  - Freight invoice audit
+  - Invoice capture
+  - ERP handover
+
+  ## Company facts
+
+  - **Website:** [feld.ai](https://feld.ai)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** Dornbirn, Austria
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

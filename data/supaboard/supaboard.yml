@@ -1,0 +1,25 @@
+name: Supaboard
+description: Supaboard is an AI agent that does the analyst job on a company's own database, answering questions with the SQL shown and producing dashboards, reports and alerts.
+source_url: https://supaboard.ai
+category: AI Data & Analytics
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Users connect files, databases and warehouses and ask in plain English. Viewers are free.
+
+  ## Highlights
+
+  - Natural language queries
+  - Dashboards
+  - Reports and alerts
+  - SQL transparency
+
+  ## Company facts
+
+  - **Website:** [supaboard.ai](https://supaboard.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

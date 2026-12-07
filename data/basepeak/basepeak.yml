@@ -1,0 +1,27 @@
+name: BasePeak
+description: BasePeak provides digital workspaces and AI agent systems under the customer's control, for public administrations and regulated companies.
+source_url: https://basepeak.io
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its BasePeak.AI agents work on the customer's data, hosted in Germany or on their own servers, built on open source. It lists ready integrations, a marketplace and a price calculator.
+
+  ## Highlights
+
+  - Sovereign AI agents
+  - Digital workspaces
+  - Integrations marketplace
+
+  ## Company facts
+
+  - **Website:** [basepeak.io](https://basepeak.io)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

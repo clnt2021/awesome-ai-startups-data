@@ -1,0 +1,27 @@
+name: Auto
+description: Auto (formerly AutoRouter) is a Mac app that gives Codex and Claude Code access to many more models and picks one for each coding task.
+source_url: https://auto.sh
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It builds a free AI coding benchmark from a team's merged pull requests, scores every model on that work, then tunes routing, skills and prompts.
+
+  ## Highlights
+
+  - Model routing
+  - Company benchmark
+  - Many models
+
+  ## Company facts
+
+  - **Website:** [auto.sh](https://auto.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

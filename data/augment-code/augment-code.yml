@@ -1,0 +1,30 @@
+name: Augment Code
+description: Augment Code is an AI coding platform built for large enterprise codebases, using a Context Engine that understands code across repositories.
+source_url: https://www.augmentcode.com
+category: AI Coding & Software Development
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+markdown: |
+  ## Overview
+
+  Products include a CLI, cloud agents and a software factory for coordinating agents across an organization. Engineers use it for completions and agentic development.
+
+  ## Highlights
+
+  - Context Engine
+  - Cloud agents
+  - CLI
+  - Cross-repo code understanding
+
+  ## Company facts
+
+  - **Website:** [augmentcode.com](https://www.augmentcode.com)
+  - **Sector:** AI Coding & Software Development
+  - **Headquarters:** United States
+updated_at: 2026-12-07 17:45

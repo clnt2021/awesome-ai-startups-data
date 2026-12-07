@@ -1,0 +1,26 @@
+name: Tintpad
+description: Tintpad is a free, open-source macOS launcher that opens a terminal in a chosen repo with Gemini CLI, Codex or Claude Code already started.
+source_url: https://tintpad.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users press a global hotkey, search for a repo and hit return.
+
+  ## Highlights
+
+  - Global hotkey
+  - Repo search
+  - Agent launch
+
+  ## Company facts
+
+  - **Website:** [tintpad.com](https://tintpad.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

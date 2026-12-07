@@ -1,0 +1,25 @@
+name: TruLens
+description: TruLens is an open-source tool for evaluating and tracing AI agents, instrumenting them with OpenTelemetry and scoring each step with LLM judges.
+source_url: https://www.trulens.org
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It supports feedback functions such as groundedness and relevance, and tracks multi-turn conversations.
+
+  ## Highlights
+
+  - Agent tracing
+  - LLM-judge evaluation
+  - Feedback functions
+
+  ## Company facts
+
+  - **Website:** [trulens.org](https://www.trulens.org)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Whisper API
+description: Whisper API is an audio and video transcription service powered by OpenAI Whisper, covering more than 98 languages and files up to 10GB.
+source_url: https://whisper-api.com
+category: AI Voice & Speech
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Results come back in minutes. Users start with a few free credits.
+
+  ## Highlights
+
+  - Transcription API
+  - 98+ languages
+  - Large files
+
+  ## Company facts
+
+  - **Website:** [whisper-api.com](https://whisper-api.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

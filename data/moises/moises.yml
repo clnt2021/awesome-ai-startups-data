@@ -1,0 +1,25 @@
+name: Moises
+description: Moises is an app for musicians that removes vocals, separates instruments, masters tracks and remixes songs with AI.
+source_url: https://moises.ai
+category: AI Music
+tags:
+  - Mobile App
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also detects pitch, beats and chords, and offers a metronome and tempo changer for practice.
+
+  ## Highlights
+
+  - Vocal remover
+  - Stem separation
+  - Chord detection
+  - Mastering
+
+  ## Company facts
+
+  - **Website:** [moises.ai](https://moises.ai)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

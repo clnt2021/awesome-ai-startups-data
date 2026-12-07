@@ -1,0 +1,27 @@
+name: deepset
+description: deepset makes the Haystack open-source framework and an enterprise platform for building AI agents and retrieval-based systems with full control.
+source_url: https://www.deepset.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Enterprise, public sector and defense teams use it for semantic search, question answering and document similarity in regulated settings.
+
+  ## Highlights
+
+  - Haystack framework
+  - Haystack Enterprise Platform
+  - Semantic search
+
+  ## Company facts
+
+  - **Website:** [deepset.ai](https://www.deepset.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

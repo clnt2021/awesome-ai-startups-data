@@ -1,0 +1,26 @@
+name: TrueFoundry
+description: TrueFoundry provides AI and MCP gateways for enterprises, used to deploy, secure and scale language models and agents.
+source_url: https://www.truefoundry.com
+category: AI Developer Platforms & APIs
+tags:
+  - Enterprise
+  - Self-Hosted
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It includes rate limiting, observability and compliance, and can deploy LLMOps tools and open-source models on a company's own Kubernetes infrastructure.
+
+  ## Highlights
+
+  - AI gateway
+  - MCP gateway
+  - Model deployment
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [truefoundry.com](https://www.truefoundry.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

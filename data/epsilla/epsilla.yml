@@ -1,0 +1,25 @@
+name: Epsilla
+description: "Epsilla offers agents as a service: a platform to build and manage vertical AI agents powered by a company's private data, with no coding required."
+source_url: https://epsilla.com
+category: AI Agents & Automation
+tags:
+  - API
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Enterprises create, launch and run tailored agents. It also offers HarnessRouter, an API for bringing agents into other apps.
+
+  ## Highlights
+
+  - No-code agent builder
+  - Private data grounding
+  - Agent API
+
+  ## Company facts
+
+  - **Website:** [epsilla.com](https://epsilla.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

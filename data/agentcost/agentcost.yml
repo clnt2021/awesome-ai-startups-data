@@ -1,0 +1,27 @@
+name: AgentCost
+description: AgentCost is open-source cost tracking for LLM usage, tying each call to OpenAI, Anthropic, Gemini or LangChain back to the agent and step behind it.
+source_url: https://agentcost.tech
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Free Plan
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It offers Python and TypeScript SDKs, an MCP connection, and tracking for Claude Code and Codex with spending guardrails. It is free to use.
+
+  ## Highlights
+
+  - Cost tracing
+  - SDKs
+  - Guardrails
+
+  ## Company facts
+
+  - **Website:** [agentcost.tech](https://agentcost.tech)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

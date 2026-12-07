@@ -1,0 +1,24 @@
+name: FluidDocs
+description: FluidDocs makes documents that readers can question, answering in the author's own voice, summarizing on demand and showing who read what.
+source_url: https://fluiddocs.ai
+category: AI Writing & Content
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Authors publish a document as an interactive HTML page and see page-by-page reader activity. It has templates, a command-line tool and a free start.
+
+  ## Highlights
+
+  - Interactive documents
+  - Reader Q&A
+  - Reader analytics
+  - Templates
+
+  ## Company facts
+
+  - **Website:** [fluiddocs.ai](https://fluiddocs.ai)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

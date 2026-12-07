@@ -1,0 +1,23 @@
+name: AEVS
+description: AEVS is an SDK that drops in to record each AI agent tool call and issues signed, tamper-evident receipts.
+source_url: https://aevs.fetch.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It adds verifiable execution records with two lines of code and needs no changes to the tools. It is in beta and comes from Fetch.ai.
+
+  ## Highlights
+
+  - Signed receipts
+  - SDK
+  - Tool call logging
+
+  ## Company facts
+
+  - **Website:** [aevs.fetch.ai](https://aevs.fetch.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

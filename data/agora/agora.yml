@@ -1,0 +1,24 @@
+name: Agora
+description: Agora provides real-time infrastructure for voice, video and conversational AI, including an engine for low-latency voice agents.
+source_url: https://www.agora.io
+category: AI Voice & Speech
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  The platform combines speech recognition, any LLM and text-to-speech for voice agents at global scale.
+
+  ## Highlights
+
+  - Real-time voice
+  - Conversational AI engine
+  - Video
+
+  ## Company facts
+
+  - **Website:** [agora.io](https://www.agora.io)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

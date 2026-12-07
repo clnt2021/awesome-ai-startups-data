@@ -1,0 +1,23 @@
+name: TryCase
+description: TryCase is an AI QA agent that tests each pull request from start to finish and reports bugs and verdicts with evidence on GitHub.
+source_url: https://trycase.dev
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It runs the app in disposable Linux environments and captures screenshots and recordings.
+
+  ## Highlights
+
+  - End-to-end PR testing
+  - Video evidence
+  - GitHub reports
+
+  ## Company facts
+
+  - **Website:** [trycase.dev](https://trycase.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

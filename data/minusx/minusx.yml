@@ -1,0 +1,27 @@
+name: MinusX
+description: MinusX is an open-source agentic data platform where AI analysts answer data questions on top of Metabase.
+source_url: https://minusx.ai
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is aimed at founders and can be self-hosted or used as a cloud service with a free try.
+
+  ## Highlights
+
+  - AI data analyst
+  - Metabase integration
+  - Agentic BI
+
+  ## Company facts
+
+  - **Website:** [minusx.ai](https://minusx.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,27 @@
+name: Flowly
+description: Flowly is a desktop AI agent the user owns and runs, acting across apps and browser tabs with their own model keys.
+source_url: https://www.useflowlyapp.com
+category: AI Assistants & Chatbots
+tags:
+  - Open Source
+  - Self-Hosted
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Its memory can be inspected and corrected by the user. The open-source core runs on the user's own machine. The app comes in English, Turkish and Spanish.
+
+  ## Highlights
+
+  - Actions across apps and tabs
+  - Inspectable memory
+  - Bring your own model keys
+
+  ## Company facts
+
+  - **Website:** [useflowlyapp.com](https://www.useflowlyapp.com)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

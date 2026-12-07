@@ -1,0 +1,26 @@
+name: kuku
+description: kuku is a Markdown knowledge base for macOS that works locally, with wikilinks, backlinks, a graph view and AI edits you can review as diffs.
+source_url: https://kuku.mom
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is a native app built with Tauri rather than Electron, works offline and avoids lock-in. It is open source, with Windows and Linux versions planned.
+
+  ## Highlights
+
+  - Markdown notes
+  - Backlinks and graph view
+  - AI editing with diffs
+
+  ## Company facts
+
+  - **Website:** [kuku.mom](https://kuku.mom)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

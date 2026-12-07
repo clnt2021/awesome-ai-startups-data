@@ -1,0 +1,26 @@
+name: Printing Press
+description: Printing Press is an open-source generator that turns an API spec, a website or a fan project into an agent-first Go command-line tool, a skill for Claude Code and an MCP server.
+source_url: https://printingpress.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  One command produces the files agents need to use a service.
+
+  ## Highlights
+
+  - CLI generation
+  - MCP server output
+  - Agent skills
+
+  ## Company facts
+
+  - **Website:** [printingpress.dev](https://printingpress.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

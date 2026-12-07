@@ -1,0 +1,23 @@
+name: Gigantor Technologies
+description: Gigantor maps supported CNN workloads onto deterministic streaming inference hardware for edge vision, with an FPGA proof and a path to ASIC.
+source_url: https://gigantor.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+featured: false
+markdown: |
+  ## Overview
+
+  The design uses local memory and fixed-point contracts to run neural networks predictably on the device.
+
+  ## Highlights
+
+  - Streaming CNN inference hardware
+  - Fixed-point contracts
+  - FPGA and ASIC path
+
+  ## Company facts
+
+  - **Website:** [gigantor.com](https://gigantor.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

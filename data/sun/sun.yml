@@ -1,0 +1,22 @@
+name: Sun
+description: Sun combines its own voice-first AI model with a realtime API, designed for several people talking together rather than a single user and a bot.
+source_url: https://www.getsun.io
+category: AI Voice & Speech
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers use it to create real-time voice experiences where a group converses with an AI.
+
+  ## Highlights
+
+  - Realtime voice API
+  - Collaborative voice interaction
+
+  ## Company facts
+
+  - **Website:** [getsun.io](https://www.getsun.io)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

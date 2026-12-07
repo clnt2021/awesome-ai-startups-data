@@ -1,0 +1,28 @@
+name: Replicate
+description: Replicate lets developers call open-source machine learning models through a cloud API, with serverless hosting.
+source_url: https://replicate.com
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Open Source
+  - Free Plan
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Models for image, video and other tasks are called over a REST API. Users can try it for free, and an enterprise plan is available.
+
+  ## Highlights
+
+  - Model hosting
+  - REST API
+  - Open-source models
+
+  ## Company facts
+
+  - **Website:** [replicate.com](https://replicate.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

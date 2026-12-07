@@ -1,0 +1,25 @@
+name: Nabla
+description: Nabla is a clinical AI layer that adds ambient note-taking, dictation and coding help to Epic and other major EHRs.
+source_url: https://www.nabla.com
+category: AI for Healthcare & Life Sciences
+tags:
+  - API
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It writes clinical documentation automatically from conversations with patients for health systems, with integrations and an API.
+
+  ## Highlights
+
+  - Ambient documentation
+  - Dictation
+  - Coding support
+
+  ## Company facts
+
+  - **Website:** [nabla.com](https://www.nabla.com)
+  - **Sector:** AI for Healthcare & Life Sciences
+updated_at: 2026-12-07 17:45

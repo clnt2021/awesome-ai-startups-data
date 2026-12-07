@@ -1,0 +1,32 @@
+name: Civitai
+description: Civitai is a community platform for sharing AI image generation models and resources, mainly used by the Stable Diffusion open source community.
+source_url: https://civitai.com
+category: AI Image Generation & Editing
+tags:
+  - Consumer
+  - Open Source
+  - North America
+  - United States
+featured: false
+location:
+  city: Boise
+  country: United States
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Creators upload, browse and download models and images made with them. It is a web platform.
+
+  ## Highlights
+
+  - Model sharing
+  - Image generation models
+
+  ## Company facts
+
+  - **Website:** [civitai.com](https://civitai.com)
+  - **Sector:** AI Image Generation & Editing
+  - **Headquarters:** Boise, United States
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

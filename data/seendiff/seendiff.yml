@@ -1,0 +1,26 @@
+name: seendiff
+description: seendiff is a local diff viewer for large code changes, made for reviewing what AI coding agents produce while tracking what has been seen.
+source_url: https://seendiff.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs locally, is free and open source.
+
+  ## Highlights
+
+  - Large diff viewer
+  - Review progress tracking
+
+  ## Company facts
+
+  - **Website:** [seendiff.com](https://seendiff.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

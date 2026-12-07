@@ -1,0 +1,30 @@
+name: Baichuan
+description: Baichuan is a Chinese AI company building large language models, aiming to give people broad access to knowledge and professional services.
+source_url: https://www.baichuan-ai.com
+category: Foundation Models & AI Labs
+tags:
+  - Asia
+  - China
+featured: false
+location:
+  city: Beijing
+  country: China
+collections:
+  - asian-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its stated aim is to build a leading base model for China through advances in language AI.
+
+  ## Highlights
+
+  - Large language models
+
+  ## Company facts
+
+  - **Website:** [baichuan-ai.com](https://www.baichuan-ai.com)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Beijing, China
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

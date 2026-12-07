@@ -1,0 +1,27 @@
+name: Defog
+description: Defog offers a fine-tuned language model that works as an AI data analyst on a company's own data.
+source_url: https://defog.ai
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - Enterprise
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users ask questions about enterprise data and get answers without waiting on analysts. It also maintains SQLCoder, a model for writing SQL.
+
+  ## Highlights
+
+  - AI data analyst
+  - SQLCoder
+  - Fine-tuned LLM
+
+  ## Company facts
+
+  - **Website:** [defog.ai](https://defog.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

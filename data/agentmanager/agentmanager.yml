@@ -1,0 +1,23 @@
+name: AgentManager
+description: AgentManager is a macOS app that shows one floating window per Claude Code session and flags when Claude needs input.
+source_url: https://agentmgr.app
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is free to use and has a Pro plan.
+
+  ## Highlights
+
+  - Session monitor
+  - Input alerts
+
+  ## Company facts
+
+  - **Website:** [agentmgr.app](https://agentmgr.app)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Code By AI
+description: Code By AI is a third-party API gateway that gives developers one key for Claude, GPT, Gemini, Grok and DeepSeek models, billed per token.
+source_url: https://www.codebyai.net
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It is aimed at people running coding agents such as Claude Code and Codex who want prepaid access to many models without a subscription. The gateway is independent of the model makers.
+
+  ## Highlights
+
+  - One API key for many models
+  - Pay per token
+  - Coding agent support
+
+  ## Company facts
+
+  - **Website:** [codebyai.net](https://www.codebyai.net)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

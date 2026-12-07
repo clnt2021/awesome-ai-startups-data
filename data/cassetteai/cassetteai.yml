@@ -1,0 +1,25 @@
+name: CassetteAI
+description: CassetteAI makes small generative audio models for music, sound effects and text-to-speech that run on edge hardware.
+source_url: https://cassetteai.com
+category: AI Music
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  One SDK covers all three modalities on device with no servers. The models are about 300 million parameters with latency under 50 ms.
+
+  ## Highlights
+
+  - Music generation
+  - Sound effects
+  - Text-to-speech
+  - On-device SDK
+
+  ## Company facts
+
+  - **Website:** [cassetteai.com](https://cassetteai.com)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

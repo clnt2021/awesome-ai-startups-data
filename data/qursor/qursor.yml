@@ -1,0 +1,23 @@
+name: Qursor
+description: Qursor is a Chrome extension for inspecting any website, pointing at exact UI elements and copying structured, code-aware context for an AI coding assistant.
+source_url: https://qursor.xyz
+category: AI Coding & Software Development
+tags:
+  - Browser Extension
+featured: false
+markdown: |
+  ## Overview
+
+  It aims to stop agents from editing the wrong element and to save tokens when describing UI changes. Pricing and help pages are on the site.
+
+  ## Highlights
+
+  - Visual element inspection
+  - UI annotations
+  - Code-aware context copy
+
+  ## Company facts
+
+  - **Website:** [qursor.xyz](https://qursor.xyz)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

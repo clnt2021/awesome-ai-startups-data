@@ -1,0 +1,26 @@
+name: TabbyML
+description: TabbyML inspects AI agent runs to find recurring failure patterns and delivers verified improvements.
+source_url: https://tabby.tabbyml.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It started as a self-hosted, open-source coding assistant that teams run on their own infrastructure, and now focuses on making agent-built software measurably better.
+
+  ## Highlights
+
+  - Failure pattern analysis
+  - Verified improvements
+  - Self-hosted coding assistant
+
+  ## Company facts
+
+  - **Website:** [tabby.tabbyml.com](https://tabby.tabbyml.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

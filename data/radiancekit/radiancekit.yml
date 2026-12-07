@@ -1,0 +1,23 @@
+name: RadianceKit
+description: RadianceKit is a native Mac app for 3D Gaussian Splatting that imports photos or video, trains on the Apple Silicon GPU, then edits and exports the scene.
+source_url: https://www.radiancekit.de
+category: AI Design & 3D
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Everything runs locally with no cloud and no command-line tools. A companion iPhone capture app is free on the App Store, and a gallery shows community scenes.
+
+  ## Highlights
+
+  - Photo and video import
+  - On-device training
+  - Scene editing and export
+
+  ## Company facts
+
+  - **Website:** [radiancekit.de](https://www.radiancekit.de)
+  - **Sector:** AI Design & 3D
+updated_at: 2026-12-07 17:45

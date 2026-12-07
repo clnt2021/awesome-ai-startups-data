@@ -1,0 +1,32 @@
+name: Score Agency
+description: Score Agency is a Dutch digital agency that builds apps, websites, web shops and AI solutions for organizations.
+source_url: https://scoreagency.nl
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Netherlands
+featured: false
+location:
+  city: Enschede
+  country: Netherlands
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Services cover iOS and Android apps, web development and AI work.
+
+  ## Highlights
+
+  - App development
+  - Web development
+  - AI solutions
+
+  ## Company facts
+
+  - **Website:** [scoreagency.nl](https://scoreagency.nl)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Enschede, Netherlands
+  - **Founded:** 2009
+updated_at: 2026-12-07 17:45

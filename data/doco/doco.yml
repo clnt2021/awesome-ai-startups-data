@@ -1,0 +1,24 @@
+name: Doco
+description: Doco is a lively Android companion for staying focused, listening to music and getting through the day, plus an optional Windows desktop visitor.
+source_url: https://getdoco.app
+category: AI Companions & Characters
+tags:
+  - Mobile App
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It has a playful Everyday mode and a calm Focus mode. Users supply their own API key to power it.
+
+  ## Highlights
+
+  - Everyday and Focus modes
+  - Music suggestions
+  - Windows desktop visitor
+
+  ## Company facts
+
+  - **Website:** [getdoco.app](https://getdoco.app)
+  - **Sector:** AI Companions & Characters
+updated_at: 2026-12-07 17:45

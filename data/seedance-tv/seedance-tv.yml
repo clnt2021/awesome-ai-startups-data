@@ -1,0 +1,25 @@
+name: Seedance TV
+description: Seedance TV offers AI video generation with Seedance, Veo and Kling models, plus a video agent that plans shots into videos up to 2.5 minutes.
+source_url: https://www.seedance.tv
+category: AI Video
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Tools cover video from text, images or references, plus lip sync, motion control and an upscaler. It has a free start.
+
+  ## Highlights
+
+  - Text and image to video
+  - Video agent
+  - Lip sync
+  - Upscaler
+
+  ## Company facts
+
+  - **Website:** [seedance.tv](https://www.seedance.tv)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

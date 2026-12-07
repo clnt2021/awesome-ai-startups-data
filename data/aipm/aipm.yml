@@ -1,0 +1,26 @@
+name: AIPM
+description: AIPM is a registry and command-line tool for discovering, installing, publishing and maintaining reusable agent skills across Claude Code, Codex and Cursor.
+source_url: https://www.aipm-registry.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers browse skills and prompts, see what each does, then add it with a single command. Publishers can list their own skills. The tool is open source.
+
+  ## Highlights
+
+  - Skill registry
+  - One-command install
+  - Skill publishing
+  - Prompt library
+
+  ## Company facts
+
+  - **Website:** [aipm-registry.com](https://www.aipm-registry.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

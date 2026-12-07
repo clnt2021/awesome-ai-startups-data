@@ -1,0 +1,35 @@
+name: Eden AI
+description: Eden AI is an AI gateway and model router giving developers one OpenAI-compatible API to roughly a thousand models.
+source_url: https://www.edenai.co
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Enterprise
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Villeurbanne
+  country: France
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Teams can route by cost, set budgets and control which models each team may use. Other AI features, such as chat, run through the same API.
+
+  ## Highlights
+
+  - OpenAI-compatible API
+  - LLM routing
+  - Budgets
+  - Team model access
+
+  ## Company facts
+
+  - **Website:** [edenai.co](https://www.edenai.co)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Villeurbanne, France
+  - **Founded:** 2020
+updated_at: 2026-12-07 17:45

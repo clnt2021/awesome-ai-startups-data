@@ -1,0 +1,23 @@
+name: Rainforest QA
+description: Rainforest QA is a test automation platform for growing SaaS teams that runs end-to-end tests and repairs them with self-healing AI.
+source_url: https://www.rainforestqa.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It aims to cut test maintenance work. The platform combines AI-assisted testing paired with crowd-sourced manual testing.
+
+  ## Highlights
+
+  - End-to-end test automation
+  - Self-healing tests
+  - Crowd-sourced manual testing
+
+  ## Company facts
+
+  - **Website:** [rainforestqa.com](https://www.rainforestqa.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

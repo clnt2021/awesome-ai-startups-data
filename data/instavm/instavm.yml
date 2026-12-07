@@ -1,0 +1,24 @@
+name: InstaVM
+description: InstaVM runs AI agents in isolated cloud computers built on Firecracker microVMs that boot in under 200 milliseconds.
+source_url: https://instavm.io
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It acts as a production control plane where agents are observable and controlled like servers, with runtime, storage and networking included. Docs and pricing are public.
+
+  ## Highlights
+
+  - Firecracker microVMs
+  - Agent sandboxes
+  - Observability and controls
+
+  ## Company facts
+
+  - **Website:** [instavm.io](https://instavm.io)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

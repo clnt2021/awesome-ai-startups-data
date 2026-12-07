@@ -1,0 +1,24 @@
+name: SF Compute
+description: SF Compute lets teams buy and resell large GPU clusters from the terminal, so they can get compute without overbuying.
+source_url: https://sfcompute.com
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Clusters are vetted and can be subleased. The service has a dashboard, docs and a login.
+
+  ## Highlights
+
+  - GPU clusters
+  - Resale marketplace
+  - Terminal access
+
+  ## Company facts
+
+  - **Website:** [sfcompute.com](https://sfcompute.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

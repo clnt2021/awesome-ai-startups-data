@@ -1,0 +1,25 @@
+name: fx
+description: fx is a tiny, open-source native coding agent from Vercel, a minimal command-line tool written in Zig.
+source_url: https://fx.sh
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is built for research and for embedding in larger systems, and is marked experimental with frequent changes.
+
+  ## Highlights
+
+  - Command-line coding agent
+  - Embeddable library
+  - Minimal footprint
+
+  ## Company facts
+
+  - **Website:** [fx.sh](https://fx.sh)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

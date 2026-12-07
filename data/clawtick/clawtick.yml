@@ -1,0 +1,23 @@
+name: ClawTick
+description: ClawTick is a cloud scheduler for AI agents, that runs LangChain, CrewAI and custom agent jobs from the command line.
+source_url: https://clawtick.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It includes monitoring, alerts and logs.
+
+  ## Highlights
+
+  - Agent task scheduling
+  - Monitoring and alerts
+  - CLI-first
+
+  ## Company facts
+
+  - **Website:** [clawtick.com](https://clawtick.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

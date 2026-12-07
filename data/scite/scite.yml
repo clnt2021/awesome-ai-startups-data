@@ -1,0 +1,24 @@
+name: Scite
+description: Scite searches more than 300 million scholarly articles and gives answers with citations showing how each claim is supported or disputed.
+source_url: https://scite.ai
+category: AI Search & Research
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Features include an AI assistant grounded in research, full-text citation search and collections for organizing papers. An MCP connection and an API give programmatic access.
+
+  ## Highlights
+
+  - Citation search
+  - AI assistant
+  - Collections
+  - API
+
+  ## Company facts
+
+  - **Website:** [scite.ai](https://scite.ai)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

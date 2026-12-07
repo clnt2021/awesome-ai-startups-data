@@ -1,0 +1,32 @@
+name: Mindalizer
+description: Mindalizer is a boutique AI consulting firm offering AI agents on n8n, Jira and other Atlassian rollouts, and readiness of websites for LLMs.
+source_url: https://www.mindalizer.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Portugal
+featured: false
+location:
+  city: Lisbon
+  country: Portugal
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It builds AI systems and operational systems for clients.
+
+  ## Highlights
+
+  - AI agents on n8n
+  - Atlassian implementations
+  - LLM readiness
+
+  ## Company facts
+
+  - **Website:** [mindalizer.com](https://www.mindalizer.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Lisbon, Portugal
+  - **Founded:** 2014
+updated_at: 2026-12-07 17:45

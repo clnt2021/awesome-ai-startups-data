@@ -1,0 +1,25 @@
+name: Zed
+description: Zed is a fast multiplayer code editor written in Rust with built-in AI assistance, made by the team behind Atom and Tree-sitter.
+source_url: https://zed.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams edit code together in real time and use AI features inside the editor. It supports extensions and has documentation and pricing pages.
+
+  ## Highlights
+
+  - Multiplayer editing
+  - Integrated AI assistance
+  - Extensions
+
+  ## Company facts
+
+  - **Website:** [zed.dev](https://zed.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

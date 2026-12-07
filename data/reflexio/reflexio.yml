@@ -1,0 +1,26 @@
+name: Reflexio
+description: Reflexio is an agent learning platform that lets AI agents learn from user corrections, failures and successes so they do not repeat mistakes.
+source_url: https://www.reflexio.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Corrections given in one conversation are kept and reused in later ones. It has documentation, integration guides and paid plans, with open-source code.
+
+  ## Highlights
+
+  - Learning from corrections
+  - Agent memory
+  - Integrations
+
+  ## Company facts
+
+  - **Website:** [reflexio.ai](https://www.reflexio.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

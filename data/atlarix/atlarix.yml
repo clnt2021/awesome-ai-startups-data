@@ -1,0 +1,25 @@
+name: Atlarix
+description: Atlarix is a private AI coding agent workstation for engineering teams, covering plan, build, review and test, on macOS, Windows and Linux.
+source_url: https://atlarix.dev
+category: AI Coding & Software Development
+tags:
+  - Self-Hosted
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It keeps notes on a codebase and works with many model providers, local models or the user's own keys. It includes a CLI, a cloud reviewer and an editor extension.
+
+  ## Highlights
+
+  - Coding agent
+  - Code review
+  - CLI
+  - Codebase notes
+
+  ## Company facts
+
+  - **Website:** [atlarix.dev](https://atlarix.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

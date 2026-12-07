@@ -1,0 +1,25 @@
+name: Parallel
+description: Parallel Web Systems builds search and research APIs that let AI agents look up, read, monitor and reason over online information.
+source_url: https://parallel.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It returns source URLs and Markdown excerpts and offers a hosted search MCP, with a free start for developers.
+
+  ## Highlights
+
+  - Web search API
+  - Page extraction
+  - Research API
+  - Search MCP
+
+  ## Company facts
+
+  - **Website:** [parallel.ai](https://parallel.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

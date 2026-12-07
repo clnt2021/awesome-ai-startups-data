@@ -1,0 +1,34 @@
+name: Saillent
+description: Saillent is an AI action firewall that secures, audits and governs agents, language models and MCP tool use in real time for regulated enterprises.
+source_url: https://saillent.com
+category: AI Security, Safety & Governance
+tags:
+  - Open Source
+  - Enterprise
+  - North America
+  - Canada
+featured: false
+location:
+  city: Ottawa
+  country: Canada
+collections:
+  - open-source-ai-companies
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It includes a policy engine and a live dashboard and supports model risk rules for banks. Parts of it are open source.
+
+  ## Highlights
+
+  - AI action firewall
+  - Policy engine
+  - Live dashboard
+
+  ## Company facts
+
+  - **Website:** [saillent.com](https://saillent.com)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Ottawa, Canada
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

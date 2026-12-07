@@ -1,0 +1,33 @@
+name: Unolabs
+description: Unolabs is a data and AI engineering consultancy building governed data platforms and production AI systems for large enterprises.
+source_url: https://unolabs.com
+category: AI Data & Analytics
+tags:
+  - B2B
+  - Enterprise
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: Kingston upon Thames
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Services include SAP modernisation alongside AI work. It targets enterprises that want a first production release within a few months.
+
+  ## Highlights
+
+  - Data platforms
+  - Production AI systems
+  - SAP modernisation
+
+  ## Company facts
+
+  - **Website:** [unolabs.com](https://unolabs.com)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** Kingston upon Thames, United Kingdom
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

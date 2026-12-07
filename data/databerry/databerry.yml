@@ -1,0 +1,24 @@
+name: Databerry
+description: Databerry is a startup dashboard that puts Stripe, PostHog, Google Analytics, Calendly and Sentry metrics side by side with an AI agent.
+source_url: https://www.databerry.app
+category: AI Data & Analytics
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It merges users across tools and keeps a project timeline for founders who juggle many services.
+
+  ## Highlights
+
+  - Metrics from many tools
+  - Merged users
+  - Project timeline
+  - AI agent
+
+  ## Company facts
+
+  - **Website:** [databerry.app](https://www.databerry.app)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

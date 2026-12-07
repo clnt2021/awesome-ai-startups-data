@@ -1,0 +1,24 @@
+name: LemonSlice
+description: "LemonSlice offers an API for real-time avatars: one image becomes a talking video agent inside a product or website."
+source_url: https://lemonslice.com
+category: AI Video
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Avatars deliver live conversation over WebRTC, with facial expressions, matched lip movement and body language. It works with LiveKit, Pipecat and Agora, and docs and example projects are available.
+
+  ## Highlights
+
+  - Real-time avatars
+  - Image-to-avatar
+  - WebRTC streaming
+
+  ## Company facts
+
+  - **Website:** [lemonslice.com](https://lemonslice.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

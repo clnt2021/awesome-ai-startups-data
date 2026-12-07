@@ -1,0 +1,26 @@
+name: Alysis Code
+description: Alysis Code is an open-source AI agent for coding and everyday computer tasks, running as a command-line tool and a desktop app.
+source_url: https://alysiscode.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users pick the model they want, and local ones through Ollama and LM Studio are supported.
+
+  ## Highlights
+
+  - Command-line agent
+  - Desktop app
+  - Any model
+  - Local models
+
+  ## Company facts
+
+  - **Website:** [alysiscode.com](https://alysiscode.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

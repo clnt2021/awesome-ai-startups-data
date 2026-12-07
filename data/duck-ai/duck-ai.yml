@@ -1,0 +1,24 @@
+name: Duck.ai
+description: Duck.ai is a private AI chat from DuckDuckGo that gives access to several well-known models without requiring an account.
+source_url: https://duck.ai
+category: AI Assistants & Chatbots
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Conversations are kept private from outside parties, and the service is free to use. It runs in the browser.
+
+  ## Highlights
+
+  - Private AI chat
+  - Multiple models
+  - No account required
+
+  ## Company facts
+
+  - **Website:** [duck.ai](https://duck.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

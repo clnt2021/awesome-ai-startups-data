@@ -1,0 +1,23 @@
+name: EasyCircuit
+description: EasyCircuit is an AI circuit copilot that turns a plain-language electronics project into a circuit, finds matching parts and guides the first build.
+source_url: https://easycircuit.app
+category: AI for Science, Industry & Climate
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It targets beginners with no electronics experience. Users describe the project in an online editor, and the tool sources components and walks them through assembly.
+
+  ## Highlights
+
+  - Circuit design from text
+  - Parts sourcing
+  - Build guidance
+
+  ## Company facts
+
+  - **Website:** [easycircuit.app](https://easycircuit.app)
+  - **Sector:** AI for Science, Industry & Climate
+updated_at: 2026-12-07 17:45

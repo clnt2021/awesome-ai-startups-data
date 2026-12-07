@@ -1,0 +1,31 @@
+name: Tana
+description: Tana is a meeting platform in which AI agents carry out tasks during video calls, using the live transcript and shared screen.
+source_url: https://tana.inc
+category: AI Productivity & Workplace
+tags:
+  - B2B
+  - Europe
+  - Norway
+featured: false
+location:
+  country: Norway
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Teams connect their own Claude or ChatGPT to the meeting, and no bot joins the call. It is separate from the company's Tana outliner note-taking product.
+
+  ## Highlights
+
+  - Agentic meetings
+  - Live transcript context
+  - Screen sharing
+
+  ## Company facts
+
+  - **Website:** [tana.inc](https://tana.inc)
+  - **Sector:** AI Productivity & Workplace
+  - **Headquarters:** Norway
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

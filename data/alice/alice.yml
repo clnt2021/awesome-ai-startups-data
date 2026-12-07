@@ -1,0 +1,30 @@
+name: Alice
+description: Alice provides safety and security tooling for companies building AI, protecting each layer of an AI system before and after deployment.
+source_url: https://alice.io
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: New York
+  country: United States
+markdown: |
+  ## Overview
+
+  It is an Israeli-American firm working on adversarial machine learning and generative AI risk.
+
+  ## Highlights
+
+  - AI safeguards
+  - Adversarial testing
+
+  ## Company facts
+
+  - **Website:** [alice.io](https://alice.io)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** New York, United States
+  - **Founded:** 2018
+updated_at: 2026-12-07 17:45

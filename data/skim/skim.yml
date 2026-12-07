@@ -1,0 +1,28 @@
+name: Skim
+description: Skim is a free email client for Windows, released as open source, with an AI copilot built in, a fast native core and search that works offline.
+source_url: https://skim-tech.com
+category: AI Productivity & Workplace
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users bring their own AI key. The installer is small and the app works offline.
+
+  ## Highlights
+
+  - AI email copilot
+  - Offline-first
+  - Instant search
+  - Bring your own key
+
+  ## Company facts
+
+  - **Website:** [skim-tech.com](https://skim-tech.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

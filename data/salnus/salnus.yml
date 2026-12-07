@@ -1,0 +1,30 @@
+name: Salnus
+description: Salnus makes vendor-neutral, software-only AI for orthopedic imaging that offers a viewer, bone segmentation, 3D models and measurements from CT scans.
+source_url: https://www.salnus.com
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+  - Middle East
+  - Turkey
+featured: false
+location:
+  city: Istanbul
+  country: Turkey
+markdown: |
+  ## Overview
+
+  It integrates with any implant maker's products and is marked for research use only.
+
+  ## Highlights
+
+  - Bone segmentation
+  - 3D models
+  - CT measurement
+
+  ## Company facts
+
+  - **Website:** [salnus.com](https://www.salnus.com)
+  - **Sector:** AI for Healthcare & Life Sciences
+  - **Headquarters:** Istanbul, Turkey
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

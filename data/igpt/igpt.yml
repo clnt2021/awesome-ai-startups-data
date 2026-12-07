@@ -1,0 +1,24 @@
+name: iGPT
+description: iGPT is an email intelligence API that indexes threads and attachments and gives AI agents cited, structured context.
+source_url: https://agent200.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers connect their users' email and an agent gets a sourced answer in one request. It is part of the Agent200 connector platform and is offered as a premium connector.
+
+  ## Highlights
+
+  - Email indexing
+  - Cited answers
+  - Structured JSON context
+
+  ## Company facts
+
+  - **Website:** [agent200.com](https://agent200.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

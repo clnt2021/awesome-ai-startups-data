@@ -1,0 +1,23 @@
+name: TrackMCP
+description: TrackMCP provides analytics for MCP servers, showing who uses them, what those users attempt and what could be better.
+source_url: https://www.trackmcp.com
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It installs with one line and also hosts a directory of MCP servers.
+
+  ## Highlights
+
+  - MCP server analytics
+  - Usage insights
+  - MCP directory
+
+  ## Company facts
+
+  - **Website:** [trackmcp.com](https://www.trackmcp.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

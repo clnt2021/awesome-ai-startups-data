@@ -1,0 +1,22 @@
+name: buildpipe
+description: buildpipe is an AI-powered pipeline automation app for developers that runs natively on their own machine.
+source_url: https://www.buildpipe.com
+category: AI Agents & Automation
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  Developers build automation pipelines on their own computer rather than in a hosted service.
+
+  ## Highlights
+
+  - Pipeline automation
+  - Local-first
+
+  ## Company facts
+
+  - **Website:** [buildpipe.com](https://www.buildpipe.com)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

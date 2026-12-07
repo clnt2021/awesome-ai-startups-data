@@ -1,0 +1,23 @@
+name: waifu2x
+description: waifu2x is a web tool that upscales anime-style art and photos with AI.
+source_url: https://waifu2x.net
+category: AI Image Generation & Editing
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  The site moved to waifu2x.net, is available in many languages and updates its models over time.
+
+  ## Highlights
+
+  - Image upscaling
+  - Anime art
+  - Noise reduction
+
+  ## Company facts
+
+  - **Website:** [waifu2x.net](https://waifu2x.net)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

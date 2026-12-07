@@ -1,0 +1,33 @@
+name: The AI Lab
+description: The AI Lab maintains the Trust Identity Protocol, a way to verify content provenance and hold AI agents accountable.
+source_url: https://theailab.org
+category: AI Security, Safety & Governance
+tags:
+  - Open Source
+  - North America
+  - United States
+featured: false
+location:
+  city: Newark
+  country: United States
+collections:
+  - open-source-ai-companies
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Creators can sign digital content permanently using the protocol.
+
+  ## Highlights
+
+  - Trust Identity Protocol
+  - Content provenance
+  - Agent accountability
+
+  ## Company facts
+
+  - **Website:** [theailab.org](https://theailab.org)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Newark, United States
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

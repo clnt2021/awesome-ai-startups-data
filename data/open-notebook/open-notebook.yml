@@ -1,0 +1,26 @@
+name: Open Notebook
+description: Open Notebook is a research and note-taking platform with AI, released as open source, that serves as a more flexible, private alternative to NotebookLM.
+source_url: https://www.open-notebook.ai
+category: AI Search & Research
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users keep control of their research and learning data. The project has a community on GitHub and Discord.
+
+  ## Highlights
+
+  - AI research notebook
+  - Private data
+  - Open source
+
+  ## Company facts
+
+  - **Website:** [open-notebook.ai](https://www.open-notebook.ai)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,32 @@
+name: Mixpanel
+description: Mixpanel is a product analytics platform that shows teams how people use their software, and adds AI-generated insights, feature flags, experiments and session replay.
+source_url: https://mixpanel.com
+category: AI Data & Analytics
+tags:
+  - Free Plan
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  Product teams track funnels and retention and test changes in one tool. It is delivered as a web platform with a free way to get started and paid tiers, and it is available to teams of different sizes.
+
+  ## Highlights
+
+  - Product analytics
+  - Session replay
+  - Experiments
+  - Feature flags
+
+  ## Company facts
+
+  - **Website:** [mixpanel.com](https://mixpanel.com)
+  - **Sector:** AI Data & Analytics
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2009
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,22 @@
+name: Spell
+description: Spell is an AI document generator and writing copilot that takes users from a blank page to a polished document.
+source_url: https://spellapp.com
+category: AI Writing & Content
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It is pitched as an AI alternative to Google Docs, for writing better documents than a general-purpose chatbot.
+
+  ## Highlights
+
+  - Document generation
+  - Writing copilot
+
+  ## Company facts
+
+  - **Website:** [spellapp.com](https://spellapp.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

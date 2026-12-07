@@ -1,0 +1,28 @@
+name: Atomic Agent
+description: Atomic Agent is an open-source agent on the user's own Mac, Windows or Linux machine that operates the browser, files, shell and git.
+source_url: https://atomicagent.io
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It runs open-weight models locally with no cloud, account or API key, installs with one command and has a terminal interface.
+
+  ## Highlights
+
+  - Local agent
+  - Browser and shell control
+  - Open-weight models
+  - CLI
+
+  ## Company facts
+
+  - **Website:** [atomicagent.io](https://atomicagent.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

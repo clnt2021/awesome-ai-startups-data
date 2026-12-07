@@ -1,0 +1,24 @@
+name: SKI
+description: "SKI is a Mac coding harness controlled by voice: developers speak to their agents and hear them reply."
+source_url: https://justski.it
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It runs Claude Code, Codex, Cursor and OpenCode next to each other and alerts the user when one needs input. A free plan exists.
+
+  ## Highlights
+
+  - Voice coding
+  - Multi-agent harness
+  - Agent alerts
+
+  ## Company facts
+
+  - **Website:** [justski.it](https://justski.it)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

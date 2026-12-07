@@ -1,0 +1,24 @@
+name: Leonardo.Ai
+description: Leonardo.Ai generates production-quality image and video assets for creative projects, with an API for video from text or images.
+source_url: https://leonardo.ai
+category: AI Image Generation & Editing
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  The API handles several video models, including Motion 2.0, Veo 3 and Kling, with style control and frame interpolation.
+
+  ## Highlights
+
+  - Image generation
+  - Text-to-video API
+  - Image-to-video
+
+  ## Company facts
+
+  - **Website:** [leonardo.ai](https://leonardo.ai)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

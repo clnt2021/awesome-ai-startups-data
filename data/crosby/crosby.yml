@@ -1,0 +1,22 @@
+name: Crosby
+description: Crosby is a law firm built around AI, where lawyers and AI together review contracts such as NDAs, MSAs and DPAs within an hour.
+source_url: https://crosby.ai
+category: AI for Legal
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Clients send contracts and receive reviews from expert lawyers working with AI. The firm also runs a fellowship and a speaker series.
+
+  ## Highlights
+
+  - Contract review
+  - NDAs, MSAs and DPAs
+
+  ## Company facts
+
+  - **Website:** [crosby.ai](https://crosby.ai)
+  - **Sector:** AI for Legal
+updated_at: 2026-12-07 17:45

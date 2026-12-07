@@ -1,0 +1,33 @@
+name: VideoGen
+description: VideoGen is an AI video creation platform with workflows for training, marketing, ecommerce and explainers, plus a REST API and SDKs.
+source_url: https://videogen.io
+category: AI Video
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Use cases include product ads, AI UGC ads, explainer and tutorial videos and localization. The API covers script-to-video, voiceover and slideshows.
+
+  ## Highlights
+
+  - Product ads
+  - Explainer videos
+  - Localization
+  - Script-to-video API
+
+  ## Company facts
+
+  - **Website:** [videogen.io](https://videogen.io)
+  - **Sector:** AI Video
+  - **Headquarters:** United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

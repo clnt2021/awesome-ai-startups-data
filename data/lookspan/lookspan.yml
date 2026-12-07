@@ -1,0 +1,24 @@
+name: Lookspan
+description: Lookspan runs observability for AI agents on your own machine with a single command, offering traces, a timeline view, cost tracking and replay.
+source_url: https://fervon.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Self-Hosted
+featured: false
+markdown: |
+  ## Overview
+
+  It also supports LLM-as-judge scoring and datasets. The same maker offers claudescope, a CLI that indexes local Claude Code session transcripts into a searchable dashboard.
+
+  ## Highlights
+
+  - Agent traces
+  - Cost tracking
+  - LLM-as-judge
+  - Session search
+
+  ## Company facts
+
+  - **Website:** [fervon.dev](https://fervon.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

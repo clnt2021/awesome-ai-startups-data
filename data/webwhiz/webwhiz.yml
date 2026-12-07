@@ -1,0 +1,24 @@
+name: WebWhiz
+description: WebWhiz trains a ChatGPT-style chatbot on a company's website data so it can answer support questions instantly.
+source_url: https://www.webwhiz.ai
+category: AI Assistants & Chatbots
+tags:
+  - Self-Hosted
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Businesses launch an assistant that knows their product. It has a reseller program and a self-hosting option.
+
+  ## Highlights
+
+  - Website-trained chatbot
+  - Customer support answers
+  - Self-hosting
+
+  ## Company facts
+
+  - **Website:** [webwhiz.ai](https://www.webwhiz.ai)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

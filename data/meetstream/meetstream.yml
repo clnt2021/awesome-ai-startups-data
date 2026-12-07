@@ -1,0 +1,25 @@
+name: MeetStream
+description: MeetStream is an API for building meeting bots that join, record, stream and transcribe calls on Microsoft Teams, Google Meet and Zoom.
+source_url: https://www.meetstream.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers use one API and can push meeting data to CRMs and other systems. It also supports voice agents and offers free credit to start.
+
+  ## Highlights
+
+  - Meeting bot API
+  - Transcription
+  - CRM data push
+
+  ## Company facts
+
+  - **Website:** [meetstream.ai](https://www.meetstream.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

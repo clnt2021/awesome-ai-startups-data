@@ -1,0 +1,24 @@
+name: Cuddler
+description: Cuddler is an AI video studio that generates video, images, voiceover and music using more than 20 video models.
+source_url: https://cuddler.ai
+category: AI Video
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  A video director feature plans and cuts scenes from one line, and a developer API and MCP expose multiple models for text-to-video and image-to-video. A free start is offered.
+
+  ## Highlights
+
+  - 20+ video models
+  - Video director
+  - Developer API
+
+  ## Company facts
+
+  - **Website:** [cuddler.ai](https://cuddler.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

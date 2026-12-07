@@ -1,0 +1,23 @@
+name: Spendline
+description: Spendline is a layer for controlling AI costs that attributes spend per customer and enforces tiered budgets before a request goes to the model provider.
+source_url: https://www.spendline.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Teams can see where their AI money goes, cap it ahead of supported model calls and measure the return. A pilot and sample account are offered.
+
+  ## Highlights
+
+  - Cost attribution
+  - Budget enforcement
+  - Spend measurement
+
+  ## Company facts
+
+  - **Website:** [spendline.ai](https://www.spendline.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: Serpbit
+description: "Serpbit is a Google data API for developers and agents: maps, shopping, news, images, autocomplete and AI Mode answers from Google search, delivered as JSON or Markdown under one key."
+source_url: https://serpbit.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It is aimed at developers and AI agents that need live search data, and it filters out poisoned pages. A browser API and documentation are available.
+
+  ## Highlights
+
+  - Google Search API
+  - AI Mode and Shopping data
+  - JSON or Markdown output
+
+  ## Company facts
+
+  - **Website:** [serpbit.com](https://serpbit.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

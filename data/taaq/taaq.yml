@@ -1,0 +1,33 @@
+name: Taaq
+description: Taaq is an AI consulting firm for businesses in the French overseas territories, finding time-consuming processes and fixing them.
+source_url: https://taaq.fr
+category: AI Productivity & Workplace
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Boulogne-Billancourt
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Services include AI audits with process mapping and a roadmap, team training on real tasks, and custom development.
+
+  ## Highlights
+
+  - AI audit
+  - AI training
+  - Custom development
+
+  ## Company facts
+
+  - **Website:** [taaq.fr](https://taaq.fr)
+  - **Sector:** AI Productivity & Workplace
+  - **Headquarters:** Boulogne-Billancourt, France
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: FindDiskKiller
+description: FindDiskKiller monitors disk activity on macOS and reveals which applications, including AI coding agents, cause heavy reading and writing.
+source_url: https://finddiskkiller.com
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It joins per-app disk I/O, storage analysis for agents, session attribution, cleanup using official methods, plus file activity and evidence on drive health, all in one workspace.
+
+  ## Highlights
+
+  - Disk I/O monitoring
+  - AI agent storage analysis
+  - Safe cleanup
+  - Drive health
+
+  ## Company facts
+
+  - **Website:** [finddiskkiller.com](https://finddiskkiller.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

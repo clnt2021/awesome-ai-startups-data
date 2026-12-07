@@ -1,0 +1,34 @@
+name: Bodega One
+description: Bodega One is a local-first AI coding IDE with a built-in agent and support for more than ten LLM providers.
+source_url: https://bodegaone.ai
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Self-Hosted
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It runs on the user's machine, accepts bring-your-own models and works fully offline in air-gap mode. It is free to use, including for commercial work.
+
+  ## Highlights
+
+  - AI IDE
+  - Autonomous coding agent
+  - Bring-your-own model
+  - Offline mode
+
+  ## Company facts
+
+  - **Website:** [bodegaone.ai](https://bodegaone.ai)
+  - **Sector:** AI Coding & Software Development
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

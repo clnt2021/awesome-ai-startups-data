@@ -1,0 +1,30 @@
+name: Roal
+description: Roal is an AI consultancy that advises small and mid-sized Dutch businesses and then builds the solution itself.
+source_url: https://roal.nl
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Netherlands
+featured: false
+location:
+  city: Heemstede
+  country: Netherlands
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  The first sparring hour is free.
+
+  ## Highlights
+
+  - AI consulting
+  - AI implementation
+
+  ## Company facts
+
+  - **Website:** [roal.nl](https://roal.nl)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Heemstede, Netherlands
+updated_at: 2026-12-07 17:45

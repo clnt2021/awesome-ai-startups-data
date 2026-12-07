@@ -1,0 +1,23 @@
+name: MashuPack
+description: MashuPack gathers chosen files or subsystems of a local repository into a single tidy text file to paste into ChatGPT, Claude or Gemini.
+source_url: https://mashupack.com
+category: AI Coding & Software Development
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It runs in the browser, so the code stays on the user's machine.
+
+  ## Highlights
+
+  - File selection
+  - Text export
+  - Browser-based
+
+  ## Company facts
+
+  - **Website:** [mashupack.com](https://mashupack.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

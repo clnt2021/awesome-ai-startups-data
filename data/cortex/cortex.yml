@@ -1,0 +1,26 @@
+name: Cortex
+description: Cortex converts API specs into interactive docs, typed SDKs for 11 languages and MCP servers that AI agents can use.
+source_url: https://cortexdocs.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It reads API specs written for OpenAPI, AsyncAPI, GraphQL, gRPC or OpenRPC, plus Markdown. The workflow is open source.
+
+  ## Highlights
+
+  - API documentation
+  - Typed SDKs
+  - MCP servers
+
+  ## Company facts
+
+  - **Website:** [cortexdocs.dev](https://cortexdocs.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

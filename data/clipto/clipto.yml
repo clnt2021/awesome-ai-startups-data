@@ -1,0 +1,24 @@
+name: Clipto
+description: Clipto is a local AI memory platform that turns videos, audio, documents and images into searchable knowledge.
+source_url: https://clipto.com
+category: AI Productivity & Workplace
+tags:
+  - Self-Hosted
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It transcribes and organizes media, offers AI video search and an MCP option, and runs fully local.
+
+  ## Highlights
+
+  - AI transcription
+  - Video search
+  - Knowledge library
+
+  ## Company facts
+
+  - **Website:** [clipto.com](https://clipto.com)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

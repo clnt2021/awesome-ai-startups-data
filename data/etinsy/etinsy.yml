@@ -1,0 +1,34 @@
+name: ETINSY
+description: ETINSY develops ELIO, a humanoid AI voice advisor that guides shoppers in supermarket wine and spirits aisles.
+source_url: https://www.etinsy.com
+category: AI Voice & Speech
+tags:
+  - Hardware
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Port-de-Bouc
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The advisor is impartial and ad-free, and is already deployed in stores.
+
+  ## Highlights
+
+  - Voice advisor
+  - Wine and spirits guidance
+  - In-store deployment
+
+  ## Company facts
+
+  - **Website:** [etinsy.com](https://www.etinsy.com)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** Port-de-Bouc, France
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

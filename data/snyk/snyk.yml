@@ -1,0 +1,31 @@
+name: Snyk
+description: Snyk is a security platform for AI-driven development, covering AI-written code, AI agents and the applications built with them, and finding vulnerabilities in code and dependencies.
+source_url: https://snyk.io
+category: AI Security, Safety & Governance
+tags:
+  - Free Plan
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: Boston
+  country: United States
+markdown: |
+  ## Overview
+
+  Its DeepCode AI engine powers code analysis, and it covers AI agent security. A free plan and demo booking are available.
+
+  ## Highlights
+
+  - Code vulnerability analysis
+  - DeepCode AI
+  - Agent security
+
+  ## Company facts
+
+  - **Website:** [snyk.io](https://snyk.io)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** Boston, United States
+  - **Founded:** 2015
+updated_at: 2026-12-07 17:45

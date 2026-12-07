@@ -1,0 +1,31 @@
+name: Convivo
+description: Convivo offers Maria, a Danish-speaking AI receptionist that answers business calls around the clock.
+source_url: https://www.convivo.dk
+category: AI Voice & Speech
+tags:
+  - B2B
+  - Europe
+  - Denmark
+featured: false
+location:
+  country: Denmark
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  She takes messages, transfers calls and sends follow-up texts and emails to customers. It serves small and medium-sized Danish businesses, and demos are booked online.
+
+  ## Highlights
+
+  - 24/7 call answering
+  - Message taking
+  - Call transfer
+  - SMS and email follow-up
+
+  ## Company facts
+
+  - **Website:** [convivo.dk](https://www.convivo.dk)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** Denmark
+updated_at: 2026-12-07 17:45

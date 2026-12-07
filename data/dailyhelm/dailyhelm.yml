@@ -1,0 +1,23 @@
+name: DailyHelm
+description: "DailyHelm is an AI reviewer for a business: it reads company data overnight and tells founders and growth teams what to fix."
+source_url: https://dailyhelm.com
+category: AI Data & Analytics
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It reviews operations, advertising, SEO and store health, and is delivered as a web app.
+
+  ## Highlights
+
+  - Operations review
+  - Ads and SEO review
+  - Store monitoring
+
+  ## Company facts
+
+  - **Website:** [dailyhelm.com](https://dailyhelm.com)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

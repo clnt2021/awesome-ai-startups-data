@@ -1,0 +1,30 @@
+name: NoorAI
+description: NoorAI is an Egyptian applied AI company whose Arabic language model, Orchestra, runs on a customer's own servers inside its network.
+source_url: https://nooraisolutions.com
+category: Foundation Models & AI Labs
+tags:
+  - Self-Hosted
+  - Enterprise
+  - Middle East
+  - Egypt
+featured: false
+location:
+  city: Cairo
+  country: Egypt
+markdown: |
+  ## Overview
+
+  It is sold on a fixed annual license, and no data leaves the customer's network.
+
+  ## Highlights
+
+  - Arabic language model
+  - On-premises deployment
+  - Annual license
+
+  ## Company facts
+
+  - **Website:** [nooraisolutions.com](https://nooraisolutions.com)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Cairo, Egypt
+updated_at: 2026-12-07 17:45

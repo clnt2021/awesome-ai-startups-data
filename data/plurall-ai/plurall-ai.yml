@@ -1,0 +1,34 @@
+name: Plurall AI
+description: Plurall AI builds forensic detection of synthetic media, combining signals from images, video, audio and identity into a verdict a trust team can act on.
+source_url: https://plurall.ai
+category: AI Security, Safety & Governance
+tags:
+  - API
+  - Free Plan
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It offers detection models for generated and edited images and a developer interface. Sign-up is free.
+
+  ## Highlights
+
+  - Deepfake detection
+  - Image, video and audio forensics
+  - Developer access
+
+  ## Company facts
+
+  - **Website:** [plurall.ai](https://plurall.ai)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,22 @@
+name: OctoBot
+description: OctoBot is a cryptocurrency trading tool that includes a strategy that uses ChatGPT to pick which coins to trade from technical indicators.
+source_url: https://octobot.cloud
+category: AI for Finance & Insurance
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It runs as a cloud service for automated trading strategies.
+
+  ## Highlights
+
+  - ChatGPT trading strategy
+  - Technical indicators
+
+  ## Company facts
+
+  - **Website:** [octobot.cloud](https://octobot.cloud)
+  - **Sector:** AI for Finance & Insurance
+updated_at: 2026-12-07 17:45

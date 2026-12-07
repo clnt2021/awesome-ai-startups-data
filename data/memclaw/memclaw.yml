@@ -1,0 +1,26 @@
+name: MemClaw
+description: MemClaw gives AI coding agents lasting memory for each project, kept in separate workspaces, and a web dashboard for reviewing context.
+source_url: https://memclaw.me
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works with MCP-compatible agents and OpenClaw and supports team collaboration. It is free and open source.
+
+  ## Highlights
+
+  - Isolated memory workspaces
+  - Web dashboard
+  - MCP compatibility
+
+  ## Company facts
+
+  - **Website:** [memclaw.me](https://memclaw.me)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

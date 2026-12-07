@@ -1,0 +1,33 @@
+name: ProNova
+description: ProNova (formerly PromptMetrics) is an AI automation team for professional service firms that finds, prices and builds AI workflows.
+source_url: https://pronovahq.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Berlin
+  country: Germany
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Engagements start with a short AI Workflow Lab, then custom agents, MCP integrations and training.
+
+  ## Highlights
+
+  - AI Workflow Lab
+  - Custom AI agents
+  - Training
+
+  ## Company facts
+
+  - **Website:** [pronovahq.com](https://pronovahq.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Berlin, Germany
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

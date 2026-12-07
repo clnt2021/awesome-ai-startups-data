@@ -1,0 +1,24 @@
+name: teai.io
+description: teai.io is a Japan-based gateway giving developers one OpenAI-compatible API for models such as Claude, GPT, Gemini, DeepSeek and Kimi.
+source_url: https://teai.io
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Servers run in Tokyo for low latency, billing is in yen with invoice support, and Claude Code is supported. It is aimed at small teams running several models in production.
+
+  ## Highlights
+
+  - Unified LLM API
+  - OpenAI-compatible
+  - Yen billing
+
+  ## Company facts
+
+  - **Website:** [teai.io](https://teai.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

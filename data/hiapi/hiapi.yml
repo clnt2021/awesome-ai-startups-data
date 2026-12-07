@@ -1,0 +1,23 @@
+name: HiAPI
+description: HiAPI is a single API for generating images, video and audio with AI, plus text endpoints that match the OpenAI format and asynchronous media task APIs.
+source_url: https://hiapi.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  Developers call many generative models, then poll for results or receive a callback when each job finishes, and get lasting links to the outputs. It is pay-as-you-go on a prepaid balance.
+
+  ## Highlights
+
+  - Media generation API
+  - OpenAI-compatible text gateway
+  - Async task tracking
+
+  ## Company facts
+
+  - **Website:** [hiapi.ai](https://hiapi.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

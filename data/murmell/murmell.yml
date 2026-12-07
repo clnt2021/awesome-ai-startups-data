@@ -1,0 +1,23 @@
+name: Murmell
+description: Murmell gives teams a shared cloud canvas for running AI coding agents such as Codex, Claude and Kimi in parallel on the same repository.
+source_url: https://murmell.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It locks file paths in real time to prevent merge conflicts, offers previews and lets users deploy from any terminal. Access is by request.
+
+  ## Highlights
+
+  - Parallel coding agents
+  - Real-time file locking
+  - Shared cloud sandbox
+
+  ## Company facts
+
+  - **Website:** [murmell.com](https://murmell.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

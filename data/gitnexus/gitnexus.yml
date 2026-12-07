@@ -1,0 +1,27 @@
+name: GitNexus
+description: GitNexus, from Akon Labs, indexes codebases into a knowledge graph of dependencies and call chains so AI coding agents can query the full context.
+source_url: https://www.akonlabs.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Self-Hosted
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It unifies every codebase in an organization into one source of truth. The project is open source, with a self-hosted option and an enterprise tier.
+
+  ## Highlights
+
+  - Code knowledge graph
+  - Dependency and call chain index
+  - Agent context
+
+  ## Company facts
+
+  - **Website:** [akonlabs.com](https://www.akonlabs.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

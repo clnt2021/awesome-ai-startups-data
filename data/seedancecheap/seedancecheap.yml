@@ -1,0 +1,24 @@
+name: SeedanceCheap
+description: SeedanceCheap provides AI video and creative tools, including motion remix, short drama creation and an asynchronous video API.
+source_url: https://seedancecheap.com
+category: AI Video
+tags:
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users see the exact credit total before creating, with no subscription. The API supports status polling and private downloads.
+
+  ## Highlights
+
+  - Video generation
+  - Short drama
+  - Video API
+
+  ## Company facts
+
+  - **Website:** [seedancecheap.com](https://seedancecheap.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

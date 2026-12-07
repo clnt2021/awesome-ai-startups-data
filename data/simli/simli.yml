@@ -1,0 +1,24 @@
+name: Simli
+description: Simli offers an API for real-time video avatars that give AI agents and apps a face, turning speech into animated video of the full face.
+source_url: https://www.simli.com
+category: AI Video
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Streaming runs over WebRTC with latency under 200 milliseconds, and Python and JavaScript SDKs are available. Visitors can talk to a demo avatar in the browser.
+
+  ## Highlights
+
+  - Speech-to-video avatars
+  - WebRTC streaming
+  - Python and JS SDKs
+
+  ## Company facts
+
+  - **Website:** [simli.com](https://www.simli.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

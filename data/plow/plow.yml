@@ -1,0 +1,23 @@
+name: Plow
+description: Plow builds agent tools for the Mac, including Latch, which lets an agent control your computer safely while data stays local.
+source_url: https://plow.co
+category: AI Agents & Automation
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also makes Domo, an agent that keeps a family calendar.
+
+  ## Highlights
+
+  - Mac agent control
+  - Local data
+  - Family calendar agent
+
+  ## Company facts
+
+  - **Website:** [plow.co](https://plow.co)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

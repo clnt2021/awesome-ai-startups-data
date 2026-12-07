@@ -1,0 +1,25 @@
+name: BeLikeNative
+description: BeLikeNative is a Chrome add-on that proofreads English writing and rewrites it, with a short explanation of each mistake.
+source_url: https://belikenative.com
+category: AI Writing & Content
+tags:
+  - Browser Extension
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It opens in a browser side panel and inserts the fix straight into the page. The free tools run on the user's device with no account, and cloud checks are paid.
+
+  ## Highlights
+
+  - Grammar checking
+  - Text rewriting
+  - Side-panel extension
+
+  ## Company facts
+
+  - **Website:** [belikenative.com](https://belikenative.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

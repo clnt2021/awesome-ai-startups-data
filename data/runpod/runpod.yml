@@ -1,0 +1,23 @@
+name: Runpod
+description: Runpod is a GPU cloud for AI training, inference and batch jobs, with on-demand pods and serverless endpoints.
+source_url: https://www.runpod.io
+category: AI Infrastructure & Compute
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  GPU pods run across many global regions, and serverless endpoints serve API-based workloads. Access is by REST, GraphQL and a CLI.
+
+  ## Highlights
+
+  - GPU pods
+  - Serverless endpoints
+  - Clusters
+
+  ## Company facts
+
+  - **Website:** [runpod.io](https://www.runpod.io)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

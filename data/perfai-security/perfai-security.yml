@@ -1,0 +1,23 @@
+name: Perfai Security
+description: Perfai Security tests apps built with AI coding tools for broken access control across more than 90 categories.
+source_url: https://perfai.ai
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Three agents handle mapping each permission, exploiting it and delivering a verified fix.
+
+  ## Highlights
+
+  - Access control testing
+  - Exploit verification
+  - Automated fixes
+
+  ## Company facts
+
+  - **Website:** [perfai.ai](https://perfai.ai)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

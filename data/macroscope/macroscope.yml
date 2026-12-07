@@ -1,0 +1,30 @@
+name: Macroscope
+description: Macroscope is an AI code review tool that finds and fixes bugs, validates changes and auto-approves safe pull requests.
+source_url: https://macroscope.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  It also offers Murmur, in beta, for orchestrating cloud agents. A free start and a demo are available.
+
+  ## Highlights
+
+  - AI code review
+  - Bug fixing
+  - Auto-approval of safe PRs
+
+  ## Company facts
+
+  - **Website:** [macroscope.com](https://macroscope.com)
+  - **Sector:** AI Coding & Software Development
+  - **Headquarters:** San Francisco, United States
+updated_at: 2026-12-07 17:45

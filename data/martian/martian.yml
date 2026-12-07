@@ -1,0 +1,21 @@
+name: Martian
+description: Martian is a research team working on AI interpretability, the science of understanding what models do and why.
+source_url: https://withmartian.com
+category: AI Security, Safety & Governance
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  Its work spans measurement, explanation and application, and includes Thesean, a lab working on best execution for LLMs.
+
+  ## Highlights
+
+  - Interpretability research
+  - Thesean
+
+  ## Company facts
+
+  - **Website:** [withmartian.com](https://withmartian.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

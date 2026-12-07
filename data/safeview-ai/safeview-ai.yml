@@ -1,0 +1,32 @@
+name: SafeView.ai
+description: SafeView.ai is a computer vision system for industrial safety that analyzes feeds from existing IP cameras to spot hazards.
+source_url: https://safeview.ai
+category: AI for Science, Industry & Climate
+tags:
+  - B2B
+  - Europe
+  - Poland
+featured: false
+location:
+  city: Bieruń
+  country: Poland
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It detects missing helmets, entry into danger zones, forklift collision risk and smoke.
+
+  ## Highlights
+
+  - Helmet detection
+  - Danger zone alerts
+  - Collision risk
+  - Smoke detection
+
+  ## Company facts
+
+  - **Website:** [safeview.ai](https://safeview.ai)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Bieruń, Poland
+updated_at: 2026-12-07 17:45

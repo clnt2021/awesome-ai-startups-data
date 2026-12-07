@@ -1,0 +1,26 @@
+name: OliveCode
+description: OliveCode is a terminal coding agent that edits a project, calls tools, runs checks and works with free cloud or local models.
+source_url: https://olivecode.dev
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Computer control and Telegram tasks are optional. It installs on macOS, Windows and Linux and is in public preview, with provider and hardware limits.
+
+  ## Highlights
+
+  - Terminal coding agent
+  - Local and cloud models
+  - Telegram tasks
+
+  ## Company facts
+
+  - **Website:** [olivecode.dev](https://olivecode.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

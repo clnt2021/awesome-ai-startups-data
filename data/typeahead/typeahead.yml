@@ -1,0 +1,24 @@
+name: Typeahead
+description: Typeahead brings AI autocomplete to any Mac app that has a standard text field, finishing sentences and fitting replies to the thread.
+source_url: https://typeahead.ai
+category: AI Writing & Content
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It runs locally and does not send writing to a server. It learns the user's phrases and uses screen context.
+
+  ## Highlights
+
+  - Autocomplete
+  - Phrase learning
+  - Screen context
+  - Local processing
+
+  ## Company facts
+
+  - **Website:** [typeahead.ai](https://typeahead.ai)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

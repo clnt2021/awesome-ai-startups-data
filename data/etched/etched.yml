@@ -1,0 +1,23 @@
+name: Etched
+description: Etched designs AI processors with matching racks and software, built for high-throughput, interactive inference.
+source_url: https://www.etched.com
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  The company sells frontier inference clusters built on chips it designs itself.
+
+  ## Highlights
+
+  - AI processors
+  - Inference clusters
+
+  ## Company facts
+
+  - **Website:** [etched.com](https://www.etched.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

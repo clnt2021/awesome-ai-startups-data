@@ -1,0 +1,28 @@
+name: Wren AI
+description: "Wren AI is a governed generative BI agent: teams ask questions of their data in plain language and other AI agents can call it over MCP."
+source_url: https://www.getwren.ai
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - Enterprise
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It began as an open-source project that turns questions into SQL, using a semantic layer. It runs in Wren's cloud or the customer's own, with a free trial and model choices such as Claude and Gemini.
+
+  ## Highlights
+
+  - Text-to-SQL
+  - Semantic layer
+  - MCP access
+  - Governed BI agent
+
+  ## Company facts
+
+  - **Website:** [getwren.ai](https://www.getwren.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

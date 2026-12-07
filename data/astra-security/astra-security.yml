@@ -1,0 +1,24 @@
+name: Astra Security
+description: Astra Security provides an AI-powered pentest platform that runs continuous penetration tests and vulnerability scans for software companies.
+source_url: https://www.getastra.com
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  The platform combines a vulnerability scanner for authenticated testing with API security checks and continuous pentesting delivered as a service. It helps teams find and fix weaknesses before attackers do.
+
+  ## Highlights
+
+  - Continuous pentesting
+  - Vulnerability scanner
+  - API security testing
+
+  ## Company facts
+
+  - **Website:** [getastra.com](https://www.getastra.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: GoCodeo
+description: GoCodeo is an AI coding and testing agent that builds, answers questions about and tests code from inside the developer's IDE.
+source_url: https://www.gocodeo.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It generates production-style code, supports full-stack app building and works through plans, with docs and pricing on the site.
+
+  ## Highlights
+
+  - Code generation
+  - AI testing agent
+  - IDE integration
+
+  ## Company facts
+
+  - **Website:** [gocodeo.com](https://www.gocodeo.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

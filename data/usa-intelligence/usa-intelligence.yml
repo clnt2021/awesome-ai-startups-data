@@ -1,0 +1,23 @@
+name: USA Intelligence
+description: This independent AI service answers questions about civics, history, public services and the workings of US government.
+source_url: https://usaintelligence.us
+category: AI Assistants & Chatbots
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Each answer links to official sources. No account is needed. The service is independent and not run by any government body.
+
+  ## Highlights
+
+  - Government Q&A
+  - Source links
+  - Topic browsing
+
+  ## Company facts
+
+  - **Website:** [usaintelligence.us](https://usaintelligence.us)
+  - **Sector:** AI Assistants & Chatbots
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,35 @@
+name: Unitree
+description: Unitree designs quadruped robot dogs and humanoid robots, plus robotic arms and LiDAR sensors.
+source_url: https://www.unitree.com
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+  - Consumer
+  - B2B
+  - Asia
+  - China
+featured: false
+location:
+  city: Hangzhou
+  country: China
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Models such as Go2 target hobbyists, schools and light security, while others serve industrial users.
+
+  ## Highlights
+
+  - Quadruped robots
+  - Humanoid robots
+  - Robotic arms
+  - 4D LiDAR
+
+  ## Company facts
+
+  - **Website:** [unitree.com](https://www.unitree.com)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** Hangzhou, China
+  - **Founded:** 2016
+updated_at: 2026-12-07 17:45

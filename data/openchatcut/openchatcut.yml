@@ -1,0 +1,26 @@
+name: OpenChatCut
+description: "OpenChatCut edits video locally with AI: agents such as Codex and Claude edit directly on a genuine multitrack timeline."
+source_url: https://openchatcut.com
+category: AI Video
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  A free open-source edition lets an agent edit the timeline, and a Pro edition adds transcript editing.
+
+  ## Highlights
+
+  - Agent video editing
+  - Multitrack timeline
+  - Transcript editing
+
+  ## Company facts
+
+  - **Website:** [openchatcut.com](https://openchatcut.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

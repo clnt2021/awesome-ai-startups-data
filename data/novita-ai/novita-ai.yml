@@ -1,0 +1,25 @@
+name: Novita AI
+description: Novita AI is a cloud for developers with APIs for hundreds of models, agent sandboxes, GPU instances and serverless GPUs.
+source_url: https://novita.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers run AI models through one API or deploy their own on GPUs. Custom deployment is supported.
+
+  ## Highlights
+
+  - Model APIs
+  - GPU instances
+  - Agent sandboxes
+  - Serverless GPUs
+
+  ## Company facts
+
+  - **Website:** [novita.ai](https://novita.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

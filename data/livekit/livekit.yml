@@ -1,0 +1,27 @@
+name: LiveKit
+description: LiveKit is an open-source framework and platform for building, testing, deploying and monitoring realtime voice, video and physical AI agents.
+source_url: https://livekit.com
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+  - Enterprise
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It includes telephony and SIP support for agents that take phone calls and scales to enterprise use. The agents framework is developed on GitHub.
+
+  ## Highlights
+
+  - Realtime agent framework
+  - Telephony and SIP
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [livekit.com](https://livekit.com)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,26 @@
+name: Gitingest
+description: Gitingest turns any Git repository into a plain text digest of its codebase that can be fed to an LLM.
+source_url: https://gitingest.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - Free Plan
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Users can include or exclude files, set a size limit and ingest private repositories. It is open source.
+
+  ## Highlights
+
+  - Repository to text digest
+  - File filters
+  - Private repositories
+
+  ## Company facts
+
+  - **Website:** [gitingest.com](https://gitingest.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

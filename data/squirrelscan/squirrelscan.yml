@@ -1,0 +1,23 @@
+name: squirrelscan
+description: squirrelscan is a command-line tool that audits websites on behalf of coding agents such as Claude Code and Cursor, checking search optimization, speed, security, accessibility and agent usability.
+source_url: https://squirrelscan.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It applies more than 260 rules and gives the agent precise fixes mapped to the source code. A cloud audit option is also offered.
+
+  ## Highlights
+
+  - 260+ audit rules
+  - Source-mapped fixes
+  - Coding agent integration
+
+  ## Company facts
+
+  - **Website:** [squirrelscan.com](https://squirrelscan.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

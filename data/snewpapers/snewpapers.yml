@@ -1,0 +1,23 @@
+name: SNEWPapers
+description: SNEWPapers lets ChatGPT, Claude, Gemini or Grok search a quarter of a millennium of American newspapers, pulled from a national archive and split into individual articles.
+source_url: https://snewpapers.com
+category: AI Search & Research
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  The archive holds millions of extracted stories with ads separated out. Users can search it directly or through their AI, and the site includes a blog and a Today in History feature.
+
+  ## Highlights
+
+  - Newspaper archive search
+  - AI assistant connection
+  - Article extraction
+
+  ## Company facts
+
+  - **Website:** [snewpapers.com](https://snewpapers.com)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

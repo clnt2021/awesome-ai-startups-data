@@ -1,0 +1,30 @@
+name: AgentNeo
+description: AgentNeo is a studio that builds AI agents for production, as well as platforms for environmental monitoring and early warning.
+source_url: https://agneo.app
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Latin America
+  - Argentina
+featured: false
+location:
+  country: Argentina
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It publishes its methods, data and safety layer as open source.
+
+  ## Highlights
+
+  - AI agents
+  - Early-warning platforms
+  - Open source methods
+
+  ## Company facts
+
+  - **Website:** [agneo.app](https://agneo.app)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Argentina
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: iSpeech
+description: iSpeech offers speech synthesis and speech recognition, with many languages and voices for corporate applications.
+source_url: https://www.ispeech.org
+category: AI Voice & Speech
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It is also used for voice cloning and delivered to developers and businesses.
+
+  ## Highlights
+
+  - Text-to-speech
+  - Voice recognition
+  - Voice cloning
+
+  ## Company facts
+
+  - **Website:** [ispeech.org](https://www.ispeech.org)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

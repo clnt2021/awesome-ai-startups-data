@@ -1,0 +1,26 @@
+name: OpenCharm
+description: "OpenCharm gives an AI agent you already run a physical presence, released as open source: a face, speech output and a single key, shown at the top of the screen on Mac or Windows, or on a small board users build."
+source_url: https://opencharm.dev
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Hardware
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It works with Claude Code, Codex, OpenClaw, Hermes Agent and any other agent that speaks the ACP protocol. It is MIT licensed.
+
+  ## Highlights
+
+  - Agent face
+  - Voice
+  - Hardware key
+
+  ## Company facts
+
+  - **Website:** [opencharm.dev](https://opencharm.dev)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

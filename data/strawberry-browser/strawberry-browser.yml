@@ -1,0 +1,33 @@
+name: Strawberry Browser
+description: Strawberry is a web browser that includes AI companions to do real work for the user inside the accounts they are already signed into.
+source_url: https://strawberrybrowser.com
+category: AI Agents & Automation
+tags:
+  - Consumer
+  - Europe
+  - Sweden
+featured: false
+location:
+  city: Stockholm
+  country: Sweden
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It is a desktop app whose autonomous agents finish in minutes work that would take hours.
+
+  ## Highlights
+
+  - AI browser
+  - Autonomous agents
+  - Desktop app
+
+  ## Company facts
+
+  - **Website:** [strawberrybrowser.com](https://strawberrybrowser.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Stockholm, Sweden
+  - **Founded:** 2025
+updated_at: 2026-12-07 17:45

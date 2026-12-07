@@ -1,0 +1,22 @@
+name: NameWizard
+description: NameWizard uses GPT-4 to generate domain name ideas from a short description of a project and checks whether they are available.
+source_url: https://namewizardai.com
+category: AI Writing & Content
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users can generate as many names as they want. It is sold as a one-time purchase.
+
+  ## Highlights
+
+  - Domain name generation
+  - Availability checks
+
+  ## Company facts
+
+  - **Website:** [namewizardai.com](https://namewizardai.com)
+  - **Sector:** AI Writing & Content
+updated_at: 2026-12-07 17:45

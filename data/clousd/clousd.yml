@@ -1,0 +1,25 @@
+name: Clousd
+description: Clousd offers Android phones in the cloud that AI agents and app testers use, controlled from the browser, API or MCP.
+source_url: https://clousd.com
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Agents can try out apps and do QA on Android versions 12 to 17. A free plan is available.
+
+  ## Highlights
+
+  - Cloud Android phones
+  - MCP server
+  - REST API
+
+  ## Company facts
+
+  - **Website:** [clousd.com](https://clousd.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

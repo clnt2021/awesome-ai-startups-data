@@ -1,0 +1,24 @@
+name: deckpipe
+description: "deckpipe is a slide deck engine for AI agents: the agent designs each slide in HTML, CSS and JavaScript, and deckpipe themes, hosts and renders the deck."
+source_url: https://deckpipe.dev
+category: AI Design & 3D
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Each deck gets a shareable URL, and an MCP server connects any AI agent. There are no templates or fixed layouts.
+
+  ## Highlights
+
+  - Agent-designed slides
+  - Hosted decks
+  - MCP server
+
+  ## Company facts
+
+  - **Website:** [deckpipe.dev](https://deckpipe.dev)
+  - **Sector:** AI Design & 3D
+updated_at: 2026-12-07 17:45

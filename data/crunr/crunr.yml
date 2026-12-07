@@ -1,0 +1,23 @@
+name: crunr
+description: crunr is a command-line tool that sends a script to cloud compute with one command, returns the results and then removes the machine.
+source_url: https://crunr.com
+category: AI Infrastructure & Compute
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers skip cloud account setup, DevOps and SSH. Its crunr cloud service runs GPUs without needing an AWS account and works with the same CLI.
+
+  ## Highlights
+
+  - One-command cloud runs
+  - GPU compute
+  - Disposable machines
+
+  ## Company facts
+
+  - **Website:** [crunr.com](https://crunr.com)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

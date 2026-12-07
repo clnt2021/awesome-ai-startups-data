@@ -1,0 +1,24 @@
+name: Sentry
+description: Sentry is an application monitoring platform for error tracking and performance, with AI features such as the Seer agent that diagnoses and fixes issues.
+source_url: https://sentry.io
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers and software teams use it for error monitoring, logs, tracing, profiling and session replay. Seer analyzes problems and proposes code fixes through Autofix.
+
+  ## Highlights
+
+  - Error monitoring
+  - Performance tracing
+  - Seer AI Autofix
+  - Session replay
+
+  ## Company facts
+
+  - **Website:** [sentry.io](https://sentry.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

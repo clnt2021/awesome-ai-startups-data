@@ -1,0 +1,23 @@
+name: Weco
+description: Weco is an AI lab working on systems that improve themselves recursively, and offers an observability tool for AI research agents.
+source_url: https://weco.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its tool traces multi-step agent runs, visualizes decision trees and identifies failure modes. Users can talk to an ML researcher.
+
+  ## Highlights
+
+  - Agent run tracing
+  - Decision tree views
+  - Self-improving AI research
+
+  ## Company facts
+
+  - **Website:** [weco.ai](https://weco.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

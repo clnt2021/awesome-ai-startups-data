@@ -1,0 +1,24 @@
+name: DiffDojo
+description: DiffDojo is a practice site for reviewing AI-written pull requests that contain planted bugs, with inline comments and a graded verdict.
+source_url: https://diffdojo.com
+category: AI for Education
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Developers and interview candidates leave comments, approve or request changes, and an LLM grades the review against a reference. One pull request per stack is free with no signup.
+
+  ## Highlights
+
+  - Planted-bug pull requests
+  - LLM grading
+  - Interview practice
+
+  ## Company facts
+
+  - **Website:** [diffdojo.com](https://diffdojo.com)
+  - **Sector:** AI for Education
+updated_at: 2026-12-07 17:45

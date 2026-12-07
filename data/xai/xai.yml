@@ -1,0 +1,32 @@
+name: xAI
+description: xAI develops the Grok family of models, plus video generation based on its Aurora model.
+source_url: https://x.ai
+category: Foundation Models & AI Labs
+tags:
+  - API
+  - North America
+  - United States
+featured: true
+location:
+  city: San Francisco Bay Area
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its API offers video clips generated from text or from images, with synchronized audio, plus docs and a developer console.
+
+  ## Highlights
+
+  - Grok models
+  - Aurora video generation
+  - API
+
+  ## Company facts
+
+  - **Website:** [x.ai](https://x.ai)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** San Francisco Bay Area, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

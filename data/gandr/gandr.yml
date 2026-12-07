@@ -1,0 +1,25 @@
+name: Gandr
+description: Gandr offers speech synthesis and voice cloning with flat pricing per concurrent stream, aimed at audiobook, dubbing, video, gaming and voice-agent work.
+source_url: https://gandr.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It offers streaming output over SSE or WebSocket, watermarked audio, SDKs, a LiveKit plugin and an MCP server. A free start is available.
+
+  ## Highlights
+
+  - Text-to-speech
+  - Voice cloning
+  - Streaming API
+  - SDKs
+
+  ## Company facts
+
+  - **Website:** [gandr.ai](https://gandr.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

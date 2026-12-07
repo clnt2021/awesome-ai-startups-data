@@ -1,0 +1,24 @@
+name: Whisper by Remskill
+description: Whisper by Remskill is a desktop dictation app for Windows and macOS that keeps data local, for writing commit messages, docs, code comments and AI prompts.
+source_url: https://whisper.remskill.com
+category: AI Voice & Speech
+tags:
+  - Self-Hosted
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It can run fully offline with local Whisper or Parakeet models, or use OpenAI.
+
+  ## Highlights
+
+  - Offline dictation
+  - Local models
+  - Editor dictation
+
+  ## Company facts
+
+  - **Website:** [whisper.remskill.com](https://whisper.remskill.com)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: Quadric
+description: Quadric licenses programmable NPU processor IP and a software toolchain for companies designing AI chips and systems-on-chip for edge devices.
+source_url: https://quadric.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its Chimera GPNPU is flexible accelerator IP that chip makers integrate so their devices can run new AI models. A developer studio supports the toolchain.
+
+  ## Highlights
+
+  - Chimera GPNPU
+  - NPU IP
+  - Developer toolchain
+
+  ## Company facts
+
+  - **Website:** [quadric.ai](https://quadric.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

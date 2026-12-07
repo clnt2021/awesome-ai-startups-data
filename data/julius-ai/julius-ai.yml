@@ -1,0 +1,23 @@
+name: Julius AI
+description: Julius is an AI data analysis tool where users upload CSV or Excel files and ask questions in natural language.
+source_url: https://julius.ai
+category: AI Data & Analytics
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It handles larger datasets and produces reusable Python and R code.
+
+  ## Highlights
+
+  - Natural language analysis
+  - CSV and Excel upload
+  - Python and R code
+
+  ## Company facts
+
+  - **Website:** [julius.ai](https://julius.ai)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: FlashVSR
+description: FlashVSR Online hosts the open-source FlashVSR diffusion model for upscaling video, so users enhance an MP4 in the cloud without their own GPU.
+source_url: https://flashvsr.com
+category: AI Video
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Output ranges from 720p to 4K. New users can upscale a short clip for free.
+
+  ## Highlights
+
+  - Video upscaling
+  - Cloud processing
+  - 720p to 4K output
+
+  ## Company facts
+
+  - **Website:** [flashvsr.com](https://flashvsr.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

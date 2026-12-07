@@ -1,0 +1,25 @@
+name: DeerFlow
+description: DeerFlow is an open-source harness for building super agents, with isolated sandboxes, memory and progressive skills.
+source_url: https://deerflow.tech
+category: AI Agents & Automation
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is built on LangChain, and version 2 is documented with a quick start and integrations for developers.
+
+  ## Highlights
+
+  - Isolated sandboxes
+  - Memory
+  - Progressive skills
+
+  ## Company facts
+
+  - **Website:** [deerflow.tech](https://deerflow.tech)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

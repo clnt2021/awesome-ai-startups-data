@@ -1,0 +1,26 @@
+name: Postiz
+description: Postiz is an agentic social media scheduling platform where AI agents such as Claude, ChatGPT or Cursor plan, schedule and publish to more than 30 channels from one calendar.
+source_url: https://postiz.com
+category: AI for Marketing & SEO
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Marketing teams and creators manage all their social channels in one place. The project is open source.
+
+  ## Highlights
+
+  - Social scheduling
+  - Agent control
+  - Multi-channel calendar
+
+  ## Company facts
+
+  - **Website:** [postiz.com](https://postiz.com)
+  - **Sector:** AI for Marketing & SEO
+updated_at: 2026-12-07 17:45

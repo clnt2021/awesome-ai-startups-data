@@ -1,0 +1,32 @@
+name: Groovy Web
+description: Groovy Web is an AI-first engineering agency that builds healthcare software for US health-tech firms, from EHR and FHIR links to telehealth and healthcare AI.
+source_url: https://www.groovyweb.co
+category: AI for Healthcare & Life Sciences
+tags:
+  - B2B
+  - Europe
+  - Germany
+featured: false
+location:
+  city: Berlin
+  country: Germany
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It also works on interoperability, remote patient monitoring, security and compliance, designed to support HIPAA. A free quote is offered.
+
+  ## Highlights
+
+  - EHR and FHIR integration
+  - Telehealth
+  - Healthcare AI services
+
+  ## Company facts
+
+  - **Website:** [groovyweb.co](https://www.groovyweb.co)
+  - **Sector:** AI for Healthcare & Life Sciences
+  - **Headquarters:** Berlin, Germany
+  - **Founded:** 2015
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,23 @@
+name: PhonicMind
+description: PhonicMind is an online AI vocal remover that separates lead vocals, backing vocals and instrument stems from songs in one interactive player.
+source_url: https://phonicmind.com
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  It also detects lyrics, chords and tempo. Users upload a track and work with the stems.
+
+  ## Highlights
+
+  - Vocal removal
+  - Instrument stems
+  - Lyrics and chords detection
+
+  ## Company facts
+
+  - **Website:** [phonicmind.com](https://phonicmind.com)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

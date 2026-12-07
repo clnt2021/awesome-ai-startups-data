@@ -1,0 +1,26 @@
+name: Warp
+description: Warp is an agentic development environment that began as a terminal and now offers infrastructure for cloud software factories.
+source_url: https://www.warp.dev
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams define factories as code, use any model or harness, and get evals and benchmarks built in. The terminal is built in Rust.
+
+  ## Highlights
+
+  - Agentic terminal
+  - Software factories
+  - Evals
+
+  ## Company facts
+
+  - **Website:** [warp.dev](https://www.warp.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

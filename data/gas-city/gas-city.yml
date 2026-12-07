@@ -1,0 +1,27 @@
+name: Gas City
+description: Gas City is an open platform for orchestrating command-line coding agents with durable work items, plus reusable workflows, test runs, code reviews and approval gates.
+source_url: https://gascity.com
+category: AI Coding & Software Development
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Engineers use it to build software factories that build, deploy and operate code. It is the successor to Gas Town and has an open-source core.
+
+  ## Highlights
+
+  - Agent orchestration
+  - Reusable workflows
+  - Review gates
+  - Beads work tracking
+
+  ## Company facts
+
+  - **Website:** [gascity.com](https://gascity.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

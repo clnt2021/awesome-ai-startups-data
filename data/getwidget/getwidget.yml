@@ -1,0 +1,35 @@
+name: GetWidget
+description: GetWidget is an AI development studio that builds LLM apps, agents, retrieval systems, voice copilots and AI-first mobile products for clients.
+source_url: https://www.getwidget.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+  - Asia
+  - India
+featured: false
+location:
+  city: Bengaluru
+  country: India
+collections:
+  - open-source-ai-companies
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  Services cover automation, integration, consulting and governance, using Claude and OpenAI models. It also publishes an open-source Flutter UI kit.
+
+  ## Highlights
+
+  - LLM app development
+  - AI agents and RAG
+  - Voice copilots
+  - AI consulting
+
+  ## Company facts
+
+  - **Website:** [getwidget.dev](https://www.getwidget.dev)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** Bengaluru, India
+  - **Founded:** 2017
+updated_at: 2026-12-07 17:45

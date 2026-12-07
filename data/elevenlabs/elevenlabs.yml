@@ -1,0 +1,34 @@
+name: ElevenLabs
+description: ElevenLabs offers an AI voice generator and a voice agents platform with thousands of voices in more than 90 languages.
+source_url: https://elevenlabs.io
+category: AI Voice & Speech
+tags:
+  - API
+  - Free Plan
+  - Consumer
+  - Europe
+  - United Kingdom
+featured: true
+location:
+  city: London
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Its Eleven v4 models cover expressive speech, with a Turbo version for real-time use. Developers connect through APIs and SDKs, and a free tier exists.
+
+  ## Highlights
+
+  - Text-to-speech
+  - Voice agents
+  - APIs and SDKs
+
+  ## Company facts
+
+  - **Website:** [elevenlabs.io](https://elevenlabs.io)
+  - **Sector:** AI Voice & Speech
+  - **Headquarters:** London, United Kingdom
+  - **Founded:** 2022
+updated_at: 2026-12-07 17:45

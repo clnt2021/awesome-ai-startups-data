@@ -1,0 +1,27 @@
+name: Lunary
+description: Lunary is an open-source platform for building LLM chatbots and agents, with observability, prompt management and testing.
+source_url: https://lunary.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Enterprise
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Teams use it to ship and scale AI apps. It offers a team plan and a demo for enterprises.
+
+  ## Highlights
+
+  - Observability
+  - Prompt management
+  - Testing
+
+  ## Company facts
+
+  - **Website:** [lunary.ai](https://lunary.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

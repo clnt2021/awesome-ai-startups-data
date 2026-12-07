@@ -1,0 +1,23 @@
+name: Metoro
+description: Metoro is an AI SRE agent for Kubernetes that verifies deployments, detects issues, finds root causes and proposes fixes.
+source_url: https://metoro.io
+category: AI Agents & Automation
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It also offers Kubernetes monitoring, APM with traces and service maps, and monitoring for AI agents. It needs no code changes.
+
+  ## Highlights
+
+  - Deployment verification
+  - Root cause analysis
+  - Kubernetes observability
+
+  ## Company facts
+
+  - **Website:** [metoro.io](https://metoro.io)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,32 @@
+name: Sapio AI
+description: Sapio AI is a Bucharest company that builds custom AI software, agents and automations, runs workshops and places engineers in client teams.
+source_url: https://sapio.ro
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - Romania
+featured: false
+location:
+  city: Bucharest
+  country: Romania
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Solutions include AI assistants with knowledge bases and custom models.
+
+  ## Highlights
+
+  - Custom AI software
+  - AI agents
+  - Workshops
+
+  ## Company facts
+
+  - **Website:** [sapio.ro](https://sapio.ro)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Bucharest, Romania
+  - **Founded:** 2021
+updated_at: 2026-12-07 17:45

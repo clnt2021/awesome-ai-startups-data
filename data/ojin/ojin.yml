@@ -1,0 +1,25 @@
+name: Ojin
+description: Ojin makes conversational video agents and live AI avatars starting from one photo, giving each a face and a voice, with replies in under 200 milliseconds.
+source_url: https://ojin.ai
+category: AI Video
+tags:
+  - API
+  - Free Plan
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  The agents hold live conversations rather than turn-based exchanges. A free start, documentation and enterprise plans are available.
+
+  ## Highlights
+
+  - Real-time avatars
+  - Video agents
+  - Low-latency replies
+
+  ## Company facts
+
+  - **Website:** [ojin.ai](https://ojin.ai)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

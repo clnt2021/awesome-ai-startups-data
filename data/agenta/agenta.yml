@@ -1,0 +1,28 @@
+name: Agenta
+description: Agenta is an open-source agent platform where users create agents and automations by chatting, then publish them to chat apps such as Slack, Teams and WhatsApp or to a website.
+source_url: https://agenta.ai
+category: AI Agents & Automation
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It began as an LLMOps tool for prompt management, evaluation and observability. Templates cover engineering, sales, marketing and support. It can be self-hosted or used in the cloud.
+
+  ## Highlights
+
+  - Agent builder
+  - Templates
+  - Prompt management
+  - Observability
+
+  ## Company facts
+
+  - **Website:** [agenta.ai](https://agenta.ai)
+  - **Sector:** AI Agents & Automation
+updated_at: 2026-12-07 17:45

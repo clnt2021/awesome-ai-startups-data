@@ -1,0 +1,25 @@
+name: Hume AI
+description: Hume builds emotionally intelligent voice AI, including a speech-to-speech model that picks up and answers emotion and tone.
+source_url: https://www.hume.ai
+category: AI Voice & Speech
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Products include expressive text-to-speech with customizable voices, and tools for evaluating voice AI. Frontier labs and enterprises use it.
+
+  ## Highlights
+
+  - Empathic voice model
+  - Text-to-speech
+  - Voice evaluation
+  - Audio API
+
+  ## Company facts
+
+  - **Website:** [hume.ai](https://www.hume.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

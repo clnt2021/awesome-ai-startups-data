@@ -1,0 +1,22 @@
+name: Carrick
+description: Carrick builds an index of TypeScript code spanning services and repositories, so AI coding agents can look up existing code by intent.
+source_url: https://carrick.tools
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Before writing anything new, agents can see each route, type and consumer.
+
+  ## Highlights
+
+  - Cross-repo code index
+  - Intent-based search
+
+  ## Company facts
+
+  - **Website:** [carrick.tools](https://carrick.tools)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

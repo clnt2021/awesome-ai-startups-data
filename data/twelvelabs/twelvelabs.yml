@@ -1,0 +1,24 @@
+name: TwelveLabs
+description: TwelveLabs is a video understanding platform with a search API that lets developers build apps that see and understand video.
+source_url: https://www.twelvelabs.io
+category: AI Video
+tags:
+  - API
+  - Enterprise
+featured: false
+markdown: |
+  ## Overview
+
+  Its video agent, Jockey, turns hours of footage into searchable answers. Uses include creative, physical AI and government work.
+
+  ## Highlights
+
+  - Video search API
+  - Video agent
+  - Multimodal understanding
+
+  ## Company facts
+
+  - **Website:** [twelvelabs.io](https://www.twelvelabs.io)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

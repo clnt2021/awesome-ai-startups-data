@@ -1,0 +1,26 @@
+name: agentmemory
+description: agentmemory gives AI coding agents persistent memory, capturing what the agent did and returning context in later sessions.
+source_url: https://agent-memory.dev
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Memory stays on the user's machine and can be shared across agents. It is open source under Apache-2.0.
+
+  ## Highlights
+
+  - Persistent memory
+  - Cross-agent sharing
+  - Local storage
+
+  ## Company facts
+
+  - **Website:** [agent-memory.dev](https://agent-memory.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

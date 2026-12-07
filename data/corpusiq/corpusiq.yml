@@ -1,0 +1,24 @@
+name: CorpusIQ
+description: CorpusIQ connects business systems such as Gmail, Shopify, QuickBooks and ad accounts to AI assistants so every answer cites the record behind it.
+source_url: https://www.corpusiq.io
+category: AI Data & Analytics
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It exposes a read-only MCP connection to more than 40 business systems, usable from ChatGPT, Claude and Perplexity. Paid plans are listed.
+
+  ## Highlights
+
+  - MCP endpoint
+  - 40+ business connectors
+  - Cited answers
+
+  ## Company facts
+
+  - **Website:** [corpusiq.io](https://www.corpusiq.io)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

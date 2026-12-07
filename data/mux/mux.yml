@@ -1,0 +1,32 @@
+name: Mux
+description: Mux is an API-first video platform for developers, covering upload, encoding, on-demand and live streaming, and video analytics.
+source_url: https://www.mux.com
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  Client libraries cover Node, Python, Ruby and Go, among others, and the product line extends to AI workflows through Mux Robots. It is aimed at teams that want to add video to websites and platforms quickly.
+
+  ## Highlights
+
+  - Video API
+  - Live and on-demand streaming
+  - Video analytics
+  - SDKs
+
+  ## Company facts
+
+  - **Website:** [mux.com](https://www.mux.com)
+  - **Sector:** AI Developer Platforms & APIs
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2015
+updated_at: 2026-12-07 17:45

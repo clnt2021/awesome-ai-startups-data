@@ -1,0 +1,26 @@
+name: Treg
+description: Treg is one MCP server and one key giving agents access to more than 4,300 data and tools from over 140 providers, paid per call.
+source_url: https://treg.to
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Data covers SEO, enrichment, advertising, social media and scraping, with no subscription, and the project is open source.
+
+  ## Highlights
+
+  - MCP server
+  - Tools catalog
+  - Pay per call
+
+  ## Company facts
+
+  - **Website:** [treg.to](https://treg.to)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

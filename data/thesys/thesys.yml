@@ -1,0 +1,26 @@
+name: Thesys
+description: Thesys builds OpenUI, an open standard for generative UI that lets AI apps answer with interactive charts, cards, forms and reports instead of text.
+source_url: https://www.thesys.dev
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  A Generative UI API and OpenUI Cloud give developers the same capability in hosted form.
+
+  ## Highlights
+
+  - Generative UI API
+  - OpenUI
+  - OpenUI Cloud
+
+  ## Company facts
+
+  - **Website:** [thesys.dev](https://www.thesys.dev)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

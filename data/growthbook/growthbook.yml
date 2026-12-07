@@ -1,0 +1,26 @@
+name: GrowthBook
+description: GrowthBook is an open-source platform for experiments, feature flags and product analytics that runs on the customer's data warehouse.
+source_url: https://www.growthbook.io
+category: AI Data & Analytics
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It serves product teams and their agents, supports several deployment options, and offers live demos.
+
+  ## Highlights
+
+  - Experimentation
+  - Feature flags
+  - Product analytics
+
+  ## Company facts
+
+  - **Website:** [growthbook.io](https://www.growthbook.io)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

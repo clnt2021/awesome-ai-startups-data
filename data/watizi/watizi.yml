@@ -1,0 +1,33 @@
+name: Watizi
+description: Watizi is a French AI studio building automated systems for small and mid-size companies, covering quotes, reminders, after-sales and visibility.
+source_url: https://watizi.com
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Europe
+  - France
+featured: false
+location:
+  city: Cestas
+  country: France
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Systems are overseen by humans and data is kept in France. A free diagnostic is offered.
+
+  ## Highlights
+
+  - Quote automation
+  - Follow-ups
+  - After-sales support
+
+  ## Company facts
+
+  - **Website:** [watizi.com](https://watizi.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Cestas, France
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

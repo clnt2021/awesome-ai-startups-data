@@ -1,0 +1,33 @@
+name: Openwist
+description: Openwist is a research and product company working on open, safe and accountable AI, including interpretability research and its own assistant.
+source_url: https://openwist.com
+category: Foundation Models & AI Labs
+tags:
+  - Open Source
+  - Africa
+  - Kenya
+featured: false
+location:
+  city: Nairobi
+  country: Kenya
+collections:
+  - open-source-ai-companies
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  Its research spans interpretability, science and engineering. Products include an assistant, a playground and developer tools such as a Modelfile linter.
+
+  ## Highlights
+
+  - Interpretability research
+  - AI assistant
+  - Developer tools
+
+  ## Company facts
+
+  - **Website:** [openwist.com](https://openwist.com)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** Nairobi, Kenya
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

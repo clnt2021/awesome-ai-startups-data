@@ -1,0 +1,26 @@
+name: SeaTicket
+description: SeaTicket is open-source support software that pulls issues from GitHub, Discord and Discourse, plus email, into one workspace, where AI agents follow each issue through to a fix.
+source_url: https://seaticket.ai
+category: AI Customer Support & CX
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is aimed at software teams and communities supporting their users.
+
+  ## Highlights
+
+  - Unified issue inbox
+  - AI agents
+  - Community support
+
+  ## Company facts
+
+  - **Website:** [seaticket.ai](https://seaticket.ai)
+  - **Sector:** AI Customer Support & CX
+updated_at: 2026-12-07 17:45

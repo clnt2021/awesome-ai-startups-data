@@ -1,0 +1,24 @@
+name: Amami
+description: Amami is a privacy-focused web analytics tool with MCP access, letting developers ask an AI client about traffic, events and conversions.
+source_url: https://amami.dev
+category: AI Data & Analytics
+tags:
+  - Free Plan
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  It is built for developers who code with AI tools and want stats without leaving their editor. A free plan is available, with paid plans above it.
+
+  ## Highlights
+
+  - Web analytics
+  - MCP access
+  - Event and conversion tracking
+
+  ## Company facts
+
+  - **Website:** [amami.dev](https://amami.dev)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

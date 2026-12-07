@@ -1,0 +1,21 @@
+name: Ostagram
+description: Ostagram is an online image style transfer platform that applies the look of one picture to another.
+source_url: https://www.ostagram.me
+category: AI Image Generation & Editing
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users combine a content photo with a style image to create a restyled result in the browser.
+
+  ## Highlights
+
+  - Style transfer
+
+  ## Company facts
+
+  - **Website:** [ostagram.me](https://www.ostagram.me)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

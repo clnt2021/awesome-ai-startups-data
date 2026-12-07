@@ -1,0 +1,25 @@
+name: Pavo
+description: Pavo AI makes video from text or images, with shot planning per scene and a reusable cast that keeps characters consistent in short dramas and social clips.
+source_url: https://pavoai.app
+category: AI Video
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users write a scene and generate clips with several models. A free tier is available.
+
+  ## Highlights
+
+  - Text-to-video
+  - Image-to-video
+  - Reusable cast
+  - Scene planning
+
+  ## Company facts
+
+  - **Website:** [pavoai.app](https://pavoai.app)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

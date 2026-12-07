@@ -1,0 +1,33 @@
+name: Lingsoft
+description: Lingsoft is a Finnish language technology company combining AI and human expertise in translation, speech recognition and quality checking.
+source_url: https://lingsoft.ai
+category: AI Writing & Content
+tags:
+  - B2B
+  - Europe
+  - Finland
+featured: false
+location:
+  city: Helsinki
+  country: Finland
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It offers machine translation, localisation, terminology work, subtitling and transcription, and a language management solution. It has worked on language services for about 40 years.
+
+  ## Highlights
+
+  - Machine translation
+  - Speech recognition
+  - Localisation
+  - Quality checker
+
+  ## Company facts
+
+  - **Website:** [lingsoft.ai](https://lingsoft.ai)
+  - **Sector:** AI Writing & Content
+  - **Headquarters:** Helsinki, Finland
+  - **Founded:** 1986
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,24 @@
+name: QualityMax
+description: QualityMax is an AI testing platform that generates, runs and self-heals Playwright tests and adds quality gates for teams that ship code written by AI.
+source_url: https://qualitymax.io
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Testing covers web, mobile, APIs, performance and security. Teams can start free and use the qmax-code tool alongside it.
+
+  ## Highlights
+
+  - Playwright test generation
+  - Self-healing tests
+  - Independent quality gates
+
+  ## Company facts
+
+  - **Website:** [qualitymax.io](https://qualitymax.io)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

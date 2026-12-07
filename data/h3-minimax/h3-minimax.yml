@@ -1,0 +1,24 @@
+name: H3 MiniMax
+description: H3 MiniMax is an independent web app built on the MiniMax H3 video model, turning text or a single image into short clips at 768P or 2K.
+source_url: https://h3minimax.com
+category: AI Video
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Clips run from 4 to 15 seconds. It is not an official MiniMax product. Free credits come with Google sign-up.
+
+  ## Highlights
+
+  - Text-to-video
+  - Image-to-video
+  - 768P and 2K output
+
+  ## Company facts
+
+  - **Website:** [h3minimax.com](https://h3minimax.com)
+  - **Sector:** AI Video
+updated_at: 2026-12-07 17:45

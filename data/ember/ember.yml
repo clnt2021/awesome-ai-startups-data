@@ -1,0 +1,25 @@
+name: Ember
+description: Ember is an AI calorie counter that estimates the calories and macros of a meal from a photo or a written description.
+source_url: https://tryember.eu
+category: AI for Healthcare & Life Sciences
+tags:
+  - Mobile App
+  - Consumer
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  It helps users reach a weight goal without logging everything by hand. A free download is offered.
+
+  ## Highlights
+
+  - Photo calorie estimates
+  - Macro tracking
+  - Text meal logging
+
+  ## Company facts
+
+  - **Website:** [tryember.eu](https://tryember.eu)
+  - **Sector:** AI for Healthcare & Life Sciences
+updated_at: 2026-12-07 17:45

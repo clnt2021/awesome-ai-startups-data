@@ -1,0 +1,23 @@
+name: Flux Image AI
+description: Flux Image AI generates pictures from text prompts in a web app, using the Flux.1 model.
+source_url: https://www.fluximageai.com
+category: AI Image Generation & Editing
+tags:
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users type a prompt and press generate. Newcomers receive free credits during their first week, with paid monthly plans for more.
+
+  ## Highlights
+
+  - Text-to-image
+  - Flux.1 model
+
+  ## Company facts
+
+  - **Website:** [fluximageai.com](https://www.fluximageai.com)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

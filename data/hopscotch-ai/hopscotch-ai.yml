@@ -1,0 +1,24 @@
+name: Hopscotch AI
+description: Hopscotch is an LLM router offering more than 500 models from many providers behind one API.
+source_url: https://www.hopscotchlabs.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Providers include OpenAI, Anthropic and Google. It optimizes AI spend with budgets and limits per key. Developers sign up for an API key.
+
+  ## Highlights
+
+  - LLM router
+  - 500+ models
+  - Spend controls
+
+  ## Company facts
+
+  - **Website:** [hopscotchlabs.ai](https://www.hopscotchlabs.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

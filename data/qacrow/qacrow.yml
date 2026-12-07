@@ -1,0 +1,21 @@
+name: QACrow
+description: QACrow lets teams write software QA tests in plain English and runs them with AI.
+source_url: https://qacrow.com
+category: AI Coding & Software Development
+tags: []
+featured: false
+markdown: |
+  ## Overview
+
+  It targets people who want automated testing without writing test scripts by hand.
+
+  ## Highlights
+
+  - Plain-English tests
+  - AI-run QA
+
+  ## Company facts
+
+  - **Website:** [qacrow.com](https://qacrow.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

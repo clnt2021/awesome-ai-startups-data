@@ -1,0 +1,25 @@
+name: GPT Researcher
+description: GPT Researcher is an autonomous agent, open source, that searches the web and a user's documents and writes detailed reports with inline citations.
+source_url: https://gptr.dev
+category: AI Search & Research
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is meant to replace hours of manual research. A community, docs and benchmarks are available.
+
+  ## Highlights
+
+  - Autonomous research agent
+  - Cited reports
+  - Web and document sources
+
+  ## Company facts
+
+  - **Website:** [gptr.dev](https://gptr.dev)
+  - **Sector:** AI Search & Research
+updated_at: 2026-12-07 17:45

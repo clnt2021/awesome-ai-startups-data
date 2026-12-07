@@ -1,0 +1,23 @@
+name: PolicyLayer
+description: PolicyLayer is a registry that shows what any MCP server can do, with verified identity, risk grade, capabilities and a recommended policy.
+source_url: https://policylayer.com
+category: AI Security, Safety & Governance
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It also provides spending limits for AI agents that hold crypto wallets, such as daily caps and approved recipients, without holding private keys.
+
+  ## Highlights
+
+  - MCP server risk lookup
+  - Agent spending limits
+  - Recommended policies
+
+  ## Company facts
+
+  - **Website:** [policylayer.com](https://policylayer.com)
+  - **Sector:** AI Security, Safety & Governance
+updated_at: 2026-12-07 17:45

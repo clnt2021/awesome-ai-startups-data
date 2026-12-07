@@ -1,0 +1,33 @@
+name: Dronehub
+description: Dronehub makes autonomous drones that live in a docking box, and licenses the technology to companies that want to ship their own.
+source_url: https://dronehub.ai
+category: AI Robotics & Autonomous Systems
+tags:
+  - Hardware
+  - B2B
+  - Europe
+  - Poland
+featured: false
+location:
+  city: Jasionka
+  country: Poland
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  Customers can buy a finished system or license the intellectual property. The company also takes on joint research partnerships and manufactures in Europe, with a focus on computer vision.
+
+  ## Highlights
+
+  - Drone-in-a-box
+  - IP licensing
+  - R&D partnerships
+
+  ## Company facts
+
+  - **Website:** [dronehub.ai](https://dronehub.ai)
+  - **Sector:** AI Robotics & Autonomous Systems
+  - **Headquarters:** Jasionka, Poland
+  - **Founded:** 2015
+updated_at: 2026-12-07 17:45

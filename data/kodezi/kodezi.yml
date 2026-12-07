@@ -1,0 +1,30 @@
+name: Kodezi
+description: Kodezi is an AI system that maintains and debugs codebases, positioned as an AI CTO, with Chronos as its debugging model.
+source_url: https://kodezi.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: San Francisco
+  country: United States
+markdown: |
+  ## Overview
+
+  It integrates across a team's stack to keep software healthy and ready to ship. Earlier tools commented and fixed code for developers.
+
+  ## Highlights
+
+  - Chronos debugging
+  - Codebase maintenance
+  - Auto code comments
+
+  ## Company facts
+
+  - **Website:** [kodezi.com](https://kodezi.com)
+  - **Sector:** AI Coding & Software Development
+  - **Headquarters:** San Francisco, United States
+  - **Founded:** 2019
+updated_at: 2026-12-07 17:45

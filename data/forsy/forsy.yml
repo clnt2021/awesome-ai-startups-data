@@ -1,0 +1,23 @@
+name: Forsy
+description: Forsy records workflow data from the AI agents people already run and converts it into structured learning signals and evaluations, through a network called SkillNet.
+source_url: https://forsy.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It sources specialized agent trajectories and runs a marketplace for authentic agent data, aimed at teams optimizing agents on real-world work.
+
+  ## Highlights
+
+  - Agent trajectory data
+  - Evaluations
+  - Data marketplace
+
+  ## Company facts
+
+  - **Website:** [forsy.ai](https://forsy.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

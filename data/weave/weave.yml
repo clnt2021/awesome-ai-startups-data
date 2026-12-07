@@ -1,0 +1,24 @@
+name: Weave
+description: Weave applies LLMs and machine learning to engineering work, showing volume, quality and the contribution of AI.
+source_url: https://weaveos.com
+category: AI Coding & Software Development
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Weave Router routes and observes every token, sending each request to the cheapest suitable model. Enterprise plans are offered.
+
+  ## Highlights
+
+  - Engineering intelligence
+  - Token routing
+  - AI contribution tracking
+
+  ## Company facts
+
+  - **Website:** [weaveos.com](https://weaveos.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

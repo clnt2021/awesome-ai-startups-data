@@ -1,0 +1,25 @@
+name: Aider
+description: Aider is an AI pair programming tool that runs in the terminal and works with local git repositories.
+source_url: https://aider.chat
+category: AI Coding & Software Development
+tags:
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Developers pair with language models to start new projects or build on an existing codebase, using several LLM providers.
+
+  ## Highlights
+
+  - Terminal pair programming
+  - Git integration
+  - Multiple LLM providers
+
+  ## Company facts
+
+  - **Website:** [aider.chat](https://aider.chat)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

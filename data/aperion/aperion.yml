@@ -1,0 +1,34 @@
+name: Aperion
+description: Aperion secures and governs AI agents for banks, insurers and other regulated firms, enforcing policy at each model and tool use.
+source_url: https://aperion.ai
+category: AI Security, Safety & Governance
+tags:
+  - Enterprise
+  - Self-Hosted
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: New York City
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It runs on premises, keeps a record for examiners and governs what agents are allowed to do in real time.
+
+  ## Highlights
+
+  - Runtime agent security
+  - Policy enforcement
+  - Audit records
+
+  ## Company facts
+
+  - **Website:** [aperion.ai](https://aperion.ai)
+  - **Sector:** AI Security, Safety & Governance
+  - **Headquarters:** New York City, United States
+  - **Founded:** 2024
+updated_at: 2026-12-07 17:45

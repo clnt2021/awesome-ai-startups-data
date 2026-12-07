@@ -1,0 +1,23 @@
+name: VocalRemover.co
+description: VocalRemover.co separates vocals from instrumentals in an uploaded audio file using AI, for karaoke and remixing.
+source_url: https://vocalremover.co
+category: AI Music
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  A web tool that returns the instrumental or the vocals as separate tracks.
+
+  ## Highlights
+
+  - Vocal removal
+  - Audio separation
+  - Online karaoke
+
+  ## Company facts
+
+  - **Website:** [vocalremover.co](https://vocalremover.co)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

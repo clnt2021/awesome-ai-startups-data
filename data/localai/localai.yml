@@ -1,0 +1,27 @@
+name: LocalAI
+description: LocalAI is an open-source, OpenAI-compatible server for running chat, image, speech and video models on your own hardware.
+source_url: https://localai.io
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  On top of that, teams get chat, file and document tools, and can have the assistant write and execute code. It also has a desktop app and add-ons.
+
+  ## Highlights
+
+  - Local model serving
+  - OpenAI-compatible API
+  - Desktop app
+
+  ## Company facts
+
+  - **Website:** [localai.io](https://localai.io)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

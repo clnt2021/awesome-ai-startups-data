@@ -1,0 +1,32 @@
+name: Docsy
+description: Docsy is an AI assistant for medico-legal work that reads a case's health records and prepares the work for forensic doctors, lawyers and claims organizations.
+source_url: https://docsy.it
+category: AI for Legal
+tags:
+  - B2B
+  - Europe
+  - Italy
+featured: false
+location:
+  city: Genoa
+  country: Italy
+collections:
+  - european-ai-startups
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  The Italian company serves court-appointed and party experts, law firms and compensation companies who need a medical assessment of a case before deciding.
+
+  ## Highlights
+
+  - Health record analysis
+  - Medico-legal reports
+
+  ## Company facts
+
+  - **Website:** [docsy.it](https://docsy.it)
+  - **Sector:** AI for Legal
+  - **Headquarters:** Genoa, Italy
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

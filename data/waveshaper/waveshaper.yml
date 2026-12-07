@@ -1,0 +1,24 @@
+name: Waveshaper
+description: Waveshaper, previously Tonz, provides real-time neural audio processing that product makers embed in devices.
+source_url: https://waveshaper.ai
+category: AI Voice & Speech
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Processing runs in real time or offline on edge hardware with no cloud needed.
+
+  ## Highlights
+
+  - Neural audio processing
+  - Edge hardware
+  - Embedded SDK
+
+  ## Company facts
+
+  - **Website:** [waveshaper.ai](https://waveshaper.ai)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

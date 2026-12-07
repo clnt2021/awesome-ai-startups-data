@@ -1,0 +1,24 @@
+name: Token Harbor
+description: Token Harbor offers one OpenAI-compatible API for models such as GPT, Claude, Gemini, DeepSeek and Kimi.
+source_url: https://tokenharbor.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Keys are stored encrypted, requests fail over automatically, billing is per token and every account has a free tier. A playground and chat are included.
+
+  ## Highlights
+
+  - Unified model API
+  - Automatic failover
+  - Playground
+
+  ## Company facts
+
+  - **Website:** [tokenharbor.ai](https://tokenharbor.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

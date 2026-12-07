@@ -1,0 +1,26 @@
+name: Modelence
+description: Modelence deploys apps made with Claude Code, Cursor or Codex onto a production AWS cloud, with databases, scaling and monitoring configured during the first deploy.
+source_url: https://modelence.com
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - Open Source
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  Deployments run from a single config file. The platform also handles AWS regions, failover and backups, and offers managed databases. It can also produce a complete application, authentication included, from one prompt. A free start is offered.
+
+  ## Highlights
+
+  - One-config deployment
+  - Managed databases
+  - Failover and backups
+
+  ## Company facts
+
+  - **Website:** [modelence.com](https://modelence.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

@@ -1,0 +1,25 @@
+name: Xound
+description: Xound cleans up voice recordings with AI, removing background noise and restoring speech for YouTubers, TikTokers and podcasters.
+source_url: https://xound.io
+category: AI Voice & Speech
+tags:
+  - API
+  - Free Plan
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Creators upload audio and improve its quality in one click, a bit like a grammar checker for sound. A developer API is available and there is a free trial.
+
+  ## Highlights
+
+  - Background noise removal
+  - Voice restoration
+  - Audio quality enhancer
+
+  ## Company facts
+
+  - **Website:** [xound.io](https://xound.io)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45

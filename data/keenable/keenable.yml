@@ -1,0 +1,24 @@
+name: Keenable
+description: Keenable is an independent search API for the web aimed at AI agents, built on its own crawler, index and ranking.
+source_url: https://keenable.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  The service improves as more agents use it. A free API key needs no card, and a quickstart is available for agents and developers.
+
+  ## Highlights
+
+  - Web search API
+  - Own crawler and index
+  - Agent quickstart
+
+  ## Company facts
+
+  - **Website:** [keenable.ai](https://keenable.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

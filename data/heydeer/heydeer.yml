@@ -1,0 +1,25 @@
+name: HeyDeer
+description: HeyDeer is an AI reviewer for GitHub pull requests that verifies each finding against the code before posting it and can produce a tested fix.
+source_url: https://heydeer.ai
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  An autopilot mode repairs findings and failing checks. A free tier covers individuals and teams, private repositories included.
+
+  ## Highlights
+
+  - Pull request review
+  - Verified findings
+  - Fix pull requests
+  - Autopilot
+
+  ## Company facts
+
+  - **Website:** [heydeer.ai](https://heydeer.ai)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

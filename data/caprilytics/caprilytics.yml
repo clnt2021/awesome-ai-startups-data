@@ -1,0 +1,33 @@
+name: Caprilytics
+description: Caprilytics is a Swiss AI consultancy covering AI assessments, governance and EU AI Act compliance, and the Botster AI platform for companies.
+source_url: https://caprilytics.com
+category: AI Agents & Automation
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - Switzerland
+featured: false
+location:
+  city: Lucerne
+  country: Switzerland
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It guides clients from an initial AI audit to agentic AI deployment. Botster is its platform for businesses.
+
+  ## Highlights
+
+  - AI consulting
+  - AI governance
+  - Botster platform
+
+  ## Company facts
+
+  - **Website:** [caprilytics.com](https://caprilytics.com)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Lucerne, Switzerland
+  - **Founded:** 2018
+updated_at: 2026-12-07 17:45

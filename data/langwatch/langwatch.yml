@@ -1,0 +1,27 @@
+name: LangWatch
+description: LangWatch provides observability and evaluations for AI agents, tracing, testing, routing and governing every LLM call in a company.
+source_url: https://langwatch.ai
+category: AI Developer Platforms & APIs
+tags:
+  - Open Source
+  - B2B
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It targets AI platform teams, including calls from coding assistants engineers use. It offers agent scenario testing and an automated engineer that writes tests from traces.
+
+  ## Highlights
+
+  - Agent observability
+  - Evaluations
+  - Scenario testing
+  - LLM call governance
+
+  ## Company facts
+
+  - **Website:** [langwatch.ai](https://langwatch.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

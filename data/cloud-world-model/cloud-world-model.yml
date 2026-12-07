@@ -1,0 +1,23 @@
+name: Cloud World Model
+description: Cloud World Model simulates cloud architectures so agents can weigh estimated cost, latency, error rates and resilience before they deploy.
+source_url: https://cloudworldmodel.ai
+category: AI Developer Platforms & APIs
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It models architectures on AWS, GCP, Azure, OCI, Hetzner and DigitalOcean without provisioning real resources. It has a GitHub app and RL environments.
+
+  ## Highlights
+
+  - Infrastructure simulation
+  - Cost prediction
+  - Resilience modeling
+
+  ## Company facts
+
+  - **Website:** [cloudworldmodel.ai](https://cloudworldmodel.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

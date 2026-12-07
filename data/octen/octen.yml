@@ -1,0 +1,23 @@
+name: Octen
+description: Octen provides web search as an API for AI, with speed and scale as its focus and new pages indexed in real time.
+source_url: https://octen.ai
+category: AI Developer Platforms & APIs
+tags:
+  - API
+featured: false
+markdown: |
+  ## Overview
+
+  The API is meant for agents and applications that need fresh results at low latency and high reliability. Developers have documentation and pricing pages.
+
+  ## Highlights
+
+  - Web search API
+  - Real-time indexing
+  - Low latency
+
+  ## Company facts
+
+  - **Website:** [octen.ai](https://octen.ai)
+  - **Sector:** AI Developer Platforms & APIs
+updated_at: 2026-12-07 17:45

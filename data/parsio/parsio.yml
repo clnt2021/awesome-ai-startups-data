@@ -1,0 +1,25 @@
+name: Parsio
+description: Parsio pulls structured data out of PDFs, emails, invoices, receipts and scans with AI, without templates.
+source_url: https://parsio.io
+category: AI Data & Analytics
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Extracted data connects to Google Sheets, QuickBooks and thousands of other apps. It includes an AI parser, a GPT parser, a template parser and an OCR converter.
+
+  ## Highlights
+
+  - AI document parser
+  - Email parsing
+  - OCR converter
+  - App integrations
+
+  ## Company facts
+
+  - **Website:** [parsio.io](https://parsio.io)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

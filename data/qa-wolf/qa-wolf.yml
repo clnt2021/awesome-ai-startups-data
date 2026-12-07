@@ -1,0 +1,23 @@
+name: QA Wolf
+description: QA Wolf uses AI agents to map, write and run end-to-end tests on web and mobile applications.
+source_url: https://www.qawolf.com
+category: AI Coding & Software Development
+tags:
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Tests run fully in parallel, and the company also offers a managed service. Plans are priced and a changelog and docs are public.
+
+  ## Highlights
+
+  - End-to-end tests
+  - Parallel execution
+  - Web and mobile
+
+  ## Company facts
+
+  - **Website:** [qawolf.com](https://www.qawolf.com)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

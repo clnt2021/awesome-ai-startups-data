@@ -1,0 +1,27 @@
+name: Flunkey
+description: "Flunkey is a free, open-source voice dictation and AI assistant for Windows: hold a key to dictate in any app, ask the AI or rewrite text."
+source_url: https://flunkey.space
+category: AI Voice & Speech
+tags:
+  - Open Source
+  - Free Plan
+  - Consumer
+featured: false
+collections:
+  - open-source-ai-companies
+markdown: |
+  ## Overview
+
+  It is private by design and turns spoken thoughts into text, actions and remembered context across apps.
+
+  ## Highlights
+
+  - Dictation in any app
+  - AI answers
+  - Text rewriting
+
+  ## Company facts
+
+  - **Website:** [flunkey.space](https://flunkey.space)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-07 17:45
