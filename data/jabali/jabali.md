@@ -12,5 +12,5 @@ Jabali Studio supports 2D and 3D game creation. The platform also has a gallery 
 
 - **Website:** [jabali.ai](https://jabali.ai)
 - **Sector:** AI Gaming & Entertainment
-- **Headquarters:** San Francisco
+- **Headquarters:** San Francisco, United States
 - **Founded:** 2023

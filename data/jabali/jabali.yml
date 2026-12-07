@@ -4,10 +4,12 @@ source_url: https://jabali.ai
 category: AI Gaming & Entertainment
 tags:
   - Consumer
-  - San Francisco
+  - North America
+  - United States
 featured: false
 location:
-  country: San Francisco
+  city: San Francisco
+  country: United States
 collections:
   - founded-since-2023
 markdown: |
@@ -25,6 +27,6 @@ markdown: |
 
   - **Website:** [jabali.ai](https://jabali.ai)
   - **Sector:** AI Gaming & Entertainment
-  - **Headquarters:** San Francisco
+  - **Headquarters:** San Francisco, United States
   - **Founded:** 2023
 updated_at: 2026-12-07 17:45
