@@ -1,0 +1,24 @@
+name: Neuchips
+description: Neuchips designs ASIC chips and accelerator cards for AI inference, aimed at running generative AI models on local hardware.
+source_url: https://www.neuchips.ai
+category: AI Infrastructure & Compute
+tags:
+  - Hardware
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  Its products include the Viper series of generative AI accelerator cards. Partners build on-premise systems on this hardware so companies can run language models inside their own environments.
+
+  ## Highlights
+
+  - Inference ASIC chips
+  - Viper accelerator cards
+  - On-premise generative AI
+
+  ## Company facts
+
+  - **Website:** [neuchips.ai](https://www.neuchips.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-07 17:45

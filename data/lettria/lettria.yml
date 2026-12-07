@@ -1,0 +1,24 @@
+name: Lettria
+description: Lettria turns unstructured documents into structured knowledge for regulated industries, using language models and graph-based retrieval.
+source_url: https://www.lettria.com
+category: AI Data & Analytics
+tags:
+  - Enterprise
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  The platform offers GraphRAG and related tools so companies can extract and query information from their documents while keeping data private. It targets businesses in regulated sectors.
+
+  ## Highlights
+
+  - Document intelligence
+  - GraphRAG
+  - Knowledge extraction
+
+  ## Company facts
+
+  - **Website:** [lettria.com](https://www.lettria.com)
+  - **Sector:** AI Data & Analytics
+updated_at: 2026-12-07 17:45

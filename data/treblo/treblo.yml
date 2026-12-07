@@ -1,0 +1,26 @@
+name: Treblo
+description: Treblo, formerly Sonauto, is an AI music generator that creates full songs with lyrics and vocals from a short idea, in thousands of styles.
+source_url: https://sonauto.ai
+category: AI Music
+tags:
+  - Free Plan
+  - API
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Users describe a song or use advanced options, and the service generates it. A free tier with unlimited songs is offered, along with a Pro plan and a developer offering.
+
+  ## Highlights
+
+  - Song generation
+  - Lyrics and vocals
+  - Style selection
+  - Developer access
+
+  ## Company facts
+
+  - **Website:** [sonauto.ai](https://sonauto.ai)
+  - **Sector:** AI Music
+updated_at: 2026-12-07 17:45

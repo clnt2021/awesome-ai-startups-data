@@ -1,0 +1,31 @@
+name: Trellis
+description: Trellis is a legal research and analytics platform built on state trial court records, with AI tools for litigators to evaluate cases and draft motions.
+source_url: https://trellis.law
+category: AI for Legal
+tags:
+  - API
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: Los Angeles
+  country: United States
+markdown: |
+  ## Overview
+
+  It focuses on trial courts rather than appellate cases and covers courts across most US states. Its court data can be reached through connectors in Claude, ChatGPT and its own Trellis Chat, and an API is available.
+
+  ## Highlights
+
+  - State trial court data
+  - Litigation AI tools
+  - Court data connectors
+
+  ## Company facts
+
+  - **Website:** [trellis.law](https://trellis.law)
+  - **Sector:** AI for Legal
+  - **Headquarters:** Los Angeles, United States
+  - **Founded:** 2018
+updated_at: 2026-12-07 17:45

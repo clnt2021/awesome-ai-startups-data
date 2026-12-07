@@ -1,0 +1,24 @@
+name: Askmeety
+description: Askmeety is a Mac app that records meetings, transcribes them on the device and writes summaries, keeping notes private and tracking action items.
+source_url: https://askmeety.app
+category: AI Productivity & Workplace
+tags:
+  - Consumer
+featured: false
+markdown: |
+  ## Overview
+
+  Transcription and summaries run locally on Apple Silicon Macs. Notes can be exposed to an agent over MCP, and action items turn into Apple Reminders whose progress is tracked. It is sold as a one-time license.
+
+  ## Highlights
+
+  - On-device transcription
+  - Meeting summaries
+  - Action-item tracking
+  - MCP connection
+
+  ## Company facts
+
+  - **Website:** [askmeety.app](https://askmeety.app)
+  - **Sector:** AI Productivity & Workplace
+updated_at: 2026-12-07 17:45

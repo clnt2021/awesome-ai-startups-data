@@ -36,10 +36,10 @@
   name: India
 - id: france
   name: France
-- id: latin-america
-  name: Latin America
 - id: canada
   name: Canada
+- id: latin-america
+  name: Latin America
 - id: oceania
   name: Oceania
 - id: israel
@@ -58,10 +58,10 @@
   name: Singapore
 - id: italy
   name: Italy
-- id: brazil
-  name: Brazil
 - id: united-arab-emirates
   name: United Arab Emirates
+- id: brazil
+  name: Brazil
 - id: africa
   name: Africa
 - id: turkey

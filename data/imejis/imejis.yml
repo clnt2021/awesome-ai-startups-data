@@ -1,0 +1,24 @@
+name: imejis
+description: imejis generates finished images from templates, data and prompts through a REST API or an AI agent connected over MCP.
+source_url: https://www.imejis.io
+category: AI Image Generation & Editing
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Users build a template one time, then render on-brand images repeatedly by sending data to the API or asking an agent. The site also offers a library of templates and components, with a free start.
+
+  ## Highlights
+
+  - Image generation API
+  - Reusable templates
+  - MCP for AI agents
+
+  ## Company facts
+
+  - **Website:** [imejis.io](https://www.imejis.io)
+  - **Sector:** AI Image Generation & Editing
+updated_at: 2026-12-07 17:45

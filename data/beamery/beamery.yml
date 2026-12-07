@@ -1,0 +1,34 @@
+name: Beamery
+description: Beamery is a talent platform for large employers that combines recruiting tools with skills data and an AI agent for hiring, redeploying and reskilling staff.
+source_url: https://beamery.com
+category: AI for HR & Recruiting
+tags:
+  - Enterprise
+  - B2B
+  - Europe
+  - United Kingdom
+featured: false
+location:
+  city: London
+  country: United Kingdom
+collections:
+  - european-ai-startups
+markdown: |
+  ## Overview
+
+  It began as a talent CRM and now covers wider workforce planning built around skills and tasks. Its AI agent, Ray, supports enterprise workforce decisions. It connects with LinkedIn Recruiter and SAP SuccessFactors.
+
+  ## Highlights
+
+  - Talent CRM
+  - Skills intelligence
+  - AI agent Ray
+  - LinkedIn Recruiter integration
+
+  ## Company facts
+
+  - **Website:** [beamery.com](https://beamery.com)
+  - **Sector:** AI for HR & Recruiting
+  - **Headquarters:** London, United Kingdom
+  - **Founded:** 2012
+updated_at: 2026-12-07 17:45

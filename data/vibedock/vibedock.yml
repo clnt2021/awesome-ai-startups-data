@@ -1,0 +1,23 @@
+name: Vibedock
+description: Vibedock is a macOS menu bar app that switches your Claude Code tool servers (MCP) on and off, so unused tool definitions stop filling the context window.
+source_url: https://vibedock.dev
+category: AI Coding & Software Development
+tags:
+  - Free Plan
+featured: false
+markdown: |
+  ## Overview
+
+  Developers toggle servers, kill and relaunch sessions with one click instead of editing config files. It can be downloaded free, with paid plans listed.
+
+  ## Highlights
+
+  - MCP server toggling
+  - Session relaunch
+  - Menu bar app
+
+  ## Company facts
+
+  - **Website:** [vibedock.dev](https://vibedock.dev)
+  - **Sector:** AI Coding & Software Development
+updated_at: 2026-12-07 17:45

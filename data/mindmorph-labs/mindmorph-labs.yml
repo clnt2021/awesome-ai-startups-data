@@ -1,0 +1,29 @@
+name: MindMorph Labs
+description: MindMorph Labs is a research startup developing N3L, a local learning method for AI that trains without backpropagation and without GPUs.
+source_url: https://www.mindmorphlabs.com
+category: Foundation Models & AI Labs
+tags:
+  - Asia
+  - India
+featured: false
+location:
+  country: India
+collections:
+  - asian-ai-startups
+markdown: |
+  ## Overview
+
+  The lab publishes research, documentation and a blog on N3L, and invites outside collaborators. Its focus is a different way for machines to learn.
+
+  ## Highlights
+
+  - N3L local learning
+  - Training without backpropagation
+  - GPU-free training
+
+  ## Company facts
+
+  - **Website:** [mindmorphlabs.com](https://www.mindmorphlabs.com)
+  - **Sector:** Foundation Models & AI Labs
+  - **Headquarters:** India
+updated_at: 2026-12-07 17:45

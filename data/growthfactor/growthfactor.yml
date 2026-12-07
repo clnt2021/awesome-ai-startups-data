@@ -1,0 +1,32 @@
+name: GrowthFactor
+description: GrowthFactor is site selection software for retail teams that scores candidate store locations and drafts real estate committee decks with an AI agent.
+source_url: https://www.growthfactor.ai
+category: AI for Science, Industry & Climate
+tags:
+  - B2B
+  - North America
+  - United States
+featured: false
+location:
+  city: Cambridge
+  country: United States
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It aims to replace spreadsheets and separate data tools by evaluating each candidate site against the retailer's own existing stores. Its agent, Waldo, builds a committee presentation from an address. Analysts stay in control of the final decision.
+
+  ## Highlights
+
+  - Site scoring
+  - AI agent Waldo
+  - Real estate committee decks
+
+  ## Company facts
+
+  - **Website:** [growthfactor.ai](https://www.growthfactor.ai)
+  - **Sector:** AI for Science, Industry & Climate
+  - **Headquarters:** Cambridge, United States
+  - **Founded:** 2023
+updated_at: 2026-12-07 17:45

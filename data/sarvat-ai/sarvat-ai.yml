@@ -1,0 +1,33 @@
+name: Sarvat AI
+description: Sarvat AI is a consulting firm that sets up AI agents inside company departments, with people approving every decision the agents make.
+source_url: https://sarvat.ai
+category: AI Agents & Automation
+tags:
+  - B2B
+  - Self-Hosted
+  - Middle East
+  - United Arab Emirates
+featured: false
+location:
+  city: Dubai
+  country: United Arab Emirates
+collections:
+  - founded-since-2023
+markdown: |
+  ## Overview
+
+  It builds the underlying system for a client, deploys agents across teams and keeps human approval in the loop. It also offers a local AI stack that runs on the client's own infrastructure.
+
+  ## Highlights
+
+  - Department AI agents
+  - Human approval workflow
+  - Local AI stack
+
+  ## Company facts
+
+  - **Website:** [sarvat.ai](https://sarvat.ai)
+  - **Sector:** AI Agents & Automation
+  - **Headquarters:** Dubai, United Arab Emirates
+  - **Founded:** 2026
+updated_at: 2026-12-07 17:45

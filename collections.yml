@@ -2,7 +2,7 @@
   slug: open-source-ai-companies
   name: Open-Source AI Companies
   description: AI companies that publish open-source software or open model weights.
-  item_count: 407
+  item_count: 408
   items:
     - langchain
     - mistral-ai
@@ -10,6 +10,7 @@
     - ideogram
     - black-forest-labs
     - hugging-face
+    - physical-intelligence
     - deepgram
     - deepset
     - langfuse
@@ -416,7 +417,7 @@
   slug: european-ai-startups
   name: European AI Startups
   description: AI companies headquartered in Europe.
-  item_count: 396
+  item_count: 401
   items:
     - elevenlabs
     - synthesia
@@ -432,6 +433,7 @@
     - synthflow
     - 1x
     - algolia
+    - anybotics
     - bluedot
     - eden-ai
     - fynk
@@ -504,6 +506,7 @@
     - babelscape
     - bakedwith
     - basecamp-research
+    - beamery
     - beyonder
     - blcks
     - blits-ai
@@ -511,6 +514,7 @@
     - bookline
     - borderless-technologies
     - botfay-one
+    - brahma-ai
     - brandup-factory
     - cais-ai
     - cai-technology
@@ -602,6 +606,7 @@
     - hiasynth
     - homodeus
     - honecraft
+    - hq-logic
     - i6eal
     - iacademia
     - idoption
@@ -731,6 +736,7 @@
     - replenit
     - resistant-ai
     - resseti
+    - rezolve-ai
     - riverai
     - rizom
     - roal
@@ -819,7 +825,7 @@
   slug: asian-ai-startups
   name: Asian AI Startups
   description: AI companies headquartered in Asia.
-  item_count: 140
+  item_count: 142
   items:
     - deepseek
     - minimax
@@ -843,6 +849,7 @@
     - aih-systems
     - ai-on-edge
     - alias
+    - alpha-ai-service
     - andes-technology
     - antalpha
     - apex-intelligence
@@ -890,6 +897,7 @@
     - lightbloom-ai
     - magnence
     - magnut-ai
+    - mindmorph-labs
     - mindstix
     - monkey-tech
     - monolit-labs
@@ -966,7 +974,7 @@
   slug: founded-since-2023
   name: Founded Since 2023
   description: AI companies founded in 2023 or later.
-  item_count: 594
+  item_count: 600
   items:
     - mistral-ai
     - deepseek
@@ -1042,6 +1050,7 @@
     - alive-labs
     - alloy
     - almascale
+    - alpha-ai-service
     - alpine-edge
     - ambi-labs
     - ambitious-group
@@ -1096,6 +1105,7 @@
     - bluepython
     - bolo
     - botfay-one
+    - brahma-ai
     - brandforge-ai
     - brillq
     - cais-ai
@@ -1212,6 +1222,7 @@
     - setanta
     - glavior
     - demi
+    - growthfactor
     - guickly
     - happyspace
     - harmony
@@ -1229,6 +1240,7 @@
     - homodeus
     - honecraft
     - hookiq
+    - hq-logic
     - hummingde
     - hyperfocus
     - i6eal
@@ -1433,6 +1445,7 @@
     - sakana-ai
     - sancantia
     - sapient-technology-group
+    - sarvat-ai
     - schole
     - scholified
     - schoolai
@@ -1559,6 +1572,7 @@
     - zenit-ki
     - zenpai
     - zensia
+    - zolidar
     - zolient
     - zrev-ai
     - zynotech-intelligence
