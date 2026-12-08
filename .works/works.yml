@@ -6,7 +6,9 @@ items_name: Startups
 copyright_year: 2026
 name: Awesome AI Startups
 kind: directory
-initial_prompt: A curated directory of AI startups and companies grouped by sector, with each company's website, what it builds and, where known, its headquarters and founding year.
+initial_prompt: A curated directory of AI startups and companies grouped by
+  sector, with each company's website, what it builds and, where known, its
+  headquarters and founding year.
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -17,7 +19,14 @@ settings:
     search_enabled: true
     hero_badge_text: Companies Building With AI
     hero_title: Discover the Best AI Startups
-    hero_description: A directory of AI companies sorted by sector, from foundation models and infrastructure to coding, voice, video, healthcare and finance. Every listing links to the company's own website and says in plain words what it builds.
+    hero_description: A directory of AI companies sorted by sector, from foundation
+      models and infrastructure to coding, voice, video, healthcare and finance.
+      Every listing links to the company's own website and says in plain words
+      what it builds.
 logo:
   logo_image: https://raw.githubusercontent.com/ever-works/awesome-ai-startups-data/master/pages/logo-light.png
   logo_image_dark: https://raw.githubusercontent.com/ever-works/awesome-ai-startups-data/master/pages/logo-dark.png
+website_repo: ever-works/awesome-ai-startups-website
+deployProvider: cloudflare
+activity_sync:
+  mode: pull
